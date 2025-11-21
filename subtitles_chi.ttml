@@ -1,0 +1,1307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt ttp:contentProfiles="http://www.w3.org/ns/ttml/profile/imsc1.1/text" xmlns="http://www.w3.org/ns/ttml" xmlns:nttm="http://www.netflix.com/ns/ttml#metadata" xmlns:tt="http://www.w3.org/ns/ttml" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:xml="http://www.w3.org/XML/1998/namespace" ttp:tickRate="10000000" ttp:timeBase="media" xml:lang="zh-Hans">
+<head>
+<metadata nttm:schemaVersion="0" nttm:textType="SUBS" nttm:uuid="1051d378-95ab-48be-81d2-4285f16a78e6"/>
+<styling>
+<initial tts:backgroundColor="transparent" tts:color="white" tts:displayAlign="after" tts:extent="80.000% 80.000%" tts:opacity="1.000" tts:origin="10.000% 10.000%" tts:showBackground="whenActive" tts:textAlign="center" tts:textOutline="black 0.250rh" tts:writingMode="lrtb"/>
+<style xml:id="style0" tts:fontWeight="normal"/>
+</styling>
+<layout>
+<region xml:id="region0" tts:displayAlign="before" tts:extent="80.000% 80.000%" tts:origin="10.000% 10.000%"/>
+<region xml:id="region1" tts:displayAlign="after" tts:extent="80.000% 80.000%" tts:origin="10.000% 10.000%"/>
+</layout>
+</head>
+<body>
+<div>
+<p xml:id="subtitle1" begin="12083333t" end="60416666t" region="region0" style="style0">（马来西亚消防救援局）</p>
+<p xml:id="subtitle2" begin="377083333t" end="400000000t" region="region1" style="style0">摩萨 这里是沙巴州消防局总部</p>
+<p xml:id="subtitle3" begin="406666666t" end="434166666t" region="region1" style="style0">消防局总部 这里是摩萨 请继续汇报</p>
+<p xml:id="subtitle4" begin="438333333t" end="463750000t" region="region1" style="style0">州消防局总部接收到一通紧急电话</p>
+<p xml:id="subtitle5" begin="465833333t" end="494166666t" region="region1" style="style0">有三名登山者在登山区失踪</p>
+<p xml:id="subtitle6" begin="522916666t" end="558333333t" region="region1" style="style0">请求即刻进行搜查与援救行动</p>
+<p xml:id="subtitle7" begin="559166666t" end="572083333t" region="region1" style="style0">收到指示</p>
+<p xml:id="subtitle8" begin="1010416666t" end="1018750000t" region="region1" style="style0">（学生证 梁嘉欣）</p>
+<p xml:id="subtitle9" begin="1019583333t" end="1034583333t" region="region1" style="style0">消防控制中心 这里是A1队</p>
+<p xml:id="subtitle10" begin="1035416666t" end="1059166666t" region="region1" style="style0">我们发现了失踪者的背包</p>
+<p xml:id="subtitle11" begin="1060000000t" end="1070416666t" region="region1" style="style0">并且我们相信</p>
+<p xml:id="subtitle12" begin="1071250000t" end="1089166666t" region="region1" style="style0">他们被困在了山上</p>
+<p xml:id="subtitle13" begin="1090000000t" end="1120416666t" region="region1" style="style0">请求批准到山顶继续搜查 完毕</p>
+<p xml:id="subtitle14" begin="1121250000t" end="1141666666t" region="region1" style="style0">A1队 请继续搜索</p>
+<p xml:id="subtitle15" begin="1142500000t" end="1167083333t" region="region1" style="style0">并持续汇报情况</p>
+<p xml:id="subtitle16" begin="1167916666t" end="1192083333t" region="region1" style="style0">收到 消防控制中心指示 通话结束</p>
+<p xml:id="subtitle17" begin="1237083333t" end="1247083333t" region="region1" style="style0">队长</p>
+<p xml:id="subtitle18" begin="1283750000t" end="1293750000t" region="region1" style="style0">走</p>
+<p xml:id="subtitle19" begin="1371666666t" end="1380833333t" region="region1" style="style0">来 深呼吸</p>
+<p xml:id="subtitle20" begin="1390833333t" end="1412500000t" region="region1" style="style0">空勤队 预计在一分钟后抵达</p>
+<p xml:id="subtitle21" begin="1413333333t" end="1437500000t" region="region1" style="style0">A1队 收到 完毕</p>
+<p xml:id="subtitle22" begin="1438333333t" end="1451250000t" region="region1" style="style0">阿米尔 准备好</p>
+<p xml:id="subtitle23" begin="1605000000t" end="1620416666t" region="region1" style="style0">A队 现在赶快上来！</p>
+<p xml:id="subtitle24" begin="1621250000t" end="1647916666t" region="region1" style="style0">准备好了吗？一、二 上！</p>
+<p xml:id="subtitle25" begin="1663333333t" end="1682083333t" region="region1" style="style0">好 走！</p>
+<p xml:id="subtitle26" begin="1789166666t" end="1797916666t" region="region1" style="style0">（消防直升机）</p>
+<p xml:id="subtitle27" begin="1908750000t" end="1929166666t" region="region1" style="style0">长官 还有一人未登机！</p>
+<p xml:id="subtitle28" begin="1962083333t" end="1987083333t" region="region1" style="style0">最后一次尝试<br/>否则我们只能放弃任务</p>
+<p xml:id="subtitle29" begin="2202083333t" end="2225416666t" region="region1" style="style0">机组人员 确保机舱和乘客的安全</p>
+<p xml:id="subtitle30" begin="2593333333t" end="2606250000t" region="region0" style="style0">兄弟 停一下</p>
+<p xml:id="subtitle31" begin="2645833333t" end="2656250000t" region="region1" style="style0">怎么啦 阿米尔？</p>
+<p xml:id="subtitle32" begin="2678333333t" end="2688750000t" region="region1" style="style0">休息一下</p>
+<p xml:id="subtitle33" begin="2749583333t" end="2762500000t" region="region1" style="style0">我好累！</p>
+<p xml:id="subtitle34" begin="2778333333t" end="2791250000t" region="region1" style="style0">这根本不算什么</p>
+<p xml:id="subtitle35" begin="2951666666t" end="2962083333t" region="region1" style="style0">好了</p>
+<p xml:id="subtitle36" begin="2969583333t" end="2985000000t" region="region1" style="style0">-来 走吧<br/>-什么？</p>
+<p xml:id="subtitle37" begin="3007083333t" end="3020833333t" region="region1" style="style0">好了 走吧！</p>
+<p xml:id="subtitle38" begin="3407500000t" end="3418333333t" region="region1" style="style0">刺猬</p>
+<p xml:id="subtitle39" begin="3431666666t" end="3441666666t" region="region1" style="style0">刺猬</p>
+<p xml:id="subtitle40" begin="3529166666t" end="3539583333t" region="region1" style="style0">拉扎克</p>
+<p xml:id="subtitle41" begin="3551250000t" end="3565416666t" region="region1" style="style0">-这是下个月的时间表<br/>-是</p>
+<p xml:id="subtitle42" begin="3574166666t" end="3583333333t" region="region1" style="style0">埃迪</p>
+<p xml:id="subtitle43" begin="3596250000t" end="3605833333t" region="region1" style="style0">-拉扎克<br/>-是的</p>
+<p xml:id="subtitle44" begin="3606666666t" end="3621666666t" region="region1" style="style0">我想让你负责这个月</p>
+<p xml:id="subtitle45" begin="3622500000t" end="3654583333t" region="region1" style="style0">-给民众的消防员培训课程<br/>-好的 长官</p>
+<p xml:id="subtitle46" begin="3656250000t" end="3677916666t" region="region1" style="style0">埃迪 你来负责给小学生的</p>
+<p xml:id="subtitle47" begin="3678750000t" end="3700416666t" region="region1" style="style0">-示范演练<br/>-好的 长官</p>
+<p xml:id="subtitle48" begin="3701250000t" end="3714583333t" region="region1" style="style0">埃迪</p>
+<p xml:id="subtitle49" begin="3715833333t" end="3739583333t" region="region1" style="style0">有新队员会被调到这里</p>
+<p xml:id="subtitle50" begin="3747083333t" end="3765416666t" region="region1" style="style0">他将加入A队</p>
+<p xml:id="subtitle51" begin="3772083333t" end="3802083333t" region="region1" style="style0">所以 把他介绍给队里成员</p>
+<p xml:id="subtitle52" begin="3806666666t" end="3817500000t" region="region1" style="style0">好的 长官</p>
+<p xml:id="subtitle53" begin="3820833333t" end="3839166666t" region="region1" style="style0">话说 你决定了吗？</p>
+<p xml:id="subtitle54" begin="3864166666t" end="3874583333t" region="region1" style="style0">还没 长官</p>
+<p xml:id="subtitle55" begin="3875416666t" end="3898333333t" region="region1" style="style0">不要拖太久 埃迪</p>
+<p xml:id="subtitle56" begin="3899166666t" end="3922500000t" region="region1" style="style0">南部分局真的很需要你</p>
+<p xml:id="subtitle57" begin="3930833333t" end="3944166666t" region="region1" style="style0">况且这次的晋升</p>
+<p xml:id="subtitle58" begin="3945000000t" end="3955833333t" region="region1" style="style0">确实是你应得的</p>
+<p xml:id="subtitle59" begin="3957083333t" end="3972916666t" region="region1" style="style0">真的这么难决定吗？</p>
+<p xml:id="subtitle60" begin="3982916666t" end="3993333333t" region="region1" style="style0">是的</p>
+<p xml:id="subtitle61" begin="4000833333t" end="4019583333t" region="region1" style="style0">我明白</p>
+<p xml:id="subtitle62" begin="4020416666t" end="4032083333t" region="region1" style="style0">离开并不容易</p>
+<p xml:id="subtitle63" begin="4032916666t" end="4048750000t" region="region1" style="style0">因为我们是一个紧密的团队</p>
+<p xml:id="subtitle64" begin="4049583333t" end="4072916666t" region="region1" style="style0">正是 离开你们很不容易</p>
+<p xml:id="subtitle65" begin="4093750000t" end="4106666666t" region="region1" style="style0">那 谁会接替你的位置？</p>
+<p xml:id="subtitle66" begin="4113333333t" end="4127916666t" region="region1" style="style0">-阿米尔<br/>-阿米尔？</p>
+<p xml:id="subtitle67" begin="4143750000t" end="4154166666t" region="region1" style="style0">他知道了吗？</p>
+<p xml:id="subtitle68" begin="4165416666t" end="4173750000t" region="region1" style="style0">还不知道</p>
+<p xml:id="subtitle69" begin="4190416666t" end="4205833333t" region="region1" style="style0">你为什么在偷笑？</p>
+<p xml:id="subtitle70" begin="4206666666t" end="4218750000t" region="region1" style="style0">你有什么想说的吗？</p>
+<p xml:id="subtitle71" begin="4227500000t" end="4274166666t" region="region1" style="style0">在我看来 阿米尔是有潜力</p>
+<p xml:id="subtitle72" begin="4275833333t" end="4294166666t" region="region1" style="style0">但他还不够成熟 不是吗？</p>
+<p xml:id="subtitle73" begin="4303333333t" end="4315000000t" region="region1" style="style0">拜托 埃迪</p>
+<p xml:id="subtitle74" begin="4315833333t" end="4349583333t" region="region1" style="style0">成熟？我们也很晚才成熟</p>
+<p xml:id="subtitle75" begin="4352083333t" end="4379583333t" region="region1" style="style0">你忘了我们以前的样子了？</p>
+<p xml:id="subtitle76" begin="4385000000t" end="4401666666t" region="region1" style="style0">但我们从经验中学习</p>
+<p xml:id="subtitle77" begin="4408333333t" end="4420416666t" region="region1" style="style0">所以给他一个机会</p>
+<p xml:id="subtitle78" begin="4421666666t" end="4437916666t" region="region1" style="style0">让他承担这份责任</p>
+<p xml:id="subtitle79" begin="4445000000t" end="4455000000t" region="region1" style="style0">我们之后会看到结果的</p>
+<p xml:id="subtitle80" begin="4461666666t" end="4476666666t" region="region1" style="style0">行吗？好的</p>
+<p xml:id="subtitle81" begin="4527916666t" end="4541250000t" region="region1" style="style0">听好了 A队！</p>
+<p xml:id="subtitle82" begin="4552500000t" end="4582083333t" region="region1" style="style0">有个新人要加入我们的小队</p>
+<p xml:id="subtitle83" begin="4599166666t" end="4615000000t" region="region1" style="style0">请自我介绍一下</p>
+<p xml:id="subtitle84" begin="4621666666t" end="4631666666t" region="region1" style="style0">好的 长官</p>
+<p xml:id="subtitle85" begin="4640833333t" end="4652500000t" region="region1" style="style0">大家好</p>
+<p xml:id="subtitle86" begin="4653333333t" end="4663333333t" region="region1" style="style0">我叫陈乔丹</p>
+<p xml:id="subtitle87" begin="4664166666t" end="4677083333t" region="region1" style="style0">今年34岁</p>
+<p xml:id="subtitle88" begin="4677916666t" end="4695416666t" region="region1" style="style0">来自沙巴州的斗亚兰</p>
+<p xml:id="subtitle89" begin="4696250000t" end="4720833333t" region="region1" style="style0">编号20262</p>
+<p xml:id="subtitle90" begin="4721666666t" end="4736250000t" region="region1" style="style0">我已经服役五年了</p>
+<p xml:id="subtitle91" begin="4742083333t" end="4756250000t" region="region1" style="style0">在这么多单位里</p>
+<p xml:id="subtitle92" begin="4764166666t" end="4778333333t" region="region1" style="style0">你为什么选择风暴小队？</p>
+<p xml:id="subtitle93" begin="4780416666t" end="4796666666t" region="region1" style="style0">因为我听说风暴小队</p>
+<p xml:id="subtitle94" begin="4797500000t" end="4812500000t" region="region1" style="style0">是最好的</p>
+<p xml:id="subtitle95" begin="4813333333t" end="4830416666t" region="region1" style="style0">并不是每个人都能加入的</p>
+<p xml:id="subtitle96" begin="4831666666t" end="4851250000t" region="region1" style="style0">那为什么你觉得自己有资格加入？</p>
+<p xml:id="subtitle97" begin="4852500000t" end="4867083333t" region="region1" style="style0">如果我没有资格的话</p>
+<p xml:id="subtitle98" begin="4870833333t" end="4887916666t" region="region1" style="style0">那我怎么会站在这里？</p>
+<p xml:id="subtitle99" begin="4923750000t" end="4935000000t" region="region1" style="style0">但是乔丹</p>
+<p xml:id="subtitle100" begin="4941250000t" end="4959583333t" region="region1" style="style0">要加入A队</p>
+<p xml:id="subtitle101" begin="4979583333t" end="5001250000t" region="region1" style="style0">-你必须接受考验<br/>-好的 长官</p>
+<p xml:id="subtitle102" begin="5002083333t" end="5024166666t" region="region1" style="style0">你将和阿米尔比赛</p>
+<p xml:id="subtitle103" begin="5082083333t" end="5095000000t" region="region1" style="style0">加油！</p>
+<p xml:id="subtitle104" begin="5102083333t" end="5112083333t" region="region1" style="style0">加油 阿米尔！</p>
+<p xml:id="subtitle105" begin="5404166666t" end="5423333333t" region="region1" style="style0">加油！</p>
+<p xml:id="subtitle106" begin="5806666666t" end="5816666666t" region="region1" style="style0">阿米尔</p>
+<p xml:id="subtitle107" begin="5833750000t" end="5845000000t" region="region1" style="style0">乔丹</p>
+<p xml:id="subtitle108" begin="5874583333t" end="5887916666t" region="region1" style="style0">把水管拿下楼</p>
+<p xml:id="subtitle109" begin="5888750000t" end="5904583333t" region="region1" style="style0">我吗？</p>
+<p xml:id="subtitle110" begin="5909583333t" end="5922500000t" region="region1" style="style0">阿末·赛菲克·宾·祖比尔</p>
+<p xml:id="subtitle111" begin="5923333333t" end="5942916666t" region="region1" style="style0">-赛菲克<br/>-我来自登嘉楼的贞德岭</p>
+<p xml:id="subtitle112" begin="5944583333t" end="5955000000t" region="region1" style="style0">-桑杰<br/>-桑杰</p>
+<p xml:id="subtitle113" begin="5955833333t" end="5967500000t" region="region1" style="style0">-我是希山<br/>-希山</p>
+<p xml:id="subtitle114" begin="5968333333t" end="5979166666t" region="region1" style="style0">我是C队的头儿</p>
+<p xml:id="subtitle115" begin="5980833333t" end="5990000000t" region="region1" style="style0">乔丹</p>
+<p xml:id="subtitle116" begin="6009583333t" end="6032083333t" region="region1" style="style0">-埃迪<br/>-我们都叫埃迪队长</p>
+<p xml:id="subtitle117" begin="6036666666t" end="6048750000t" region="region1" style="style0">队长？</p>
+<p xml:id="subtitle118" begin="6060833333t" end="6072500000t" region="region1" style="style0">这个周末你有事做吗？</p>
+<p xml:id="subtitle119" begin="6082916666t" end="6093333333t" region="region1" style="style0">怎么了 队长？</p>
+<p xml:id="subtitle120" begin="6525416666t" end="6538750000t" region="region1" style="style0">-太棒了！<br/>-干得好！</p>
+<p xml:id="subtitle121" begin="6539583333t" end="6560416666t" region="region1" style="style0">-太棒了<br/>-你超越了自己 队长</p>
+<p xml:id="subtitle122" begin="6561666666t" end="6572083333t" region="region1" style="style0">厉害哦 时间刚刚好</p>
+<p xml:id="subtitle123" begin="6583333333t" end="6611666666t" region="region1" style="style0">我一个星期才见到埃迪哥一天</p>
+<p xml:id="subtitle124" begin="6612500000t" end="6627083333t" region="region1" style="style0">你接受得了吗？</p>
+<p xml:id="subtitle125" begin="6627916666t" end="6646250000t" region="region1" style="style0">不觉得想念吗？</p>
+<p xml:id="subtitle126" begin="6651250000t" end="6662083333t" region="region1" style="style0">还行</p>
+<p xml:id="subtitle127" begin="6663333333t" end="6677083333t" region="region1" style="style0">毕竟这是他的职业</p>
+<p xml:id="subtitle128" begin="6680000000t" end="6711250000t" region="region1" style="style0">一旦成为公务员的妻子</p>
+<p xml:id="subtitle129" begin="6712500000t" end="6730000000t" region="region1" style="style0">就要接受一切可能发生的事</p>
+<p xml:id="subtitle130" begin="6732916666t" end="6749166666t" region="region1" style="style0">心态必须积极</p>
+<p xml:id="subtitle131" begin="6761250000t" end="6782916666t" region="region1" style="style0">听起来挺可怕的 但我同意这说法</p>
+<p xml:id="subtitle132" begin="6784583333t" end="6801250000t" region="region1" style="style0">那你为什么不搬到吉隆坡？</p>
+<p xml:id="subtitle133" begin="6802083333t" end="6813333333t" region="region1" style="style0">就是 为什么不搬？</p>
+<p xml:id="subtitle134" begin="6815416666t" end="6826666666t" region="region1" style="style0">这正是问题所在</p>
+<p xml:id="subtitle135" begin="6827500000t" end="6875416666t" region="region1" style="style0">我真的很希望埃迪哥能被调职</p>
+<p xml:id="subtitle136" begin="6876250000t" end="6888750000t" region="region1" style="style0">这样他就能离我近一些</p>
+<p xml:id="subtitle137" begin="6892083333t" end="6906250000t" region="region1" style="style0">-对<br/>-确实</p>
+<p xml:id="subtitle138" begin="6946666666t" end="6965833333t" region="region1" style="style0">好的 没关系</p>
+<p xml:id="subtitle139" begin="6993333333t" end="7013750000t" region="region1" style="style0">换了陶瓷套件后</p>
+<p xml:id="subtitle140" begin="7017083333t" end="7025833333t" region="region1" style="style0">我们再比一场</p>
+<p xml:id="subtitle141" begin="7041250000t" end="7079583333t" region="region1" style="style0">有时配件并不重要</p>
+<p xml:id="subtitle142" begin="7089166666t" end="7109166666t" region="region1" style="style0">重要的是技术</p>
+<p xml:id="subtitle143" begin="7112083333t" end="7136666666t" region="region1" style="style0">你在夸你自己</p>
+<p xml:id="subtitle144" begin="7163750000t" end="7177083333t" region="region1" style="style0">-阿米尔<br/>-是</p>
+<p xml:id="subtitle145" begin="7180833333t" end="7193333333t" region="region1" style="style0">我升职了</p>
+<p xml:id="subtitle146" begin="7214166666t" end="7237500000t" region="region1" style="style0">感谢真主 恭喜你 埃迪</p>
+<p xml:id="subtitle147" begin="7267083333t" end="7276666666t" region="region1" style="style0">什么职位？</p>
+<p xml:id="subtitle148" begin="7279583333t" end="7302916666t" region="region1" style="style0">消防局南部分局的高级消防官</p>
+<p xml:id="subtitle149" begin="7325416666t" end="7339166666t" region="region1" style="style0">南部分局？</p>
+<p xml:id="subtitle150" begin="7343750000t" end="7357083333t" region="region1" style="style0">他们想让我去带领那里的团队</p>
+<p xml:id="subtitle151" begin="7357916666t" end="7371250000t" region="region1" style="style0">那我们这里怎么办？</p>
+<p xml:id="subtitle152" begin="7376666666t" end="7400416666t" region="region1" style="style0">你来带领我们的消防队</p>
+<p xml:id="subtitle153" begin="7421250000t" end="7434166666t" region="region1" style="style0">哪里可以</p>
+<p xml:id="subtitle154" begin="7437500000t" end="7448750000t" region="region1" style="style0">我跟你一起去</p>
+<p xml:id="subtitle155" begin="7458333333t" end="7473750000t" region="region1" style="style0">你还想跟着我多久？</p>
+<p xml:id="subtitle156" begin="7478333333t" end="7491250000t" region="region1" style="style0">你可以的 阿米尔</p>
+<p xml:id="subtitle157" begin="7504583333t" end="7518750000t" region="region1" style="style0">看看他们</p>
+<p xml:id="subtitle158" begin="7557500000t" end="7583750000t" region="region1" style="style0">他们需要一个队长</p>
+<p xml:id="subtitle159" begin="7595416666t" end="7610416666t" region="region1" style="style0">证明给他们看</p>
+<p xml:id="subtitle160" begin="7611250000t" end="7637500000t" region="region1" style="style0">你不是普通的消防员</p>
+<p xml:id="subtitle161" begin="7656666666t" end="7683333333t" region="region1" style="style0">让你已故的父亲为你骄傲</p>
+<p xml:id="subtitle162" begin="7726666666t" end="7752916666t" region="region1" style="style0">也让你自己为你自己骄傲</p>
+<p xml:id="subtitle163" begin="7935833333t" end="7977083333t" region="region1" style="style0">（消防救援）</p>
+<p xml:id="subtitle164" begin="7999166666t" end="8020416666t" region="region1" style="style0">嗨！</p>
+<p xml:id="subtitle165" begin="8038750000t" end="8057500000t" region="region1" style="style0">乔丹 穿上完整的防火服</p>
+<p xml:id="subtitle166" begin="8066250000t" end="8077500000t" region="region1" style="style0">我吗？</p>
+<p xml:id="subtitle167" begin="8088333333t" end="8099166666t" region="region1" style="style0">好的 小朋友们</p>
+<p xml:id="subtitle168" begin="8102083333t" end="8121250000t" region="region1" style="style0">这是消防员在灭火时</p>
+<p xml:id="subtitle169" begin="8122083333t" end="8131666666t" region="region1" style="style0">穿的的全套装备</p>
+<p xml:id="subtitle170" begin="8135000000t" end="8157083333t" region="region1" style="style0">它叫做PPE</p>
+<p xml:id="subtitle171" begin="8160416666t" end="8180833333t" region="region1" style="style0">个人防护装备</p>
+<p xml:id="subtitle172" begin="8184583333t" end="8198750000t" region="region1" style="style0">这整身装备有多重？</p>
+<p xml:id="subtitle173" begin="8200000000t" end="8217083333t" region="region1" style="style0">大约25公斤</p>
+<p xml:id="subtitle174" begin="8217916666t" end="8235833333t" region="region1" style="style0">但不包括其他工具</p>
+<p xml:id="subtitle175" begin="8248750000t" end="8280416666t" region="region1" style="style0">所以消防员必须很强壮对吗？</p>
+<p xml:id="subtitle176" begin="8283750000t" end="8295416666t" region="region1" style="style0">对</p>
+<p xml:id="subtitle177" begin="8296250000t" end="8322083333t" region="region1" style="style0">当消防员进入着火的建筑</p>
+<p xml:id="subtitle178" begin="8323750000t" end="8342083333t" region="region1" style="style0">穿戴着这身衣服和面罩</p>
+<p xml:id="subtitle179" begin="8345833333t" end="8362500000t" region="region1" style="style0">我们的视线是非常受限的</p>
+<p xml:id="subtitle180" begin="8373333333t" end="8387500000t" region="region1" style="style0">还有别的问题吗？</p>
+<p xml:id="subtitle181" begin="8391666666t" end="8401250000t" region="region1" style="style0">没有了</p>
+<p xml:id="subtitle182" begin="8430000000t" end="8438333333t" region="region1" style="style0">小心</p>
+<p xml:id="subtitle183" begin="8460833333t" end="8475833333t" region="region1" style="style0">上面这里有切割工具</p>
+<p xml:id="subtitle184" begin="8476666666t" end="8492500000t" region="region1" style="style0">小朋友 告诉你们</p>
+<p xml:id="subtitle185" begin="8493333333t" end="8506666666t" region="region1" style="style0">后面这部分叫做队员坐舱</p>
+<p xml:id="subtitle186" begin="8509583333t" end="8533750000t" region="region1" style="style0">我需要确保所有水泵的压力正常</p>
+<p xml:id="subtitle187" begin="8543333333t" end="8573333333t" region="region1" style="style0">-放置的时候要像这样用力按下去<br/>-对</p>
+<p xml:id="subtitle188" begin="8592916666t" end="8617500000t" region="region1" style="style0">笑一个 老师要拍照了！笑一笑！</p>
+<p xml:id="subtitle189" begin="8618333333t" end="8670416666t" region="region1" style="style0">现在我们来示范一下<br/>如何用水管和喷嘴灭火 好吗？</p>
+<p xml:id="subtitle190" begin="8678750000t" end="8695416666t" region="region1" style="style0">这个喷嘴有水盾模式</p>
+<p xml:id="subtitle191" begin="8697500000t" end="8726666666t" region="region1" style="style0">当火焰接近我们时</p>
+<p xml:id="subtitle192" begin="8727916666t" end="8762916666t" region="region1" style="style0">水盾模式可以保护我们<br/>这样我们都安全了</p>
+<p xml:id="subtitle193" begin="8767500000t" end="8778750000t" region="region1" style="style0">哇！</p>
+<p xml:id="subtitle194" begin="8873750000t" end="8886666666t" region="region1" style="style0">向前走两步</p>
+<p xml:id="subtitle195" begin="8887500000t" end="8897500000t" region="region1" style="style0">一、二</p>
+<p xml:id="subtitle196" begin="8898750000t" end="8919166666t" region="region1" style="style0">-这里？<br/>-再往一些 好的</p>
+<p xml:id="subtitle197" begin="8920000000t" end="8929583333t" region="region1" style="style0">准备好了吗？</p>
+<p xml:id="subtitle198" begin="8934583333t" end="8945833333t" region="region1" style="style0">-是的<br/>-好的</p>
+<p xml:id="subtitle199" begin="8984583333t" end="9014583333t" region="region1" style="style0">再往里面走 好的</p>
+<p xml:id="subtitle200" begin="9041250000t" end="9051666666t" region="region1" style="style0">还行吗？</p>
+<p xml:id="subtitle201" begin="9087500000t" end="9104583333t" region="region1" style="style0">队员们 我们五分钟后出发</p>
+<p xml:id="subtitle202" begin="9105833333t" end="9117500000t" region="region1" style="style0">好的 队长</p>
+<p xml:id="subtitle203" begin="9118333333t" end="9142083333t" region="region1" style="style0">-愿真主赐你平安<br/>-也愿你同样平安</p>
+<p xml:id="subtitle204" begin="9177083333t" end="9195416666t" region="region1" style="style0">-嗨 老师<br/>-我叫穆斯蒂卡</p>
+<p xml:id="subtitle205" begin="9200000000t" end="9210833333t" region="region1" style="style0">阿米尔</p>
+<p xml:id="subtitle206" begin="9214583333t" end="9230000000t" region="region1" style="style0">谢谢你们的到来</p>
+<p xml:id="subtitle207" begin="9230833333t" end="9248750000t" region="region1" style="style0">教导小朋友们</p>
+<p xml:id="subtitle208" begin="9249583333t" end="9268750000t" region="region1" style="style0">我看到他们今天很兴奋</p>
+<p xml:id="subtitle209" begin="9273333333t" end="9288750000t" region="region1" style="style0">是的 我也很兴奋</p>
+<p xml:id="subtitle210" begin="9301666666t" end="9325000000t" region="region1" style="style0">-什么？<br/>-不是 我是说…</p>
+<p xml:id="subtitle211" begin="9327500000t" end="9365000000t" region="region1" style="style0">我也很高兴教这些孩子<br/>关于消防员的工作</p>
+<p xml:id="subtitle212" begin="9373333333t" end="9392916666t" region="region1" style="style0">-志愿工作<br/>-是的</p>
+<p xml:id="subtitle213" begin="9393750000t" end="9406666666t" region="region1" style="style0">是高尚的工作</p>
+<p xml:id="subtitle214" begin="9415833333t" end="9435416666t" region="region1" style="style0">谢谢 你的工作也一样高尚</p>
+<p xml:id="subtitle215" begin="9448750000t" end="9460833333t" region="region1" style="style0">也是</p>
+<p xml:id="subtitle216" begin="9472916666t" end="9520416666t" region="region1" style="style0">这车我能开吗？</p>
+<p xml:id="subtitle217" begin="9544583333t" end="9558750000t" region="region1" style="style0">民众是不被允许的</p>
+<p xml:id="subtitle218" begin="9563750000t" end="9573750000t" region="region1" style="style0">但是如果你愿意</p>
+<p xml:id="subtitle219" begin="9574583333t" end="9591250000t" region="region1" style="style0">我来开 你可以坐旁边</p>
+<p xml:id="subtitle220" begin="9595416666t" end="9604583333t" region="region1" style="style0">随时都可以</p>
+<p xml:id="subtitle221" begin="9606666666t" end="9618333333t" region="region1" style="style0">-任何时候？<br/>-是的</p>
+<p xml:id="subtitle222" begin="9626666666t" end="9635833333t" region="region1" style="style0">现在可以吗？</p>
+<p xml:id="subtitle223" begin="9644583333t" end="9654166666t" region="region1" style="style0">现在？</p>
+<p xml:id="subtitle224" begin="9694166666t" end="9705833333t" region="region1" style="style0">-穆斯蒂卡老师<br/>-是</p>
+<p xml:id="subtitle225" begin="9706666666t" end="9718333333t" region="region1" style="style0">我来帮你们拍张照吧？</p>
+<p xml:id="subtitle226" begin="9728333333t" end="9748333333t" region="region1" style="style0">-我们俩？<br/>-对 留作纪念</p>
+<p xml:id="subtitle227" begin="9756250000t" end="9765000000t" region="region1" style="style0">可以吗？</p>
+<p xml:id="subtitle228" begin="9772083333t" end="9782083333t" region="region1" style="style0">可以</p>
+<p xml:id="subtitle229" begin="9782916666t" end="9801666666t" region="region1" style="style0">好呀 这不经常有</p>
+<p xml:id="subtitle230" begin="9802500000t" end="9815833333t" region="region1" style="style0">不要只拍他们</p>
+<p xml:id="subtitle231" begin="9816666666t" end="9836250000t" region="region1" style="style0">我们也要拍</p>
+<p xml:id="subtitle232" begin="9837083333t" end="9862500000t" region="region1" style="style0">-可以吗 穆斯蒂卡老师？<br/>-当然！可以！</p>
+<p xml:id="subtitle233" begin="9863333333t" end="9875416666t" region="region1" style="style0">你们也要一起吗？</p>
+<p xml:id="subtitle234" begin="9876250000t" end="9888333333t" region="region1" style="style0">-是的！<br/>-当然！</p>
+<p xml:id="subtitle235" begin="9889166666t" end="9920833333t" region="region1" style="style0">好吧 一、二、三</p>
+<p xml:id="subtitle236" begin="9930000000t" end="9947500000t" region="region1" style="style0">再见</p>
+<p xml:id="subtitle237" begin="9948333333t" end="9979583333t" region="region1" style="style0">-谢谢你们 消防员哥哥！<br/>-谢谢！</p>
+<p xml:id="subtitle238" begin="10018333333t" end="10030833333t" region="region1" style="style0">我们回去吧！</p>
+<p xml:id="subtitle239" begin="10076666666t" end="10096666666t" region="region1" style="style0">（布城第14区消防救援站）</p>
+<p xml:id="subtitle240" begin="10172500000t" end="10220833333t" region="region1" style="style0">由于越来越多的业者使用氮气</p>
+<p xml:id="subtitle241" begin="10229166666t" end="10265000000t" region="region1" style="style0">有关这种气体发生的事故越来越多</p>
+<p xml:id="subtitle242" begin="10265833333t" end="10305416666t" region="region1" style="style0">这里有人可以详细讲解一下氮气吗？</p>
+<p xml:id="subtitle243" begin="10323750000t" end="10363750000t" region="region1" style="style0">因为氮气是无臭无味的气体</p>
+<p xml:id="subtitle244" begin="10364583333t" end="10404583333t" region="region1" style="style0">一旦泄漏 特别是在封闭空间</p>
+<p xml:id="subtitle245" begin="10406250000t" end="10424166666t" region="region1" style="style0">氮气可能非常危险</p>
+<p xml:id="subtitle246" begin="10425000000t" end="10450416666t" region="region1" style="style0">因为这种气体会取代空气中的氧气</p>
+<p xml:id="subtitle247" begin="10451666666t" end="10473750000t" region="region1" style="style0">并导致窒息</p>
+<p xml:id="subtitle248" begin="10483333333t" end="10495833333t" region="region1" style="style0">真了不起</p>
+<p xml:id="subtitle249" begin="10500833333t" end="10547916666t" region="region1" style="style0">好了 我们继续看下一个影片</p>
+<p xml:id="subtitle250" begin="10583333333t" end="10595833333t" region="region1" style="style0">进行评估！</p>
+<p xml:id="subtitle251" begin="10611666666t" end="10622500000t" region="region1" style="style0">稳固它！</p>
+<p xml:id="subtitle252" begin="10645833333t" end="10656250000t" region="region1" style="style0">抬起来！</p>
+<p xml:id="subtitle253" begin="10705833333t" end="10715000000t" region="region1" style="style0">射门！</p>
+<p xml:id="subtitle254" begin="10735833333t" end="10748333333t" region="region1" style="style0">敲破窗口！</p>
+<p xml:id="subtitle255" begin="10757083333t" end="10765416666t" region="region1" style="style0">安全！</p>
+<p xml:id="subtitle256" begin="10767500000t" end="10782500000t" region="region1" style="style0">女士 像平时一样呼吸</p>
+<p xml:id="subtitle257" begin="10786250000t" end="10797083333t" region="region1" style="style0">完成医护！</p>
+<p xml:id="subtitle258" begin="10797916666t" end="10810416666t" region="region1" style="style0">敲破窗口！</p>
+<p xml:id="subtitle259" begin="10872500000t" end="10883750000t" region="region1" style="style0">46！</p>
+<p xml:id="subtitle260" begin="10884583333t" end="10899166666t" region="region1" style="style0">太好了 兄弟！</p>
+<p xml:id="subtitle261" begin="10930416666t" end="10939583333t" region="region1" style="style0">切割器 进入！</p>
+<p xml:id="subtitle262" begin="10983333333t" end="11001666666t" region="region1" style="style0">乔丹 从上面开始切割！</p>
+<p xml:id="subtitle263" begin="11002500000t" end="11012500000t" region="region1" style="style0">不用 我已经开始了</p>
+<p xml:id="subtitle264" begin="11013333333t" end="11021666666t" region="region1" style="style0">这样更快</p>
+<p xml:id="subtitle265" begin="11022500000t" end="11036666666t" region="region1" style="style0">听从指示 乔丹！</p>
+<p xml:id="subtitle266" begin="11113750000t" end="11123333333t" region="region1" style="style0">射门！</p>
+<p xml:id="subtitle267" begin="11127083333t" end="11139166666t" region="region1" style="style0">进球了！</p>
+<p xml:id="subtitle268" begin="11190000000t" end="11208333333t" region="region1" style="style0">你为什么不听从指令？</p>
+<p xml:id="subtitle269" begin="11209166666t" end="11243750000t" region="region1" style="style0">因为我一向来都是从下面开始切割的</p>
+<p xml:id="subtitle270" begin="11247916666t" end="11274583333t" region="region1" style="style0">从上面或下面开始切割<br/>不都是一样吗？</p>
+<p xml:id="subtitle271" begin="11276666666t" end="11295416666t" region="region1" style="style0">这里的标准程序是从上面开始</p>
+<p xml:id="subtitle272" begin="11313333333t" end="11327916666t" region="region1" style="style0">知道你们之间的问题是什么吗？</p>
+<p xml:id="subtitle273" begin="11354583333t" end="11364583333t" region="region1" style="style0">自大</p>
+<p xml:id="subtitle274" begin="11374583333t" end="11396250000t" region="region1" style="style0">你们俩得自己解决这个问题</p>
+<p xml:id="subtitle275" begin="11517500000t" end="11528750000t" region="region1" style="style0">大家听着</p>
+<p xml:id="subtitle276" begin="11532500000t" end="11552083333t" region="region1" style="style0">我有一件事情要宣布</p>
+<p xml:id="subtitle277" begin="11564166666t" end="11574583333t" region="region1" style="style0">第一</p>
+<p xml:id="subtitle278" begin="11589166666t" end="11605833333t" region="region1" style="style0">我升职了</p>
+<p xml:id="subtitle279" begin="11664166666t" end="11690833333t" region="region1" style="style0">我将被调往南部分局</p>
+<p xml:id="subtitle280" begin="11720000000t" end="11728750000t" region="region1" style="style0">明白的 队长</p>
+<p xml:id="subtitle281" begin="11730416666t" end="11761666666t" region="region1" style="style0">无论如何 祝你前程似锦</p>
+<p xml:id="subtitle282" begin="11767083333t" end="11777083333t" region="region1" style="style0">谢谢</p>
+<p xml:id="subtitle283" begin="11785833333t" end="11809166666t" region="region1" style="style0">队长 你什么时候调去那边？</p>
+<p xml:id="subtitle284" begin="11813333333t" end="11821666666t" region="region1" style="style0">一个月后</p>
+<p xml:id="subtitle285" begin="11842500000t" end="11850833333t" region="region1" style="style0">干嘛愁眉苦脸？</p>
+<p xml:id="subtitle286" begin="11859166666t" end="11872083333t" region="region1" style="style0">我们还是可以一起骑车的</p>
+<p xml:id="subtitle287" begin="11873333333t" end="11886666666t" region="region1" style="style0">好</p>
+<p xml:id="subtitle288" begin="11892500000t" end="11902916666t" region="region1" style="style0">太好了</p>
+<p xml:id="subtitle289" begin="11912916666t" end="11929583333t" region="region0" style="style0">我们是？</p>
+<p xml:id="subtitle290" begin="11931250000t" end="11960000000t" region="region1" style="style0">赤红战士！</p>
+<p xml:id="subtitle291" begin="11980000000t" end="11992916666t" region="region1" style="style0">恭喜你 队长！</p>
+<p xml:id="subtitle292" begin="12002916666t" end="12011250000t" region="region1" style="style0">回头记得请吃饭</p>
+<p xml:id="subtitle293" begin="12012083333t" end="12023333333t" region="region1" style="style0">-记得请我们吃饭<br/>-好</p>
+<p xml:id="subtitle294" begin="12024166666t" end="12051250000t" region="region1" style="style0">-恭喜！<br/>-谢谢！</p>
+<p xml:id="subtitle295" begin="12052916666t" end="12061250000t" region="region1" style="style0">恭喜你 队长！</p>
+<p xml:id="subtitle296" begin="12069166666t" end="12088750000t" region="region1" style="style0">-恭喜你 队长！<br/>-谢谢！</p>
+<p xml:id="subtitle297" begin="12089583333t" end="12097916666t" region="region1" style="style0">谢谢</p>
+<p xml:id="subtitle298" begin="12098750000t" end="12110000000t" region="region1" style="style0">乔丹</p>
+<p xml:id="subtitle299" begin="12119166666t" end="12135000000t" region="region1" style="style0">你知道我们的标准程序</p>
+<p xml:id="subtitle300" begin="12135833333t" end="12153750000t" region="region1" style="style0">是从上面开始切割 对吧？</p>
+<p xml:id="subtitle301" begin="12166250000t" end="12182916666t" region="region1" style="style0">是的 我知道 队长</p>
+<p xml:id="subtitle302" begin="12197916666t" end="12217083333t" region="region1" style="style0">你不需要证明什么</p>
+<p xml:id="subtitle303" begin="12221250000t" end="12245000000t" region="region1" style="style0">因为你已经是A队的一员</p>
+<p xml:id="subtitle304" begin="12277083333t" end="12292083333t" region="region1" style="style0">谢谢你 队长</p>
+<p xml:id="subtitle305" begin="12399583333t" end="12411666666t" region="region1" style="style0">刺猬怎么办？</p>
+<p xml:id="subtitle306" begin="12414583333t" end="12425833333t" region="region1" style="style0">刺猬也跟你一起走吗？</p>
+<p xml:id="subtitle307" begin="12426666666t" end="12440833333t" region="region1" style="style0">刺猬当然会跟我走</p>
+<p xml:id="subtitle308" begin="12450833333t" end="12470833333t" region="region1" style="style0">你去找新的吉祥物吧</p>
+<p xml:id="subtitle309" begin="12471666666t" end="12490000000t" region="region1" style="style0">你可以用你女朋友们的名字</p>
+<p xml:id="subtitle310" begin="12490833333t" end="12507500000t" region="region1" style="style0">来命名那个新的吉祥物</p>
+<p xml:id="subtitle311" begin="12513750000t" end="12529583333t" region="region1" style="style0">女朋友们？</p>
+<p xml:id="subtitle312" begin="12530416666t" end="12554166666t" region="region1" style="style0">我没有女朋友 我还是单身</p>
+<p xml:id="subtitle313" begin="12558333333t" end="12571666666t" region="region1" style="style0">-真的吗？<br/>-真的</p>
+<p xml:id="subtitle314" begin="12573750000t" end="12595833333t" region="region1" style="style0">赛菲克说那位女老师很漂亮</p>
+<p xml:id="subtitle315" begin="12598750000t" end="12615000000t" region="region1" style="style0">你该不会没要她的电话号码吧？</p>
+<p xml:id="subtitle316" begin="12632916666t" end="12643333333t" region="region1" style="style0">没有</p>
+<p xml:id="subtitle317" begin="12650833333t" end="12670833333t" region="region1" style="style0">那天没时间 我很忙</p>
+<p xml:id="subtitle318" begin="12688333333t" end="12715833333t" region="region1" style="style0">没时间还是你胆小？</p>
+<p xml:id="subtitle319" begin="12717916666t" end="12750833333t" region="region1" style="style0">拜托 我是阿米尔 我可不是胆小鬼</p>
+<p xml:id="subtitle320" begin="12765000000t" end="12780416666t" region="region1" style="style0">但你要记住</p>
+<p xml:id="subtitle321" begin="12792500000t" end="12825416666t" region="region0" style="style0">当我们穿上这身制服<br/>我们就是一家人</p>
+<p xml:id="subtitle322" begin="12847083333t" end="12877500000t" region="region0" style="style0">你要努力才会被认可尊重</p>
+<p xml:id="subtitle323" begin="12906250000t" end="12917083333t" region="region1" style="style0">我明白</p>
+<p xml:id="subtitle324" begin="12945000000t" end="12953750000t" region="region1" style="style0">先锋入场</p>
+<p xml:id="subtitle325" begin="12993333333t" end="13004583333t" region="region1" style="style0">誓不先退</p>
+<p xml:id="subtitle326" begin="13850416666t" end="13873333333t" region="region1" style="style0">埃迪 有四级紧急情况</p>
+<p xml:id="subtitle327" begin="13874166666t" end="13890000000t" region="region1" style="style0">必须马上出发</p>
+<p xml:id="subtitle328" begin="13890833333t" end="13907916666t" region="region1" style="style0">-哪里？<br/>-关丹</p>
+<p xml:id="subtitle329" begin="14087500000t" end="14110416666t" region="region1" style="style0">已目视到目的地</p>
+<p xml:id="subtitle330" begin="14247916666t" end="14275833333t" region="region1" style="style0">我们将降落在临时前线行动基地</p>
+<p xml:id="subtitle331" begin="14560416666t" end="14571250000t" region="region1" style="style0">装备都准备好了吗？</p>
+<p xml:id="subtitle332" begin="14572083333t" end="14597083333t" region="region1" style="style0">一切都收拾准备好了 队长</p>
+<p xml:id="subtitle333" begin="14597916666t" end="14607916666t" region="region1" style="style0">只待一声令下就出发</p>
+<p xml:id="subtitle334" begin="14608750000t" end="14617916666t" region="region1" style="style0">收到</p>
+<p xml:id="subtitle335" begin="14621250000t" end="14634583333t" region="region1" style="style0">阿米尔 让他们做好准备</p>
+<p xml:id="subtitle336" begin="14637500000t" end="14650833333t" region="region1" style="style0">是 长官！</p>
+<p xml:id="subtitle337" begin="14660416666t" end="14677083333t" region="region1" style="style0">现在行动！</p>
+<p xml:id="subtitle338" begin="14693333333t" end="14707083333t" region="region1" style="style0">行动起来！快！</p>
+<p xml:id="subtitle339" begin="14724583333t" end="14742500000t" region="region1" style="style0">埃迪 安瓦指挥官在等你</p>
+<p xml:id="subtitle340" begin="14748333333t" end="14761250000t" region="region1" style="style0">我刚才从上面看到</p>
+<p xml:id="subtitle341" begin="14762083333t" end="14775416666t" region="region1" style="style0">一号站的情况非常糟糕</p>
+<p xml:id="subtitle342" begin="14776250000t" end="14787500000t" region="region1" style="style0">你有收到任何最新消息吗？</p>
+<p xml:id="subtitle343" begin="14788333333t" end="14801666666t" region="region1" style="style0">据我所知只有三个站</p>
+<p xml:id="subtitle344" begin="14802500000t" end="14817916666t" region="region1" style="style0">有一个站靠近居民区</p>
+<p xml:id="subtitle345" begin="14818750000t" end="14840833333t" region="region1" style="style0">现在其他州的单位正在赶过来</p>
+<p xml:id="subtitle346" begin="14971666666t" end="14995000000t" region="region1" style="style0">长官 发生了什么事？</p>
+<p xml:id="subtitle347" begin="14995833333t" end="15025833333t" region="region1" style="style0">德士文主厂发生了一场爆炸</p>
+<p xml:id="subtitle348" begin="15026666666t" end="15045833333t" region="region1" style="style0">所有本地分队都在现场</p>
+<p xml:id="subtitle349" begin="15046666666t" end="15058333333t" region="region1" style="style0">控制着火势</p>
+<p xml:id="subtitle350" begin="15060833333t" end="15096250000t" region="region1" style="style0">A队和C队 我需要你们赶往二号站</p>
+<p xml:id="subtitle351" begin="15097083333t" end="15116666666t" region="region1" style="style0">B队还在路上</p>
+<p xml:id="subtitle352" begin="15117500000t" end="15146666666t" region="region1" style="style0">他们也会被派往二号站支援你们</p>
+<p xml:id="subtitle353" begin="15147500000t" end="15167500000t" region="region1" style="style0">第一站的火势</p>
+<p xml:id="subtitle354" begin="15169166666t" end="15187500000t" region="region1" style="style0">有可能会蔓延到二号站</p>
+<p xml:id="subtitle355" begin="15192916666t" end="15212916666t" region="region1" style="style0">所以你们要在那里做好准备</p>
+<p xml:id="subtitle356" begin="15214583333t" end="15237083333t" region="region1" style="style0">有没有办法能避免二号站爆炸？</p>
+<p xml:id="subtitle357" begin="15238333333t" end="15259166666t" region="region1" style="style0">我们还在等德士文的人员</p>
+<p xml:id="subtitle358" begin="15260000000t" end="15282500000t" region="region0" style="style0">那靠近金章镇的四号站呢 长官？</p>
+<p xml:id="subtitle359" begin="15285833333t" end="15307083333t" region="region1" style="style0">其他单位正在疏散金章镇的居民</p>
+<p xml:id="subtitle360" begin="15307916666t" end="15327083333t" region="region1" style="style0">我们会争取时间让他们撤离</p>
+<p xml:id="subtitle361" begin="15327916666t" end="15345833333t" region="region1" style="style0">目前我们能做的就只有这些</p>
+<p xml:id="subtitle362" begin="15374166666t" end="15383750000t" region="region1" style="style0">嘿</p>
+<p xml:id="subtitle363" begin="15390000000t" end="15398750000t" region="region1" style="style0">集中注意</p>
+<p xml:id="subtitle364" begin="15405416666t" end="15414166666t" region="region1" style="style0">听从指令</p>
+<p xml:id="subtitle365" begin="15423750000t" end="15432083333t" region="region1" style="style0">是 长官</p>
+<p xml:id="subtitle366" begin="15432916666t" end="15441250000t" region="region1" style="style0">大家听着！</p>
+<p xml:id="subtitle367" begin="15443333333t" end="15468750000t" region="region1" style="style0">二号站可能会被波及</p>
+<p xml:id="subtitle368" begin="15470416666t" end="15489583333t" region="region1" style="style0">如果那里发生爆炸<br/>我们必须控制火势</p>
+<p xml:id="subtitle369" begin="15507916666t" end="15535833333t" region="region1" style="style0">我们必须确保有足够的时间</p>
+<p xml:id="subtitle370" begin="15536666666t" end="15551666666t" region="region1" style="style0">让居民们安全撤离</p>
+<p xml:id="subtitle371" begin="15554166666t" end="15568333333t" region="region1" style="style0">-大家明白了吗？<br/>-明白 队长</p>
+<p xml:id="subtitle372" begin="15569166666t" end="15594583333t" region="region1" style="style0">-出发！<br/>-快！</p>
+<p xml:id="subtitle373" begin="15602083333t" end="15615833333t" region="region1" style="style0">快！</p>
+<p xml:id="subtitle374" begin="15760000000t" end="15777500000t" region="region1" style="style0">现在发生紧急情况</p>
+<p xml:id="subtitle375" begin="15783333333t" end="15800416666t" region="region1" style="style0">请离开这一片区域</p>
+<p xml:id="subtitle376" begin="15808333333t" end="15835833333t" region="region1" style="style0">随我们前往安全中心</p>
+<p xml:id="subtitle377" begin="15844583333t" end="15913750000t" region="region0" style="style0">（二号站）</p>
+<p xml:id="subtitle378" begin="15961250000t" end="15973333333t" region="region1" style="style0">下车！</p>
+<p xml:id="subtitle379" begin="16005000000t" end="16020000000t" region="region1" style="style0">消防控制中心 这里是A1队</p>
+<p xml:id="subtitle380" begin="16020833333t" end="16040833333t" region="region1" style="style0">我们已抵达二号站</p>
+<p xml:id="subtitle381" begin="16041666666t" end="16061666666t" region="region1" style="style0">-完毕<br/>-收到 A队</p>
+<p xml:id="subtitle382" begin="16062500000t" end="16081250000t" region="region1" style="style0">设立防线并做好准备</p>
+<p xml:id="subtitle383" begin="16082083333t" end="16096250000t" region="region1" style="style0">-收到<br/>-通话结束</p>
+<p xml:id="subtitle384" begin="16097083333t" end="16128333333t" region="region1" style="style0">长官 这位是德士文的首席执行官</p>
+<p xml:id="subtitle385" begin="16143750000t" end="16171666666t" region="region1" style="style0">我是消防副局长 现场指挥官安瓦</p>
+<p xml:id="subtitle386" begin="16178333333t" end="16192916666t" region="region1" style="style0">我是玛莲那</p>
+<p xml:id="subtitle387" begin="16194583333t" end="16217500000t" region="region1" style="style0">这是我们的首席工程师监督</p>
+<p xml:id="subtitle388" begin="16218333333t" end="16235416666t" region="region1" style="style0">-菲兹尔先生<br/>-长官</p>
+<p xml:id="subtitle389" begin="16240833333t" end="16270833333t" region="region1" style="style0">主厂的情况怎样？</p>
+<p xml:id="subtitle390" begin="16272083333t" end="16311250000t" region="region1" style="style0">那边的火势已经得到控制</p>
+<p xml:id="subtitle391" begin="16312500000t" end="16349583333t" region="region1" style="style0">可能还需要一两天才能完全扑灭</p>
+<p xml:id="subtitle392" begin="16350416666t" end="16360416666t" region="region1" style="style0">最重要的是</p>
+<p xml:id="subtitle393" begin="16362500000t" end="16398333333t" region="region1" style="style0">我们需要知道<br/>二号站管道的完整性如何</p>
+<p xml:id="subtitle394" begin="16427083333t" end="16438333333t" region="region0" style="style0">所以</p>
+<p xml:id="subtitle395" begin="16443333333t" end="16457083333t" region="region0" style="style0">风险是什么？</p>
+<p xml:id="subtitle396" begin="16458333333t" end="16479583333t" region="region1" style="style0">我们还没能打开阀门</p>
+<p xml:id="subtitle397" begin="16480416666t" end="16498750000t" region="region1" style="style0">来稳定管内压力</p>
+<p xml:id="subtitle398" begin="16499583333t" end="16512500000t" region="region1" style="style0">如果压力继续上升</p>
+<p xml:id="subtitle399" begin="16513333333t" end="16527083333t" region="region1" style="style0">该站可能会爆炸</p>
+<p xml:id="subtitle400" begin="16537916666t" end="16557500000t" region="region1" style="style0">长官 这可能会引发连锁效应</p>
+<p xml:id="subtitle401" begin="16580833333t" end="16604166666t" region="region1" style="style0">希山 我需要你和你的小队</p>
+<p xml:id="subtitle402" begin="16605000000t" end="16620833333t" region="region1" style="style0">去控制那边的情况</p>
+<p xml:id="subtitle403" begin="16625000000t" end="16635000000t" region="region1" style="style0">好的 队长</p>
+<p xml:id="subtitle404" begin="16672083333t" end="16680833333t" region="region1" style="style0">这个地方很大</p>
+<p xml:id="subtitle405" begin="16686250000t" end="16700833333t" region="region1" style="style0">我们人手够吗？</p>
+<p xml:id="subtitle406" begin="16704166666t" end="16718750000t" region="region1" style="style0">没关系 我们先设立外围防线</p>
+<p xml:id="subtitle407" begin="16719583333t" end="16731666666t" region="region1" style="style0">B队正在赶过来</p>
+<p xml:id="subtitle408" begin="16823750000t" end="16833750000t" region="region1" style="style0">水管！</p>
+<p xml:id="subtitle409" begin="16834583333t" end="16842916666t" region="region1" style="style0">准备好了！</p>
+<p xml:id="subtitle410" begin="17036250000t" end="17060833333t" region="region1" style="style0">长官 已连接二号站的<br/>无人机实时画面</p>
+<p xml:id="subtitle411" begin="17061666666t" end="17070416666t" region="region1" style="style0">好的</p>
+<p xml:id="subtitle412" begin="17071250000t" end="17085416666t" region="region0" style="style0">（目标温度）</p>
+<p xml:id="subtitle413" begin="17187083333t" end="17209166666t" region="region1" style="style0">长官 叫你的人马上离开</p>
+<p xml:id="subtitle414" begin="17336250000t" end="17358333333t" region="region1" style="style0">长官 这里发生了次爆！</p>
+<p xml:id="subtitle415" begin="17369583333t" end="17399166666t" region="region1" style="style0">压力快速飙升<br/>火势正向三号站蔓延！</p>
+<p xml:id="subtitle416" begin="17430416666t" end="17445000000t" region="region1" style="style0">有没有办法降低压力？</p>
+<p xml:id="subtitle417" begin="17445833333t" end="17454166666t" region="region1" style="style0">有</p>
+<p xml:id="subtitle418" begin="17455000000t" end="17480416666t" region="region1" style="style0">A队 这位是德士文的菲兹尔先生</p>
+<p xml:id="subtitle419" begin="17490833333t" end="17510416666t" region="region0" style="style0">必须手动打开阀门</p>
+<p xml:id="subtitle420" begin="17511666666t" end="17521666666t" region="region1" style="style0">-你确定吗？<br/>-确定</p>
+<p xml:id="subtitle421" begin="17550833333t" end="17581250000t" region="region0" style="style0">前往阀室 三号站的168号压缩室</p>
+<p xml:id="subtitle422" begin="17582083333t" end="17592500000t" region="region1" style="style0">收到 消防控制中心</p>
+<p xml:id="subtitle423" begin="17593333333t" end="17623333333t" region="region1" style="style0">A队 立刻前往三号站！通话结束！</p>
+<p xml:id="subtitle424" begin="17624583333t" end="17656250000t" region="region1" style="style0">好的 你们三个留在这里协助C队</p>
+<p xml:id="subtitle425" begin="17657083333t" end="17672916666t" region="region1" style="style0">其他人跟我来</p>
+<p xml:id="subtitle426" begin="17673750000t" end="17684166666t" region="region1" style="style0">好的 队长！</p>
+<p xml:id="subtitle427" begin="17710416666t" end="17720000000t" region="region1" style="style0">乔丹</p>
+<p xml:id="subtitle428" begin="17740000000t" end="17757083333t" region="region1" style="style0">无论发生什么事</p>
+<p xml:id="subtitle429" begin="17773750000t" end="17787500000t" region="region1" style="style0">优先考虑团队</p>
+<p xml:id="subtitle430" begin="17822500000t" end="17831666666t" region="region1" style="style0">明白 队长</p>
+<p xml:id="subtitle431" begin="17869583333t" end="17879166666t" region="region1" style="style0">快！</p>
+<p xml:id="subtitle432" begin="17887916666t" end="17925000000t" region="region1" style="style0">-向前推进！前进！<br/>-向前推进！前进！</p>
+<p xml:id="subtitle433" begin="17926250000t" end="17935833333t" region="region1" style="style0">向前推进！</p>
+<p xml:id="subtitle434" begin="17956250000t" end="17972916666t" region="region1" style="style0">三号站压力正在上升</p>
+<p xml:id="subtitle435" begin="17975416666t" end="17991666666t" region="region1" style="style0">但温度仍然稳定</p>
+<p xml:id="subtitle436" begin="18122500000t" end="18153333333t" region="region1" style="style0">对不起 先生 我的卡车坏了<br/>完全动不了</p>
+<p xml:id="subtitle437" begin="18157083333t" end="18184583333t" region="region1" style="style0">队长 道路太窄了 消防车过不去</p>
+<p xml:id="subtitle438" begin="18190416666t" end="18207083333t" region="region1" style="style0">好的 先生 请您回到车上</p>
+<p xml:id="subtitle439" begin="18207916666t" end="18227916666t" region="region1" style="style0">帮忙把方向盘往左转</p>
+<p xml:id="subtitle440" begin="18228750000t" end="18242500000t" region="region1" style="style0">-好<br/>-可以吗？</p>
+<p xml:id="subtitle441" begin="18243333333t" end="18259166666t" region="region1" style="style0">-我们来推<br/>-好的 队长</p>
+<p xml:id="subtitle442" begin="18282916666t" end="18303750000t" region="region1" style="style0">一、二</p>
+<p xml:id="subtitle443" begin="18421666666t" end="18444166666t" region="region1" style="style0">一、二、三！</p>
+<p xml:id="subtitle444" begin="18448750000t" end="18468333333t" region="region1" style="style0">扎鲁 来帮忙</p>
+<p xml:id="subtitle445" begin="18506250000t" end="18527083333t" region="region1" style="style0">推！</p>
+<p xml:id="subtitle446" begin="18534583333t" end="18554583333t" region="region1" style="style0">-推！<br/>-推！</p>
+<p xml:id="subtitle447" begin="18570833333t" end="18582083333t" region="region1" style="style0">再推！</p>
+<p xml:id="subtitle448" begin="18633750000t" end="18653750000t" region="region1" style="style0">桑杰 把消防车开过来</p>
+<p xml:id="subtitle449" begin="18687500000t" end="18699166666t" region="region1" style="style0">谢谢大家</p>
+<p xml:id="subtitle450" begin="18700000000t" end="18711250000t" region="region1" style="style0">出发！</p>
+<p xml:id="subtitle451" begin="18814583333t" end="18847500000t" region="region0" style="style0">（三号站）</p>
+<p xml:id="subtitle452" begin="18850000000t" end="18861666666t" region="region0" style="style0">快！</p>
+<p xml:id="subtitle453" begin="18862500000t" end="18878750000t" region="region0" style="style0">A队 情况如何？</p>
+<p xml:id="subtitle454" begin="18879583333t" end="18892083333t" region="region1" style="style0">消防控制中心 这里是A1队</p>
+<p xml:id="subtitle455" begin="18892916666t" end="18905833333t" region="region1" style="style0">我们已经抵达三号站</p>
+<p xml:id="subtitle456" begin="18906666666t" end="18932083333t" region="region1" style="style0">准备进入压缩机大楼 完毕</p>
+<p xml:id="subtitle457" begin="18934166666t" end="18984583333t" region="region1" style="style0">A队 打开二楼外平台处的<br/>四个红色阀门</p>
+<p xml:id="subtitle458" begin="18990416666t" end="19003750000t" region="region0" style="style0">收到 消防控制中心</p>
+<p xml:id="subtitle459" begin="19028750000t" end="19039166666t" region="region0" style="style0">铁撬</p>
+<p xml:id="subtitle460" begin="19055000000t" end="19064166666t" region="region1" style="style0">还有多少时间？</p>
+<p xml:id="subtitle461" begin="19065000000t" end="19083750000t" region="region1" style="style0">大概五到十分钟</p>
+<p xml:id="subtitle462" begin="19084583333t" end="19095416666t" region="region1" style="style0">如果没什么意外的话</p>
+<p xml:id="subtitle463" begin="19226666666t" end="19254166666t" region="region1" style="style0">赛菲克 乔丹<br/>你们到那边去 红色阀门那里</p>
+<p xml:id="subtitle464" begin="19255000000t" end="19274166666t" region="region1" style="style0">打开后全部回到消防车那里集合</p>
+<p xml:id="subtitle465" begin="19275000000t" end="19287500000t" region="region1" style="style0">-明白吗？<br/>-明白 队长！</p>
+<p xml:id="subtitle466" begin="19288333333t" end="19304583333t" region="region1" style="style0">-阿米尔 跟着我！<br/>-是</p>
+<p xml:id="subtitle467" begin="19350833333t" end="19360833333t" region="region1" style="style0">好紧</p>
+<p xml:id="subtitle468" begin="19427500000t" end="19465000000t" region="region1" style="style0">-向前推进 前进！<br/>-向前推进 前进！</p>
+<p xml:id="subtitle469" begin="19475833333t" end="19497500000t" region="region1" style="style0">B队 向前推进 前进！</p>
+<p xml:id="subtitle470" begin="19498333333t" end="19517916666t" region="region1" style="style0">向前推进 前进！</p>
+<p xml:id="subtitle471" begin="19519583333t" end="19535416666t" region="region1" style="style0">B队 保持！</p>
+<p xml:id="subtitle472" begin="19713333333t" end="19723750000t" region="region1" style="style0">让一让</p>
+<p xml:id="subtitle473" begin="19769583333t" end="19780416666t" region="region1" style="style0">目前警报等级已升级</p>
+<p xml:id="subtitle474" begin="19782500000t" end="19797083333t" region="region1" style="style0">由于二号站发生爆炸</p>
+<p xml:id="subtitle475" begin="19797916666t" end="19811666666t" region="region1" style="style0">形势变得越来越危急</p>
+<p xml:id="subtitle476" begin="19813750000t" end="19842083333t" region="region1" style="style0">疏散工作也还在进行当中</p>
+<p xml:id="subtitle477" begin="19842916666t" end="19860833333t" region="region1" style="style0">如果三号站也发生爆炸</p>
+<p xml:id="subtitle478" begin="19861666666t" end="19884166666t" region="region1" style="style0">乌绒巴西新村将会受到影响</p>
+<p xml:id="subtitle479" begin="19930833333t" end="19940833333t" region="region1" style="style0">好了！</p>
+<p xml:id="subtitle480" begin="19947500000t" end="19958333333t" region="region1" style="style0">一号阀门已开启！</p>
+<p xml:id="subtitle481" begin="19962500000t" end="19984583333t" region="region1" style="style0">压力降低了！</p>
+<p xml:id="subtitle482" begin="20012916666t" end="20026250000t" region="region1" style="style0">消防控制中心 这里是B队</p>
+<p xml:id="subtitle483" begin="20027916666t" end="20044166666t" region="region1" style="style0">二号站的火势已被控制</p>
+<p xml:id="subtitle484" begin="20061250000t" end="20072500000t" region="region1" style="style0">向前推进 前进！</p>
+<p xml:id="subtitle485" begin="20073333333t" end="20090000000t" region="region1" style="style0">向前推进 前进！</p>
+<p xml:id="subtitle486" begin="20114166666t" end="20127083333t" region="region1" style="style0">一、二</p>
+<p xml:id="subtitle487" begin="20203333333t" end="20212916666t" region="region1" style="style0">好了！</p>
+<p xml:id="subtitle488" begin="20236666666t" end="20257916666t" region="region1" style="style0">为什么压力会上升得这么快？</p>
+<p xml:id="subtitle489" begin="20261250000t" end="20282916666t" region="region1" style="style0">二号站的火势</p>
+<p xml:id="subtitle490" begin="20283750000t" end="20317083333t" region="region1" style="style0">将压力推向了三号站</p>
+<p xml:id="subtitle491" begin="20325000000t" end="20348333333t" region="region1" style="style0">三号站可能会爆炸</p>
+<p xml:id="subtitle492" begin="20368333333t" end="20380416666t" region="region1" style="style0">A队 报告情况</p>
+<p xml:id="subtitle493" begin="20386666666t" end="20408750000t" region="region1" style="style0">长官 还有一个阀门没打开</p>
+<p xml:id="subtitle494" begin="20410416666t" end="20434583333t" region="region1" style="style0">A队 立刻撤出你的队伍！</p>
+<p xml:id="subtitle495" begin="20435416666t" end="20454583333t" region="region1" style="style0">长官 如果不打开阀门<br/>会发生爆炸的！</p>
+<p xml:id="subtitle496" begin="20455416666t" end="20465416666t" region="region1" style="style0">村民们怎么办？</p>
+<p xml:id="subtitle497" begin="20466250000t" end="20482916666t" region="region1" style="style0">这是最后一个了 长官 最后一个！</p>
+<p xml:id="subtitle498" begin="20532500000t" end="20540833333t" region="region1" style="style0">好了！</p>
+<p xml:id="subtitle499" begin="20550833333t" end="20560833333t" region="region1" style="style0">别过来！</p>
+<p xml:id="subtitle500" begin="20691250000t" end="20702500000t" region="region1" style="style0">队长！</p>
+<p xml:id="subtitle501" begin="20810000000t" end="20821250000t" region="region1" style="style0">A队 能听到吗？</p>
+<p xml:id="subtitle502" begin="20956250000t" end="20966666666t" region="region1" style="style0">埃迪！</p>
+<p xml:id="subtitle503" begin="21015416666t" end="21024583333t" region="region1" style="style0">队长！</p>
+<p xml:id="subtitle504" begin="21025416666t" end="21035416666t" region="region1" style="style0">队长！</p>
+<p xml:id="subtitle505" begin="21075833333t" end="21085000000t" region="region1" style="style0">埃迪！</p>
+<p xml:id="subtitle506" begin="21087083333t" end="21102083333t" region="region1" style="style0">乔丹 带他们走！</p>
+<p xml:id="subtitle507" begin="21104166666t" end="21116666666t" region="region1" style="style0">埃迪！</p>
+<p xml:id="subtitle508" begin="21117500000t" end="21128333333t" region="region1" style="style0">埃迪！</p>
+<p xml:id="subtitle509" begin="21131250000t" end="21161666666t" region="region1" style="style0">真主至大！</p>
+<p xml:id="subtitle510" begin="21172916666t" end="21184583333t" region="region1" style="style0">我们要救他！</p>
+<p xml:id="subtitle511" begin="21188333333t" end="21200000000t" region="region1" style="style0">埃迪！</p>
+<p xml:id="subtitle512" begin="21217500000t" end="21237500000t" region="region1" style="style0">埃迪！</p>
+<p xml:id="subtitle513" begin="21247916666t" end="21281666666t" region="region1" style="style0">埃迪！</p>
+<p xml:id="subtitle514" begin="21282500000t" end="21304583333t" region="region1" style="style0">救埃迪啊！</p>
+<p xml:id="subtitle515" begin="21467500000t" end="21489166666t" region="region1" style="style0">三号站目前已稳定</p>
+<p xml:id="subtitle516" begin="21512083333t" end="21525000000t" region="region1" style="style0">A队向消防控制中心报告</p>
+<p xml:id="subtitle517" begin="21538333333t" end="21550000000t" region="region1" style="style0">（目标温度）</p>
+<p xml:id="subtitle518" begin="21553750000t" end="21566666666t" region="region1" style="style0">有一名队员殉职了</p>
+<p xml:id="subtitle519" begin="21596250000t" end="21605000000t" region="region1" style="style0">长官</p>
+<p xml:id="subtitle520" begin="21633333333t" end="21644166666t" region="region1" style="style0">我们失去了埃迪</p>
+<p xml:id="subtitle521" begin="21664583333t" end="21683333333t" region="region1" style="style0">针对德士文公司旗下</p>
+<p xml:id="subtitle522" begin="21684166666t" end="21738333333t" region="region1" style="style0">位于关丹的油气厂爆炸事件<br/>消防部门将展开调查</p>
+<p xml:id="subtitle523" begin="21740833333t" end="21773333333t" region="region1" style="style0">数名消防员在救援行动中受伤</p>
+<p xml:id="subtitle524" begin="21774166666t" end="21810416666t" region="region1" style="style0">与此同时 一名消防员<br/>阿末·罗赛迪 因公殉职</p>
+<p xml:id="subtitle525" begin="21813333333t" end="21835833333t" region="region1" style="style0">他已服役15年</p>
+<p xml:id="subtitle526" begin="21836666666t" end="21852500000t" region="region1" style="style0">并留下一位遗孀</p>
+<p xml:id="subtitle527" begin="21854166666t" end="21870416666t" region="region1" style="style0">目前消防部门正在调查事故原因</p>
+<p xml:id="subtitle528" begin="21871250000t" end="21906250000t" region="region1" style="style0">并采取进一步的安全措施</p>
+<p xml:id="subtitle529" begin="21955416666t" end="21981666666t" region="region1" style="style0">（阿末·罗赛迪·宾·阿末·罗斯兰<br/>高级消防官1）</p>
+<p xml:id="subtitle530" begin="22075416666t" end="22117916666t" region="region1" style="style0">我们来是为了向嫂子表示哀悼</p>
+<p xml:id="subtitle531" begin="22165000000t" end="22185416666t" region="region1" style="style0">并归还这些物品</p>
+<p xml:id="subtitle532" begin="22188750000t" end="22202916666t" region="region1" style="style0">这些都是…</p>
+<p xml:id="subtitle533" begin="22220000000t" end="22235000000t" region="region1" style="style0">埃迪的遗物</p>
+<p xml:id="subtitle534" begin="22378750000t" end="22395000000t" region="region1" style="style0">因为埃迪的牺牲</p>
+<p xml:id="subtitle535" begin="22407500000t" end="22425416666t" region="region1" style="style0">村民们才都安然无恙</p>
+<p xml:id="subtitle536" begin="22605416666t" end="22620416666t" region="region1" style="style0">你们知道吗？</p>
+<p xml:id="subtitle537" begin="22627916666t" end="22642916666t" region="region1" style="style0">他很爱你们所有人</p>
+<p xml:id="subtitle538" begin="22654166666t" end="22670416666t" region="region1" style="style0">他已经把这个部门</p>
+<p xml:id="subtitle539" begin="22678750000t" end="22699583333t" region="region1" style="style0">当作他的第二个家</p>
+<p xml:id="subtitle540" begin="22717916666t" end="22733333333t" region="region1" style="style0">把你们</p>
+<p xml:id="subtitle541" begin="22741666666t" end="22757500000t" region="region1" style="style0">都当作自己的家人</p>
+<p xml:id="subtitle542" begin="22806666666t" end="22821250000t" region="region1" style="style0">他总是对我说</p>
+<p xml:id="subtitle543" begin="22858750000t" end="22873750000t" region="region1" style="style0">除了我们</p>
+<p xml:id="subtitle544" begin="22893750000t" end="22938333333t" region="region1" style="style0">消防队和他的队伍<br/>也是他背负在肩膀上的重任</p>
+<p xml:id="subtitle545" begin="22950000000t" end="22967916666t" region="region1" style="style0">埃迪是我们的支柱</p>
+<p xml:id="subtitle546" begin="22987500000t" end="23007083333t" region="region1" style="style0">我们都欠他一条命</p>
+<p xml:id="subtitle547" begin="23040000000t" end="23055416666t" region="region1" style="style0">嫂子 只要我们还在</p>
+<p xml:id="subtitle548" begin="23073333333t" end="23085833333t" region="region1" style="style0">我们绝不会让他失望</p>
+<p xml:id="subtitle549" begin="23117083333t" end="23135000000t" region="region1" style="style0">你的指示就是他的指示</p>
+<p xml:id="subtitle550" begin="23159166666t" end="23175416666t" region="region1" style="style0">如果你需要任何帮助</p>
+<p xml:id="subtitle551" begin="23194166666t" end="23208750000t" region="region1" style="style0">我们都会在所不辞</p>
+<p xml:id="subtitle552" begin="23312500000t" end="23324166666t" region="region1" style="style0">乔丹！</p>
+<p xml:id="subtitle553" begin="23334583333t" end="23354583333t" region="region1" style="style0">阿米尔 乔丹</p>
+<p xml:id="subtitle554" begin="23355416666t" end="23365833333t" region="region1" style="style0">你们不要争吵</p>
+<p xml:id="subtitle555" begin="23366666666t" end="23381666666t" region="region1" style="style0">这样不好</p>
+<p xml:id="subtitle556" begin="23397500000t" end="23412083333t" region="region1" style="style0">你为什么阻止我？</p>
+<p xml:id="subtitle557" begin="23426666666t" end="23442916666t" region="region1" style="style0">因为那是埃迪的指示</p>
+<p xml:id="subtitle558" begin="23443750000t" end="23459583333t" region="region1" style="style0">你不想救埃迪 那是你的事</p>
+<p xml:id="subtitle559" begin="23466666666t" end="23477083333t" region="region1" style="style0">但你别阻拦我！</p>
+<p xml:id="subtitle560" begin="23477916666t" end="23491666666t" region="region1" style="style0">那是埃迪的指示</p>
+<p xml:id="subtitle561" begin="23499166666t" end="23519583333t" region="region1" style="style0">你就是个胆小鬼</p>
+<p xml:id="subtitle562" begin="23542916666t" end="23570000000t" region="region1" style="style0">-因为你 埃迪死了！你知道吗？<br/>-阿米尔！</p>
+<p xml:id="subtitle563" begin="23570833333t" end="23586666666t" region="region1" style="style0">你就是个胆小鬼！</p>
+<p xml:id="subtitle564" begin="23587500000t" end="23605416666t" region="region1" style="style0">阿米尔 那真的是埃迪的指示！</p>
+<p xml:id="subtitle565" begin="23606250000t" end="23620416666t" region="region1" style="style0">你闭嘴！</p>
+<p xml:id="subtitle566" begin="23649583333t" end="23666666666t" region="region1" style="style0">如果你不在这里</p>
+<p xml:id="subtitle567" begin="23667500000t" end="23679166666t" region="region1" style="style0">埃迪肯定还活着</p>
+<p xml:id="subtitle568" begin="23684583333t" end="23697083333t" region="region1" style="style0">我只是遵守指示</p>
+<p xml:id="subtitle569" begin="23700000000t" end="23717083333t" region="region1" style="style0">-遵守指示？<br/>-喂！</p>
+<p xml:id="subtitle570" begin="23717916666t" end="23727916666t" region="region1" style="style0">阿米尔！</p>
+<p xml:id="subtitle571" begin="23728750000t" end="23741250000t" region="region1" style="style0">-长官！<br/>-长官！</p>
+<p xml:id="subtitle572" begin="23760000000t" end="23770000000t" region="region1" style="style0">长官！</p>
+<p xml:id="subtitle573" begin="23790000000t" end="23807083333t" region="region1" style="style0">你们这是怎么回事！</p>
+<p xml:id="subtitle574" begin="23810416666t" end="23826666666t" region="region1" style="style0">埃迪才刚刚去世</p>
+<p xml:id="subtitle575" begin="23832500000t" end="23854166666t" region="region1" style="style0">你们就是这样尊重他的吗？</p>
+<p xml:id="subtitle576" begin="23860000000t" end="23870833333t" region="region1" style="style0">解散！</p>
+<p xml:id="subtitle577" begin="23879166666t" end="23888750000t" region="region1" style="style0">-是 长官<br/>-是</p>
+<p xml:id="subtitle578" begin="23889583333t" end="23897916666t" region="region1" style="style0">长官</p>
+<p xml:id="subtitle579" begin="23928333333t" end="23939583333t" region="region1" style="style0">阿米尔！</p>
+<p xml:id="subtitle580" begin="23958750000t" end="23970416666t" region="region1" style="style0">明天过来见我</p>
+<p xml:id="subtitle581" begin="24129166666t" end="24173333333t" region="region1" style="style0">埃迪的死与任何人无关</p>
+<p xml:id="subtitle582" begin="24182916666t" end="24202083333t" region="region1" style="style0">那是他自己承担的风险</p>
+<p xml:id="subtitle583" begin="24205416666t" end="24225833333t" region="region1" style="style0">是他自己做出的决定</p>
+<p xml:id="subtitle584" begin="24227916666t" end="24266250000t" region="region1" style="style0">乔丹只是听从埃迪的指示</p>
+<p xml:id="subtitle585" begin="24267083333t" end="24290416666t" region="region1" style="style0">这不是我们的处事方式</p>
+<p xml:id="subtitle586" begin="24292500000t" end="24309166666t" region="region1" style="style0">我们不会责怪自己的队友</p>
+<p xml:id="subtitle587" begin="24313333333t" end="24333750000t" region="region1" style="style0">我想让你暂时休假</p>
+<p xml:id="subtitle588" begin="24344583333t" end="24363750000t" region="region1" style="style0">休息一下</p>
+<p xml:id="subtitle589" begin="24367083333t" end="24385416666t" region="region1" style="style0">冷静思考一下</p>
+<p xml:id="subtitle590" begin="24387083333t" end="24401666666t" region="region1" style="style0">如果休假回来</p>
+<p xml:id="subtitle591" begin="24408333333t" end="24425416666t" region="region1" style="style0">你还是无法接受现实</p>
+<p xml:id="subtitle592" begin="24437916666t" end="24451250000t" region="region1" style="style0">你可以选择辞职</p>
+<p xml:id="subtitle593" begin="24482916666t" end="24492916666t" region="region1" style="style0">阿米尔</p>
+<p xml:id="subtitle594" begin="24504583333t" end="24524583333t" region="region1" style="style0">埃迪对你寄予厚望</p>
+<p xml:id="subtitle595" begin="24525416666t" end="24538333333t" region="region1" style="style0">希望你带领他的团队</p>
+<p xml:id="subtitle596" begin="24546666666t" end="24562083333t" region="region1" style="style0">别辜负他对你的期望</p>
+<p xml:id="subtitle597" begin="24586250000t" end="24604166666t" region="region1" style="style0">这是埃迪最爱的猫</p>
+<p xml:id="subtitle598" begin="24657500000t" end="24672500000t" region="region1" style="style0">阿米尔 答应我</p>
+<p xml:id="subtitle599" begin="24705833333t" end="24723750000t" region="region1" style="style0">好好照顾它 好吗？</p>
+<p xml:id="subtitle600" begin="25074583333t" end="25085833333t" region="region1" style="style0">愿真主赐你平安</p>
+<p xml:id="subtitle601" begin="25092083333t" end="25104166666t" region="region1" style="style0">也愿平安与你同在</p>
+<p xml:id="subtitle602" begin="25142083333t" end="25155416666t" region="region1" style="style0">-爷爷<br/>-好的</p>
+<p xml:id="subtitle603" begin="25167916666t" end="25188333333t" region="region1" style="style0">我的乖孙好久没回来了</p>
+<p xml:id="subtitle604" begin="25202500000t" end="25221666666t" region="region1" style="style0">-你还好吗？<br/>-感谢真主 一切安好</p>
+<p xml:id="subtitle605" begin="25224583333t" end="25236250000t" region="region1" style="style0">来吧 先进屋</p>
+<p xml:id="subtitle606" begin="25565000000t" end="25577083333t" region="region1" style="style0">怎么了 妈妈？</p>
+<p xml:id="subtitle607" begin="25727500000t" end="25755000000t" region="region1" style="style0">就算我去了那里 我们也依然是战友</p>
+<p xml:id="subtitle608" begin="25755833333t" end="25765000000t" region="region1" style="style0">直到永远</p>
+<p xml:id="subtitle609" begin="25830833333t" end="25862500000t" region="region1" style="style0">埃迪！</p>
+<p xml:id="subtitle610" begin="25915416666t" end="25940000000t" region="region1" style="style0">恳请全能的真主原谅</p>
+<p xml:id="subtitle611" begin="26579166666t" end="26590416666t" region="region1" style="style0">怎么了 阿米尔？</p>
+<p xml:id="subtitle612" begin="26591250000t" end="26603333333t" region="region1" style="style0">好了 走吧</p>
+<p xml:id="subtitle613" begin="26604166666t" end="26613750000t" region="region1" style="style0">埃迪？</p>
+<p xml:id="subtitle614" begin="26685000000t" end="26695416666t" region="region1" style="style0">埃迪？</p>
+<p xml:id="subtitle615" begin="26999166666t" end="27011250000t" region="region1" style="style0">我的天</p>
+<p xml:id="subtitle616" begin="27040416666t" end="27070416666t" region="region1" style="style0">-塔姆 你在这里啊？<br/>-胡先</p>
+<p xml:id="subtitle617" begin="27072500000t" end="27098750000t" region="region1" style="style0">你来得真早啊 胡先</p>
+<p xml:id="subtitle618" begin="27099583333t" end="27128333333t" region="region1" style="style0">-还有很多工作要做<br/>-天啊</p>
+<p xml:id="subtitle619" begin="27417083333t" end="27442916666t" region="region1" style="style0">嘿 我看你好像在沉思</p>
+<p xml:id="subtitle620" begin="27455833333t" end="27469166666t" region="region1" style="style0">你在想什么 阿米尔？</p>
+<p xml:id="subtitle621" begin="27492083333t" end="27509166666t" region="region1" style="style0">我想辞职 爷爷</p>
+<p xml:id="subtitle622" begin="27552083333t" end="27575000000t" region="region1" style="style0">当消防员很辛苦对吧？</p>
+<p xml:id="subtitle623" begin="27580416666t" end="27597916666t" region="region1" style="style0">世上最难的工作</p>
+<p xml:id="subtitle624" begin="27598750000t" end="27622083333t" region="region1" style="style0">就是肩负信任</p>
+<p xml:id="subtitle625" begin="27642916666t" end="27664583333t" region="region1" style="style0">那是一份重任</p>
+<p xml:id="subtitle626" begin="27669583333t" end="27704583333t" region="region1" style="style0">就好像别人的生命</p>
+<p xml:id="subtitle627" begin="27713333333t" end="27726250000t" region="region1" style="style0">掌握在我们手里</p>
+<p xml:id="subtitle628" begin="27733333333t" end="27761666666t" region="region1" style="style0">但那不正是你</p>
+<p xml:id="subtitle629" begin="27762500000t" end="27797916666t" region="region1" style="style0">当初选择当消防员的原因吗？</p>
+<p xml:id="subtitle630" begin="27809166666t" end="27844583333t" region="region1" style="style0">想要追随你已故父亲的脚步</p>
+<p xml:id="subtitle631" begin="27873750000t" end="27909583333t" region="region1" style="style0">不同的是 他知道这份职业的风险</p>
+<p xml:id="subtitle632" begin="27925000000t" end="27954583333t" region="region1" style="style0">他的热情从未动摇</p>
+<p xml:id="subtitle633" begin="27960000000t" end="28002916666t" region="region1" style="style0">他愿意接受一切结果</p>
+<p xml:id="subtitle634" begin="28017916666t" end="28031250000t" region="region1" style="style0">这不一样 爷爷</p>
+<p xml:id="subtitle635" begin="28041666666t" end="28054583333t" region="region1" style="style0">爷爷你不明白</p>
+<p xml:id="subtitle636" begin="28057500000t" end="28073333333t" region="region1" style="style0">我不明白什么？</p>
+<p xml:id="subtitle637" begin="28086250000t" end="28100416666t" region="region1" style="style0">死亡吗？</p>
+<p xml:id="subtitle638" begin="28147916666t" end="28163750000t" region="region1" style="style0">那你已故的奶奶呢？</p>
+<p xml:id="subtitle639" begin="28173333333t" end="28190416666t" region="region1" style="style0">她的死难道不是死吗？</p>
+<p xml:id="subtitle640" begin="28208333333t" end="28237916666t" region="region1" style="style0">你还觉得我不明白什么是死亡吗？</p>
+<p xml:id="subtitle641" begin="28272916666t" end="28287500000t" region="region1" style="style0">不是 我的意思是…</p>
+<p xml:id="subtitle642" begin="28288333333t" end="28320416666t" region="region1" style="style0">生死由天注定</p>
+<p xml:id="subtitle643" begin="28321250000t" end="28345000000t" region="region1" style="style0">难道不是吗？</p>
+<p xml:id="subtitle644" begin="28352916666t" end="28379583333t" region="region1" style="style0">消防员把别人的生命</p>
+<p xml:id="subtitle645" begin="28380416666t" end="28401250000t" region="region1" style="style0">看得比自己的生命更重要</p>
+<p xml:id="subtitle646" begin="28417083333t" end="28447916666t" region="region1" style="style0">这不就是消防员的准则吗？</p>
+<p xml:id="subtitle647" begin="28471250000t" end="28482500000t" region="region1" style="style0">但是</p>
+<p xml:id="subtitle648" begin="28492083333t" end="28506250000t" region="region1" style="style0">你仔细想一想</p>
+<p xml:id="subtitle649" begin="28522500000t" end="28542916666t" region="region1" style="style0">当你不在人世时</p>
+<p xml:id="subtitle650" begin="28543750000t" end="28558750000t" region="region1" style="style0">你希望把什么东西</p>
+<p xml:id="subtitle651" begin="28565833333t" end="28585000000t" region="region1" style="style0">传承下去</p>
+<p xml:id="subtitle652" begin="28667083333t" end="28698333333t" region="region1" style="style0">没想到是他的儿子</p>
+<p xml:id="subtitle653" begin="28699166666t" end="28712083333t" region="region1" style="style0">就是</p>
+<p xml:id="subtitle654" begin="28730416666t" end="28749583333t" region="region1" style="style0">他们也到了 胡先</p>
+<p xml:id="subtitle655" begin="28755416666t" end="28782916666t" region="region1" style="style0">-他们就是客人？<br/>-是的</p>
+<p xml:id="subtitle656" begin="28783750000t" end="28805000000t" region="region1" style="style0">人还挺多的</p>
+<p xml:id="subtitle657" begin="28806250000t" end="28838750000t" region="region1" style="style0">胡先 这是你的小费</p>
+<p xml:id="subtitle658" begin="28849583333t" end="28862916666t" region="region1" style="style0">谢谢</p>
+<p xml:id="subtitle659" begin="29119166666t" end="29146250000t" region="region1" style="style0">-送到孤儿院去？<br/>-是的</p>
+<p xml:id="subtitle660" begin="29154166666t" end="29167500000t" region="region1" style="style0">离这里也不远</p>
+<p xml:id="subtitle661" begin="29168333333t" end="29186666666t" region="region1" style="style0">我们来是为了送一些物资</p>
+<p xml:id="subtitle662" begin="29208750000t" end="29223750000t" region="region1" style="style0">你经常来这里吗？</p>
+<p xml:id="subtitle663" begin="29226250000t" end="29255833333t" region="region1" style="style0">也没有 这才第二次</p>
+<p xml:id="subtitle664" begin="29263333333t" end="29295833333t" region="region1" style="style0">我们会去任何需要帮助的社区</p>
+<p xml:id="subtitle665" begin="29322083333t" end="29332083333t" region="region1" style="style0">就是这里</p>
+<p xml:id="subtitle666" begin="29336250000t" end="29346250000t" region="region1" style="style0">嗨</p>
+<p xml:id="subtitle667" begin="29350000000t" end="29368333333t" region="region1" style="style0">-放这里？<br/>-对 就这里</p>
+<p xml:id="subtitle668" begin="29369166666t" end="29387916666t" region="region1" style="style0">-谢谢你<br/>-谢谢你</p>
+<p xml:id="subtitle669" begin="29398750000t" end="29411666666t" region="region1" style="style0">这位是丽莎医生</p>
+<p xml:id="subtitle670" begin="29416666666t" end="29431250000t" region="region1" style="style0">嗨 很高兴认识你</p>
+<p xml:id="subtitle671" begin="29432083333t" end="29455000000t" region="region1" style="style0">-嗨 我是阿米尔<br/>-阿米尔</p>
+<p xml:id="subtitle672" begin="29455833333t" end="29488750000t" region="region1" style="style0">穆斯蒂卡 等下检查一下药品的补给</p>
+<p xml:id="subtitle673" begin="29489583333t" end="29500416666t" region="region1" style="style0">检查完之后</p>
+<p xml:id="subtitle674" begin="29501250000t" end="29520833333t" region="region1" style="style0">我们在这里开个简短会议</p>
+<p xml:id="subtitle675" begin="29521666666t" end="29535000000t" region="region1" style="style0">-好的<br/>-好吗？</p>
+<p xml:id="subtitle676" begin="29535833333t" end="29548333333t" region="region1" style="style0">-我先上楼了<br/>-好的</p>
+<p xml:id="subtitle677" begin="29549166666t" end="29560000000t" region="region1" style="style0">好的</p>
+<p xml:id="subtitle678" begin="29592083333t" end="29618333333t" region="region1" style="style0">-她是医生？<br/>-是的</p>
+<p xml:id="subtitle679" begin="29620833333t" end="29652916666t" region="region1" style="style0">这里有医生、工程师、讲师</p>
+<p xml:id="subtitle680" begin="29658333333t" end="29673750000t" region="region1" style="style0">我们都来自不同的领域</p>
+<p xml:id="subtitle681" begin="29712500000t" end="29731666666t" region="region1" style="style0">嘿 明天跟我们一起去吧？</p>
+<p xml:id="subtitle682" begin="29756666666t" end="29774166666t" region="region1" style="style0">-跟你们一起？<br/>-是的</p>
+<p xml:id="subtitle683" begin="29775000000t" end="29791666666t" region="region1" style="style0">我们明天会把这些物资送过去</p>
+<p xml:id="subtitle684" begin="29796250000t" end="29805833333t" region="region1" style="style0">一起去吧</p>
+<p xml:id="subtitle685" begin="29877500000t" end="29888750000t" region="region1" style="style0">那是谁？</p>
+<p xml:id="subtitle686" begin="29909166666t" end="29924166666t" region="region1" style="style0">来自吉隆坡的朋友</p>
+<p xml:id="subtitle687" begin="29944166666t" end="29966666666t" region="region1" style="style0">爷爷 明天我想…</p>
+<p xml:id="subtitle688" begin="29977083333t" end="29991250000t" region="region1" style="style0">去吧</p>
+<p xml:id="subtitle689" begin="29992083333t" end="30012500000t" region="region1" style="style0">爷爷可以一个人钓鱼</p>
+<p xml:id="subtitle690" begin="30100000000t" end="30145416666t" region="region1" style="style0">（斯里法蒂玛孤儿院）</p>
+<p xml:id="subtitle691" begin="30206250000t" end="30217083333t" region="region1" style="style0">愿真主赐你平安！</p>
+<p xml:id="subtitle692" begin="30218333333t" end="30233750000t" region="region1" style="style0">我的灵魂</p>
+<p xml:id="subtitle693" begin="30261250000t" end="30300000000t" region="region1" style="style0">和我的心灵 在十字路口前</p>
+<p xml:id="subtitle694" begin="30337083333t" end="30351666666t" region="region1" style="style0">彻底迷失了</p>
+<p xml:id="subtitle695" begin="30380000000t" end="30425833333t" region="region1" style="style0">当我要找寻星星</p>
+<p xml:id="subtitle696" begin="30441250000t" end="30469166666t" region="region1" style="style0">我应不应该</p>
+<p xml:id="subtitle697" begin="30486250000t" end="30507500000t" region="region1" style="style0">偷摘下来</p>
+<p xml:id="subtitle698" begin="30508333333t" end="30567916666t" region="region1" style="style0">还是我该刻画出来</p>
+<p xml:id="subtitle699" begin="30568750000t" end="30638750000t" region="region1" style="style0">在有你的梦里</p>
+<p xml:id="subtitle700" begin="30677916666t" end="30691250000t" region="region1" style="style0">阿米尔 你是做什么的？</p>
+<p xml:id="subtitle701" begin="30750000000t" end="30760833333t" region="region1" style="style0">他是消防员</p>
+<p xml:id="subtitle702" begin="30762500000t" end="30775833333t" region="region1" style="style0">太厉害了</p>
+<p xml:id="subtitle703" begin="30776666666t" end="30799583333t" region="region1" style="style0">如果你也感兴趣的话</p>
+<p xml:id="subtitle704" begin="30800416666t" end="30815833333t" region="region1" style="style0">可以参与我们的活动</p>
+<p xml:id="subtitle705" begin="30822916666t" end="30842500000t" region="region1" style="style0">我们需要像你这样的人才</p>
+<p xml:id="subtitle706" begin="30853333333t" end="30862083333t" region="region1" style="style0">对</p>
+<p xml:id="subtitle707" begin="30869166666t" end="30881250000t" region="region1" style="style0">听从真主意愿</p>
+<p xml:id="subtitle708" begin="30904166666t" end="30942916666t" region="region1" style="style0">那天在油气厂不是发生事故了吗？</p>
+<p xml:id="subtitle709" begin="30950416666t" end="30969166666t" region="region1" style="style0">有一名消防员殉职了</p>
+<p xml:id="subtitle710" begin="30972916666t" end="30984583333t" region="region1" style="style0">你认识他吗？</p>
+<p xml:id="subtitle711" begin="31031250000t" end="31045000000t" region="region1" style="style0">他是我最好的朋友</p>
+<p xml:id="subtitle712" begin="31077500000t" end="31106666666t" region="region1" style="style0">真的吗？抱歉问了这个问题</p>
+<p xml:id="subtitle713" begin="31121666666t" end="31135416666t" region="region1" style="style0">吃吧</p>
+<p xml:id="subtitle714" begin="31139583333t" end="31154583333t" region="region1" style="style0">还要些什么吗？</p>
+<p xml:id="subtitle715" begin="31278333333t" end="31288333333t" region="region1" style="style0">咖啡？</p>
+<p xml:id="subtitle716" begin="31339583333t" end="31349583333t" region="region1" style="style0">谢谢</p>
+<p xml:id="subtitle717" begin="31474583333t" end="31497916666t" region="region1" style="style0">你从小就想当消防员？</p>
+<p xml:id="subtitle718" begin="31537083333t" end="31548333333t" region="region1" style="style0">是的</p>
+<p xml:id="subtitle719" begin="31568333333t" end="31585000000t" region="region1" style="style0">因为我爸爸的缘故</p>
+<p xml:id="subtitle720" begin="31607500000t" end="31627083333t" region="region1" style="style0">-他以前也是消防员<br/>-真的吗？</p>
+<p xml:id="subtitle721" begin="31653333333t" end="31670833333t" region="region1" style="style0">他在救一个孩子时殉职了</p>
+<p xml:id="subtitle722" begin="31685416666t" end="31700833333t" region="region1" style="style0">那时我还小</p>
+<p xml:id="subtitle723" begin="31746666666t" end="31765416666t" region="region1" style="style0">我还记得当时的情景</p>
+<p xml:id="subtitle724" begin="31784583333t" end="31800416666t" region="region1" style="style0">我已故的爸爸获得了一枚勋章</p>
+<p xml:id="subtitle725" begin="31805000000t" end="31820416666t" region="region1" style="style0">是妈妈代替他领的</p>
+<p xml:id="subtitle726" begin="31842916666t" end="31861250000t" region="region1" style="style0">在那之后 很多人来找过我妈妈</p>
+<p xml:id="subtitle727" begin="31864166666t" end="31878333333t" region="region1" style="style0">来向她道谢 因为…</p>
+<p xml:id="subtitle728" begin="31891250000t" end="31908750000t" region="region1" style="style0">以前我爸爸经常帮助别人</p>
+<p xml:id="subtitle729" begin="31912916666t" end="31934166666t" region="region1" style="style0">在他们心中 我爸爸就像英雄一样</p>
+<p xml:id="subtitle730" begin="31963333333t" end="31983333333t" region="region1" style="style0">所以我也想成为像我爸爸那样的人</p>
+<p xml:id="subtitle731" begin="32048333333t" end="32064583333t" region="region1" style="style0">这个世界上还有很多人</p>
+<p xml:id="subtitle732" begin="32067916666t" end="32083333333t" region="region1" style="style0">需要我们这样的人</p>
+<p xml:id="subtitle733" begin="32097500000t" end="32142500000t" region="region1" style="style0">但行好事 不求任何回报</p>
+<p xml:id="subtitle734" begin="32151250000t" end="32168333333t" region="region1" style="style0">做好事 把回报扔进大海</p>
+<p xml:id="subtitle735" begin="32208333333t" end="32222916666t" region="region0" style="style0">什么事情能让你感到快乐？</p>
+<p xml:id="subtitle736" begin="32229166666t" end="32239583333t" region="region1" style="style0">我吗？</p>
+<p xml:id="subtitle737" begin="32257500000t" end="32277083333t" region="region1" style="style0">和你一样 帮助别人</p>
+<p xml:id="subtitle738" begin="32287500000t" end="32302083333t" region="region1" style="style0">尽我所能</p>
+<p xml:id="subtitle739" begin="32381250000t" end="32412500000t" region="region1" style="style0">除了教书<br/>我也会做一些像这样的公益活动</p>
+<p xml:id="subtitle740" begin="32436666666t" end="32469583333t" region="region1" style="style0">每次我和我的朋友们<br/>像这样帮助别人</p>
+<p xml:id="subtitle741" begin="32474166666t" end="32504166666t" region="region1" style="style0">就能让我感到满足</p>
+<p xml:id="subtitle742" begin="32514166666t" end="32530416666t" region="region1" style="style0">这就是让我快乐的事</p>
+<p xml:id="subtitle743" begin="32889166666t" end="32916250000t" region="region1" style="style0">-那我们在吉隆坡见？<br/>-好</p>
+<p xml:id="subtitle744" begin="32927500000t" end="32949166666t" region="region1" style="style0">-小心点<br/>-谢谢</p>
+<p xml:id="subtitle745" begin="32991666666t" end="33015833333t" region="region1" style="style0">真的随时都可以见面吗？</p>
+<p xml:id="subtitle746" begin="33027083333t" end="33040000000t" region="region1" style="style0">你还欠我一次消防车兜风</p>
+<p xml:id="subtitle747" begin="33060833333t" end="33070833333t" region="region1" style="style0">随时都可以</p>
+<p xml:id="subtitle748" begin="33091666666t" end="33108333333t" region="region1" style="style0">大家准备好了吗？</p>
+<p xml:id="subtitle749" begin="33109583333t" end="33123750000t" region="region1" style="style0">我们走平时那条路吧</p>
+<p xml:id="subtitle750" begin="33124583333t" end="33135000000t" region="region1" style="style0">-好的<br/>-走吧</p>
+<p xml:id="subtitle751" begin="33240833333t" end="33250000000t" region="region1" style="style0">那你呢？</p>
+<p xml:id="subtitle752" begin="33256250000t" end="33268333333t" region="region1" style="style0">什么让你感到快乐？</p>
+<p xml:id="subtitle753" begin="33287916666t" end="33310833333t" region="region1" style="style0">当我救回一个人的命时</p>
+<p xml:id="subtitle754" begin="33327083333t" end="33343333333t" region="region1" style="style0">我觉得自己很有价值</p>
+<p xml:id="subtitle755" begin="33353333333t" end="33375833333t" region="region1" style="style0">能用自己的能力帮助社会</p>
+<p xml:id="subtitle756" begin="33382916666t" end="33395416666t" region="region1" style="style0">虽然…</p>
+<p xml:id="subtitle757" begin="33425833333t" end="33444583333t" region="region1" style="style0">我们无法对抗命运</p>
+<p xml:id="subtitle758" begin="33473333333t" end="33484166666t" region="region1" style="style0">我明白</p>
+<p xml:id="subtitle759" begin="33512083333t" end="33543750000t" region="region1" style="style0">是的 我们的确无法对抗命运</p>
+<p xml:id="subtitle760" begin="33564583333t" end="33586666666t" region="region1" style="style0">但重要的是</p>
+<p xml:id="subtitle761" begin="33587500000t" end="33607083333t" region="region1" style="style0">重新振作起来</p>
+<p xml:id="subtitle762" begin="33659166666t" end="33672500000t" region="region1" style="style0">不要放弃</p>
+<p xml:id="subtitle763" begin="33837916666t" end="33858750000t" region="region1" style="style0">-爷爷 我先回去了<br/>-好</p>
+<p xml:id="subtitle764" begin="34157916666t" end="34191250000t" region="region1" style="style0">（先锋入场 誓不先退）</p>
+<p xml:id="subtitle765" begin="34237500000t" end="34246250000t" region="region1" style="style0">长官</p>
+<p xml:id="subtitle766" begin="34282916666t" end="34293750000t" region="region1" style="style0">阿米尔</p>
+<p xml:id="subtitle767" begin="34300416666t" end="34317916666t" region="region1" style="style0">准备好归队了吗？</p>
+<p xml:id="subtitle768" begin="34328333333t" end="34336666666t" region="region1" style="style0">准备好了 长官</p>
+<p xml:id="subtitle769" begin="34375833333t" end="34385833333t" region="region1" style="style0">队员们…</p>
+<p xml:id="subtitle770" begin="34410000000t" end="34421666666t" region="region1" style="style0">我向你们道歉</p>
+<p xml:id="subtitle771" begin="34430833333t" end="34445833333t" region="region1" style="style0">我不应该那样做的</p>
+<p xml:id="subtitle772" begin="34452916666t" end="34470416666t" region="region1" style="style0">希望你们能原谅我</p>
+<p xml:id="subtitle773" begin="34561250000t" end="34569583333t" region="region1" style="style0">乔丹</p>
+<p xml:id="subtitle774" begin="34590000000t" end="34601250000t" region="region1" style="style0">我向你道歉</p>
+<p xml:id="subtitle775" begin="34643750000t" end="34658333333t" region="region1" style="style0">是你就不成问题</p>
+<p xml:id="subtitle776" begin="34668333333t" end="34689583333t" region="region1" style="style0">如果可以的话 我想再跟你比赛</p>
+<p xml:id="subtitle777" begin="34692083333t" end="34706666666t" region="region1" style="style0">随时奉陪 兄弟</p>
+<p xml:id="subtitle778" begin="34739166666t" end="34752500000t" region="region1" style="style0">从今天开始</p>
+<p xml:id="subtitle779" begin="34757083333t" end="34772083333t" region="region1" style="style0">阿米尔将带领A队</p>
+<p xml:id="subtitle780" begin="34858333333t" end="34893750000t" region="region0" style="style0">（德士文大楼 德士文油气总部）</p>
+<p xml:id="subtitle781" begin="34900833333t" end="34910000000t" region="region1" style="style0">长官</p>
+<p xml:id="subtitle782" begin="34910833333t" end="34925416666t" region="region1" style="style0">-你好<br/>-欢迎</p>
+<p xml:id="subtitle783" begin="34926250000t" end="34938750000t" region="region1" style="style0">总裁已经在楼上等候</p>
+<p xml:id="subtitle784" begin="34939583333t" end="34955833333t" region="region1" style="style0">-这边请<br/>-谢谢</p>
+<p xml:id="subtitle785" begin="34957916666t" end="35004583333t" region="region1" style="style0">我们的消防官<br/>在德士文主厂爆炸区域附近</p>
+<p xml:id="subtitle786" begin="35005416666t" end="35037083333t" region="region1" style="style0">发现了一辆货车残骸</p>
+<p xml:id="subtitle787" begin="35053750000t" end="35079583333t" region="region0" style="style0">我们相信这就是你们发现的那辆货车</p>
+<p xml:id="subtitle788" begin="35080416666t" end="35094166666t" region="region1" style="style0">他们把车停在那里</p>
+<p xml:id="subtitle789" begin="35096250000t" end="35117083333t" region="region1" style="style0">并在交班时与其他工人一起离开</p>
+<p xml:id="subtitle790" begin="35161666666t" end="35180416666t" region="region1" style="style0">但根据工厂的作业</p>
+<p xml:id="subtitle791" begin="35185833333t" end="35211250000t" region="region1" style="style0">那是受严格管控的区域</p>
+<p xml:id="subtitle792" begin="35212083333t" end="35225833333t" region="region1" style="style0">普通车辆不允许进入</p>
+<p xml:id="subtitle793" begin="35226666666t" end="35253750000t" region="region1" style="style0">我们已与保安部门核实</p>
+<p xml:id="subtitle794" begin="35254583333t" end="35282500000t" region="region1" style="style0">包括司机在内 车上共有两人</p>
+<p xml:id="subtitle795" begin="35283750000t" end="35296250000t" region="region1" style="style0">但在核查后发现</p>
+<p xml:id="subtitle796" begin="35297083333t" end="35318333333t" region="region1" style="style0">所有信息都是伪造的</p>
+<p xml:id="subtitle797" begin="35402500000t" end="35410833333t" region="region1" style="style0">（输入）</p>
+<p xml:id="subtitle798" begin="35437500000t" end="35461250000t" region="region1" style="style0">我们需要帮助！</p>
+<p xml:id="subtitle799" begin="35468333333t" end="35483750000t" region="region1" style="style0">德士文大楼发生了紧急情况</p>
+<p xml:id="subtitle800" begin="35485416666t" end="35497083333t" region="region1" style="style0">快跟我来！</p>
+<p xml:id="subtitle801" begin="35523750000t" end="35534583333t" region="region1" style="style0">发生什么事？</p>
+<p xml:id="subtitle802" begin="35535416666t" end="35550000000t" region="region1" style="style0">德士文大楼出事了</p>
+<p xml:id="subtitle803" begin="35550833333t" end="35576666666t" region="region1" style="style0">马来西亚皇家警察反恐部队</p>
+<p xml:id="subtitle804" begin="35577500000t" end="35596250000t" region="region1" style="style0">在大约一小时前</p>
+<p xml:id="subtitle805" begin="35597083333t" end="35615000000t" region="region1" style="style0">已经抵达德士文大楼入口</p>
+<p xml:id="subtitle806" begin="35615833333t" end="35655000000t" region="region1" style="style0">此前 他们曾接到该大楼保安<br/>拨打的紧急电话</p>
+<p xml:id="subtitle807" begin="35655833333t" end="35682083333t" region="region1" style="style0">就在刚才 我们亲耳听到了</p>
+<p xml:id="subtitle808" begin="35690000000t" end="35710000000t" region="region1" style="style0">来自大楼内部的连续枪声</p>
+<p xml:id="subtitle809" begin="35715000000t" end="35726250000t" region="region1" style="style0">安瓦长官和希山在那里吧？</p>
+<p xml:id="subtitle810" begin="35727083333t" end="35740833333t" region="region1" style="style0">我们尝试联系过他们 但没有回应</p>
+<p xml:id="subtitle811" begin="35741666666t" end="35752916666t" region="region1" style="style0">有消防员到场了吗？</p>
+<p xml:id="subtitle812" begin="35755833333t" end="35787500000t" region="region1" style="style0">有一支来自富都消防站的队伍<br/>已经在现场待命</p>
+<p xml:id="subtitle813" begin="35788333333t" end="35803333333t" region="region1" style="style0">我们必须做好准备</p>
+<p xml:id="subtitle814" begin="35807083333t" end="35824166666t" region="region1" style="style0">乔丹 联系空勤队</p>
+<p xml:id="subtitle815" begin="35825000000t" end="35837083333t" region="region1" style="style0">队员们 做好准备</p>
+<p xml:id="subtitle816" begin="35837916666t" end="35857083333t" region="region1" style="style0">-所有人准备好 出发！<br/>-出发！</p>
+<p xml:id="subtitle817" begin="35885833333t" end="35906666666t" region="region1" style="style0">-怎么回事？<br/>-发生什么事了？</p>
+<p xml:id="subtitle818" begin="35907500000t" end="35930000000t" region="region1" style="style0">目前我们还不确定发生了什么</p>
+<p xml:id="subtitle819" begin="35930833333t" end="35959166666t" region="region1" style="style0">但可以看到警方抬出了一具尸体</p>
+<p xml:id="subtitle820" begin="35960000000t" end="35982500000t" region="region1" style="style0">并逮捕了一人</p>
+<p xml:id="subtitle821" begin="36051250000t" end="36060416666t" region="region1" style="style0">快跑！</p>
+<p xml:id="subtitle822" begin="36130000000t" end="36162916666t" region="region1" style="style0">注意！这是一则紧急通告</p>
+<p xml:id="subtitle823" begin="36163750000t" end="36185416666t" region="region1" style="style0">本大楼内的所有员工和访客</p>
+<p xml:id="subtitle824" begin="36186250000t" end="36226250000t" region="region1" style="style0">请立刻冷静有序地撤离大楼</p>
+<p xml:id="subtitle825" begin="36227083333t" end="36249583333t" region="region1" style="style0">请走指定的紧急出口</p>
+<p xml:id="subtitle826" begin="36250416666t" end="36268750000t" region="region1" style="style0">请注意</p>
+<p xml:id="subtitle827" begin="36269583333t" end="36288750000t" region="region1" style="style0">紧急呼叫</p>
+<p xml:id="subtitle828" begin="36295416666t" end="36317916666t" region="region0" style="style0">-大楼起火<br/>-天啊</p>
+<p xml:id="subtitle829" begin="36320416666t" end="36335000000t" region="region1" style="style0">队员们 出动！</p>
+<p xml:id="subtitle830" begin="36347916666t" end="36396250000t" region="region1" style="style0">德士文大厦发生火灾</p>
+<p xml:id="subtitle831" begin="36402916666t" end="36417083333t" region="region1" style="style0">地点是苏丹依斯迈路…</p>
+<p xml:id="subtitle832" begin="36417916666t" end="36428333333t" region="region1" style="style0">快走！</p>
+<p xml:id="subtitle833" begin="36430416666t" end="36464166666t" region="region0" style="style0">消防直升机05<br/>现在起飞执行救援任务</p>
+<p xml:id="subtitle834" begin="36541666666t" end="36565416666t" region="region0" style="style0">（敦拉萨镇消防救援站）</p>
+<p xml:id="subtitle835" begin="36705416666t" end="36716666666t" region="region0" style="style0">快走！</p>
+<p xml:id="subtitle836" begin="36717500000t" end="36737500000t" region="region0" style="style0">（新都消防救援站）</p>
+<p xml:id="subtitle837" begin="36919166666t" end="36943750000t" region="region0" style="style0">（汉都亚消防救援站）</p>
+<p xml:id="subtitle838" begin="36967500000t" end="36992500000t" region="region0" style="style0">（布城第14区消防救援站）</p>
+<p xml:id="subtitle839" begin="37259583333t" end="37291250000t" region="region1" style="style0">女士 请问您能说明一下<br/>现在发生了什么吗？</p>
+<p xml:id="subtitle840" begin="37292083333t" end="37308333333t" region="region1" style="style0">我也不确定发生了什么事</p>
+<p xml:id="subtitle841" begin="37309166666t" end="37337500000t" region="region1" style="style0">我们不得不从30层飞奔下来</p>
+<p xml:id="subtitle842" begin="37338333333t" end="37355833333t" region="region1" style="style0">我还以为自己死定了！</p>
+<p xml:id="subtitle843" begin="37419583333t" end="37432083333t" region="region1" style="style0">（警察）</p>
+<p xml:id="subtitle844" begin="37454583333t" end="37465416666t" region="region1" style="style0">安全了</p>
+<p xml:id="subtitle845" begin="37553333333t" end="37567916666t" region="region1" style="style0">阿米尔 我们刚收到消息</p>
+<p xml:id="subtitle846" begin="37568750000t" end="37584583333t" region="region0" style="style0">有受灾者困在直升机停机坪</p>
+<p xml:id="subtitle847" begin="37585416666t" end="37605833333t" region="region0" style="style0">-包括安瓦长官和希山<br/>-明白 长官</p>
+<p xml:id="subtitle848" begin="37645833333t" end="37663750000t" region="region1" style="style0">我看到他们了</p>
+<p xml:id="subtitle849" begin="37788333333t" end="37798333333t" region="region1" style="style0">-长官！<br/>-阿米尔！</p>
+<p xml:id="subtitle850" begin="37799166666t" end="37815833333t" region="region1" style="style0">长官 发生什么事了？</p>
+<p xml:id="subtitle851" begin="37816666666t" end="37842083333t" region="region1" style="style0">是恐怖分子 他们引爆了两枚炸弹</p>
+<p xml:id="subtitle852" begin="37842916666t" end="37859166666t" region="region1" style="style0">目前还不确定是否还有更多</p>
+<p xml:id="subtitle853" begin="37860833333t" end="37876250000t" region="region1" style="style0">所有消防系统已损坏</p>
+<p xml:id="subtitle854" begin="37877500000t" end="37891250000t" region="region1" style="style0">第85层还有人吗 长官？</p>
+<p xml:id="subtitle855" begin="37892083333t" end="37907500000t" region="region1" style="style0">不确定 据德士文员工说</p>
+<p xml:id="subtitle856" begin="37908333333t" end="37928750000t" region="region1" style="style0">没有人在85层及以上工作</p>
+<p xml:id="subtitle857" begin="37930000000t" end="37947083333t" region="region1" style="style0">但在刚才的人质事件中</p>
+<p xml:id="subtitle858" begin="37947916666t" end="37960416666t" region="region1" style="style0">很多员工已被救出</p>
+<p xml:id="subtitle859" begin="37961666666t" end="37984166666t" region="region1" style="style0">好 我和乔丹进去救人</p>
+<p xml:id="subtitle860" begin="37985000000t" end="38000833333t" region="region1" style="style0">好 我去消防控制中心与你保持联系</p>
+<p xml:id="subtitle861" begin="38001666666t" end="38012916666t" region="region1" style="style0">-明白 长官！<br/>-好的</p>
+<p xml:id="subtitle862" begin="38082500000t" end="38096250000t" region="region1" style="style0">我要你们两个去高楼层</p>
+<p xml:id="subtitle863" begin="38097083333t" end="38112916666t" region="region1" style="style0">确保所有受灾者</p>
+<p xml:id="subtitle864" begin="38113750000t" end="38132916666t" region="region1" style="style0">-安全撤离 明白吗？<br/>-明白 长官！</p>
+<p xml:id="subtitle865" begin="38137083333t" end="38164166666t" region="region1" style="style0">长官 现在情况如何？</p>
+<p xml:id="subtitle866" begin="38165833333t" end="38193750000t" region="region1" style="style0">目前我们小组<br/>正在疏散79层及以下楼层</p>
+<p xml:id="subtitle867" begin="38195833333t" end="38209166666t" region="region1" style="style0">并寻找被困人员</p>
+<p xml:id="subtitle868" begin="38210833333t" end="38230416666t" region="region1" style="style0">所以我们需要在77层集结</p>
+<p xml:id="subtitle869" begin="38231250000t" end="38241250000t" region="region1" style="style0">那消防电梯情况如何？</p>
+<p xml:id="subtitle870" begin="38242083333t" end="38257500000t" region="region1" style="style0">消防电梯不能使用</p>
+<p xml:id="subtitle871" begin="38258333333t" end="38282500000t" region="region1" style="style0">-因为电梯机房发生了事故<br/>-好的 长官</p>
+<p xml:id="subtitle872" begin="38286666666t" end="38302083333t" region="region1" style="style0">我们小组</p>
+<p xml:id="subtitle873" begin="38302916666t" end="38319166666t" region="region1" style="style0">-将前往集结点待命<br/>-好的</p>
+<p xml:id="subtitle874" begin="38320000000t" end="38336250000t" region="region1" style="style0">法米 准备好</p>
+<p xml:id="subtitle875" begin="38337083333t" end="38348750000t" region="region1" style="style0">带上高楼专用设备</p>
+<p xml:id="subtitle876" begin="38349583333t" end="38362500000t" region="region1" style="style0">-好的 出发！<br/>-明白</p>
+<p xml:id="subtitle877" begin="38363333333t" end="38383333333t" region="region1" style="style0">我们收到消息 希山长官正往这边赶</p>
+<p xml:id="subtitle878" begin="38384166666t" end="38411250000t" region="region1" style="style0">-好的 很好！<br/>-行动起来 快！</p>
+<p xml:id="subtitle879" begin="38432500000t" end="38455416666t" region="region1" style="style0">紧急出口的门完全塌了</p>
+<p xml:id="subtitle880" begin="38466250000t" end="38482500000t" region="region1" style="style0">没关系 我们尝试走这边</p>
+<p xml:id="subtitle881" begin="38537083333t" end="38560416666t" region="region1" style="style0">我们仍在现场</p>
+<p xml:id="subtitle882" begin="38564166666t" end="38595416666t" region="region1" style="style0">就在刚刚 又发生了第二次爆炸</p>
+<p xml:id="subtitle883" begin="38596250000t" end="38643750000t" region="region1" style="style0">许多消防员已经进入大楼<br/>在79层准备进行灭火</p>
+<p xml:id="subtitle884" begin="38644583333t" end="38661250000t" region="region1" style="style0">空勤队稍早前</p>
+<p xml:id="subtitle885" begin="38662083333t" end="38690000000t" region="region0" style="style0">已成功从停机坪救出受灾者</p>
+<p xml:id="subtitle886" begin="38690833333t" end="38703333333t" region="region0" style="style0">（第12层）</p>
+<p xml:id="subtitle887" begin="38779166666t" end="38803333333t" region="region0" style="style0">（集结点）</p>
+<p xml:id="subtitle888" begin="38827083333t" end="38840833333t" region="region1" style="style0">快走！</p>
+<p xml:id="subtitle889" begin="39082916666t" end="39113333333t" region="region1" style="style0">-让开 往左走！<br/>-让开！</p>
+<p xml:id="subtitle890" begin="39114583333t" end="39135416666t" region="region1" style="style0">-让开！<br/>-往左走！</p>
+<p xml:id="subtitle891" begin="39136250000t" end="39160416666t" region="region1" style="style0">不要挡路 往左走！</p>
+<p xml:id="subtitle892" begin="39161250000t" end="39170416666t" region="region1" style="style0">让开！</p>
+<p xml:id="subtitle893" begin="39171250000t" end="39179583333t" region="region1" style="style0">长官</p>
+<p xml:id="subtitle894" begin="39180416666t" end="39208750000t" region="region1" style="style0">你的小组有多少人？</p>
+<p xml:id="subtitle895" begin="39209583333t" end="39217916666t" region="region1" style="style0">我有20名队员</p>
+<p xml:id="subtitle896" begin="39218750000t" end="39235833333t" region="region1" style="style0">-正在楼上行动<br/>-收到！</p>
+<p xml:id="subtitle897" begin="39236666666t" end="39246250000t" region="region1" style="style0">A队 走吧！</p>
+<p xml:id="subtitle898" begin="39247083333t" end="39266666666t" region="region1" style="style0">-让开<br/>-请让开！</p>
+<p xml:id="subtitle899" begin="39267500000t" end="39278333333t" region="region1" style="style0">让开！</p>
+<p xml:id="subtitle900" begin="39279583333t" end="39302916666t" region="region1" style="style0">-让开<br/>-大家请让开！</p>
+<p xml:id="subtitle901" begin="39310416666t" end="39340000000t" region="region1" style="style0">莎米尔、阿米鲁、扎鲁 你们跟着我</p>
+<p xml:id="subtitle902" begin="39340833333t" end="39365833333t" region="region1" style="style0">-其他人原地待命 等待指示<br/>-明白 长官！</p>
+<p xml:id="subtitle903" begin="39366666666t" end="39375000000t" region="region1" style="style0">走！</p>
+<p xml:id="subtitle904" begin="39377916666t" end="39405000000t" region="region0" style="style0">（第117层 A1队）</p>
+<p xml:id="subtitle905" begin="39436250000t" end="39449583333t" region="region1" style="style0">（液氮）</p>
+<p xml:id="subtitle906" begin="39726250000t" end="39746666666t" region="region1" style="style0">-帮我接通到所有单位<br/>-好的 长官！</p>
+<p xml:id="subtitle907" begin="39764166666t" end="39779583333t" region="region1" style="style0">长官 通讯频道已建立！</p>
+<p xml:id="subtitle908" begin="39794166666t" end="39806666666t" region="region1" style="style0">所有在楼内的单位</p>
+<p xml:id="subtitle909" begin="39810000000t" end="39820833333t" region="region1" style="style0">抵达集结点后</p>
+<p xml:id="subtitle910" begin="39821666666t" end="39853750000t" region="region1" style="style0">先评估火势 再进入79层</p>
+<p xml:id="subtitle911" begin="39872500000t" end="39896666666t" region="region1" style="style0">A队 这里是消防控制中心<br/>请报告情况</p>
+<p xml:id="subtitle912" begin="39901250000t" end="39917916666t" region="region1" style="style0">消防控制中心 这里是A队</p>
+<p xml:id="subtitle913" begin="39918750000t" end="39933333333t" region="region1" style="style0">A队已成功进入大楼内部</p>
+<p xml:id="subtitle914" begin="39938333333t" end="39954583333t" region="region1" style="style0">我们目前在第100层</p>
+<p xml:id="subtitle915" begin="39961250000t" end="39975416666t" region="region1" style="style0">A队 请注意</p>
+<p xml:id="subtitle916" begin="39977916666t" end="40010833333t" region="region1" style="style0">其他单位尚未抵达集结点<br/>火势尚未控制</p>
+<p xml:id="subtitle917" begin="40015416666t" end="40025833333t" region="region1" style="style0">A队 收到</p>
+<p xml:id="subtitle918" begin="40032083333t" end="40043750000t" region="region1" style="style0">查看平面图</p>
+<p xml:id="subtitle919" begin="40310833333t" end="40340000000t" region="region0" style="style0">（安全控制室 首层 C队）</p>
+<p xml:id="subtitle920" begin="40376250000t" end="40392083333t" region="region1" style="style0">法尔兹 莎米尔</p>
+<p xml:id="subtitle921" begin="40394166666t" end="40409166666t" region="region1" style="style0">-检查这个房间<br/>-收到 队长</p>
+<p xml:id="subtitle922" begin="40462083333t" end="40477500000t" region="region1" style="style0">水泵系统怎么样？</p>
+<p xml:id="subtitle923" begin="40491666666t" end="40517500000t" region="region1" style="style0">水泵系统的电力已经被切断</p>
+<p xml:id="subtitle924" begin="40525833333t" end="40545000000t" region="region1" style="style0">水泵无法运行</p>
+<p xml:id="subtitle925" begin="40551250000t" end="40567500000t" region="region1" style="style0">消防控制中心 这里是C队</p>
+<p xml:id="subtitle926" begin="40568333333t" end="40584583333t" region="region1" style="style0">水泵系统失效</p>
+<p xml:id="subtitle927" begin="40585416666t" end="40610000000t" region="region1" style="style0">可能没有足够的水来扑灭火势</p>
+<p xml:id="subtitle928" begin="40610833333t" end="40636666666t" region="region1" style="style0">C队 如有新情况 立即报告</p>
+<p xml:id="subtitle929" begin="40637916666t" end="40652083333t" region="region1" style="style0">C队收到 通话结束</p>
+<p xml:id="subtitle930" begin="40654583333t" end="40673750000t" region="region1" style="style0">水泵系统无法使用</p>
+<p xml:id="subtitle931" begin="40692500000t" end="40703333333t" region="region1" style="style0">什么意思 长官？</p>
+<p xml:id="subtitle932" begin="40704166666t" end="40730000000t" region="region1" style="style0">79层缺乏水源来控制火势</p>
+<p xml:id="subtitle933" begin="40786666666t" end="40815000000t" region="region0" style="style0">（第89层 A1队）</p>
+<p xml:id="subtitle934" begin="41194583333t" end="41207083333t" region="region1" style="style0">消防控制中心 这里是A队</p>
+<p xml:id="subtitle935" begin="41215833333t" end="41229166666t" region="region1" style="style0">我们已检查紧急楼梯</p>
+<p xml:id="subtitle936" begin="41236250000t" end="41258750000t" region="region1" style="style0">上层无法进入 烟雾已渗入下层</p>
+<p xml:id="subtitle937" begin="41260000000t" end="41283750000t" region="region1" style="style0">可能防火门已损坏</p>
+<p xml:id="subtitle938" begin="41284583333t" end="41305833333t" region="region1" style="style0">-电梯井呢？<br/>-电梯井看起来还完好</p>
+<p xml:id="subtitle939" begin="41306666666t" end="41326250000t" region="region1" style="style0">没有烟雾或火烧的迹象</p>
+<p xml:id="subtitle940" begin="41327083333t" end="41351666666t" region="region1" style="style0">但电梯机房结构不稳定</p>
+<p xml:id="subtitle941" begin="41354166666t" end="41367083333t" region="region1" style="style0">可能有倒塌的风险</p>
+<p xml:id="subtitle942" begin="41370416666t" end="41390416666t" region="region1" style="style0">A队 请继续搜救行动</p>
+<p xml:id="subtitle943" begin="41391250000t" end="41399583333t" region="region1" style="style0">通话结束</p>
+<p xml:id="subtitle944" begin="41465833333t" end="41497916666t" region="region1" style="style0">德士文大厦的全面疏散已经完成</p>
+<p xml:id="subtitle945" begin="41499583333t" end="41543333333t" region="region0" style="style0">消防员正携设备前往77层灭火</p>
+<p xml:id="subtitle946" begin="41567500000t" end="41586666666t" region="region1" style="style0">-不要停！<br/>-第40层！</p>
+<p xml:id="subtitle947" begin="41587500000t" end="41597916666t" region="region1" style="style0">快点！</p>
+<p xml:id="subtitle948" begin="41605833333t" end="41617916666t" region="region1" style="style0">你还好吗？</p>
+<p xml:id="subtitle949" begin="41624166666t" end="41640416666t" region="region1" style="style0">-还可以<br/>-快</p>
+<p xml:id="subtitle950" begin="41654166666t" end="41664166666t" region="region1" style="style0">长官 看这里</p>
+<p xml:id="subtitle951" begin="41671666666t" end="41694583333t" region="region0" style="style0">-那部电梯在第几层？<br/>-那是东翼的电梯</p>
+<p xml:id="subtitle952" begin="41695416666t" end="41720416666t" region="region1" style="style0">卡在了第80层和81层之间</p>
+<p xml:id="subtitle953" begin="41730416666t" end="41747083333t" region="region1" style="style0">消防控制中心 这里是C队</p>
+<p xml:id="subtitle954" begin="41747916666t" end="41769166666t" region="region1" style="style0">东翼的电梯里有受灾者被困</p>
+<p xml:id="subtitle955" begin="41770000000t" end="41790000000t" region="region1" style="style0">卡在80和81层之间</p>
+<p xml:id="subtitle956" begin="41790833333t" end="41806250000t" region="region1" style="style0">有多少人被困？</p>
+<p xml:id="subtitle957" begin="41807083333t" end="41833333333t" region="region1" style="style0">两人 一名女子和一名技术员</p>
+<p xml:id="subtitle958" begin="41834166666t" end="41845416666t" region="region1" style="style0">后者可能是恐怖分子</p>
+<p xml:id="subtitle959" begin="41851250000t" end="41872500000t" region="region1" style="style0">A队 收到C队的信息了吗？</p>
+<p xml:id="subtitle960" begin="41873333333t" end="41894583333t" region="region1" style="style0">收到 长官 即刻前往电梯位置</p>
+<p xml:id="subtitle961" begin="41897500000t" end="41926250000t" region="region0" style="style0">（第81层 A1队）</p>
+<p xml:id="subtitle962" begin="41935833333t" end="41950416666t" region="region1" style="style0">检查这个电梯</p>
+<p xml:id="subtitle963" begin="41975416666t" end="41985833333t" region="region1" style="style0">救命！</p>
+<p xml:id="subtitle964" begin="41986666666t" end="41995416666t" region="region1" style="style0">先生！</p>
+<p xml:id="subtitle965" begin="41996250000t" end="42011250000t" region="region1" style="style0">-救命！<br/>-别怕</p>
+<p xml:id="subtitle966" begin="42012083333t" end="42035416666t" region="region1" style="style0">-保持冷静 好吗？<br/>-快点！</p>
+<p xml:id="subtitle967" begin="42071666666t" end="42106250000t" region="region1" style="style0">-离门口远点！<br/>-好 快一点！</p>
+<p xml:id="subtitle968" begin="42170416666t" end="42182916666t" region="region1" style="style0">好 大家冷静</p>
+<p xml:id="subtitle969" begin="42183750000t" end="42199166666t" region="region1" style="style0">-不要乱动<br/>-先让我出去</p>
+<p xml:id="subtitle970" begin="42200000000t" end="42222500000t" region="region1" style="style0">不要慌张 让这位阿姨先出去</p>
+<p xml:id="subtitle971" begin="42223333333t" end="42251250000t" region="region1" style="style0">-不 她太慢了 让我先出去！<br/>-嘿！</p>
+<p xml:id="subtitle972" begin="42267916666t" end="42280000000t" region="region1" style="style0">嘿！</p>
+<p xml:id="subtitle973" begin="42378750000t" end="42391666666t" region="region1" style="style0">阿姨</p>
+<p xml:id="subtitle974" begin="42393333333t" end="42408750000t" region="region1" style="style0">阿姨 抓住我的手</p>
+<p xml:id="subtitle975" begin="42409583333t" end="42427500000t" region="region1" style="style0">别担心 有我在</p>
+<p xml:id="subtitle976" begin="42443333333t" end="42456250000t" region="region1" style="style0">抓住我的手</p>
+<p xml:id="subtitle977" begin="42484166666t" end="42505833333t" region="region1" style="style0">阿姨 深呼吸 阿姨</p>
+<p xml:id="subtitle978" begin="42508333333t" end="42520000000t" region="region1" style="style0">我进去</p>
+<p xml:id="subtitle979" begin="42714166666t" end="42725833333t" region="region1" style="style0">好的</p>
+<p xml:id="subtitle980" begin="42852083333t" end="42862083333t" region="region1" style="style0">阿姨</p>
+<p xml:id="subtitle981" begin="42872916666t" end="42883750000t" region="region1" style="style0">别害怕</p>
+<p xml:id="subtitle982" begin="42899166666t" end="42912500000t" region="region1" style="style0">抓住我的手</p>
+<p xml:id="subtitle983" begin="42939583333t" end="42954583333t" region="region0" style="style0">不要怕 有我在</p>
+<p xml:id="subtitle984" begin="42967083333t" end="42980833333t" region="region1" style="style0">别担心 有我在</p>
+<p xml:id="subtitle985" begin="42983750000t" end="43003750000t" region="region0" style="style0">好的 慢慢来</p>
+<p xml:id="subtitle986" begin="43020416666t" end="43032916666t" region="region1" style="style0">慢慢来</p>
+<p xml:id="subtitle987" begin="43047083333t" end="43058333333t" region="region1" style="style0">慢慢来</p>
+<p xml:id="subtitle988" begin="43059166666t" end="43071250000t" region="region1" style="style0">慢慢来</p>
+<p xml:id="subtitle989" begin="43072083333t" end="43087083333t" region="region1" style="style0">不要怕</p>
+<p xml:id="subtitle990" begin="43117083333t" end="43127500000t" region="region1" style="style0">乔丹</p>
+<p xml:id="subtitle991" begin="43133750000t" end="43149583333t" region="region1" style="style0">阿姨 把手给我</p>
+<p xml:id="subtitle992" begin="43162083333t" end="43174166666t" region="region1" style="style0">踩在我脚上</p>
+<p xml:id="subtitle993" begin="43215416666t" end="43230833333t" region="region1" style="style0">好了</p>
+<p xml:id="subtitle994" begin="43383333333t" end="43398333333t" region="region1" style="style0">阿姨 你在这边等一会儿</p>
+<p xml:id="subtitle995" begin="43539166666t" end="43572083333t" region="region0" style="style0">据了解 如果火势无法被控制</p>
+<p xml:id="subtitle996" begin="43572916666t" end="43595000000t" region="region0" style="style0">加上建筑结构严重损坏</p>
+<p xml:id="subtitle997" begin="43595833333t" end="43613750000t" region="region1" style="style0">大楼可能会有坍塌的风险</p>
+<p xml:id="subtitle998" begin="43614583333t" end="43645416666t" region="region1" style="style0">一旦发生坍塌<br/>附近的道路、办公室和住宅区</p>
+<p xml:id="subtitle999" begin="43646250000t" end="43666666666t" region="region1" style="style0">-都会受到影响<br/>-快点！</p>
+<p xml:id="subtitle1000" begin="43708750000t" end="43717083333t" region="region1" style="style0">这里！</p>
+<p xml:id="subtitle1001" begin="43718333333t" end="43733333333t" region="region1" style="style0">消防控制中心 这里是A2队</p>
+<p xml:id="subtitle1002" begin="43735833333t" end="43784583333t" region="region1" style="style0">我们刚到达第77层的集结点<br/>把工具拿出来</p>
+<p xml:id="subtitle1003" begin="43813750000t" end="43834583333t" region="region1" style="style0">-嘿！<br/>-嘿！</p>
+<p xml:id="subtitle1004" begin="43839166666t" end="43857916666t" region="region1" style="style0">乔丹 把阿姨带去餐厅层</p>
+<p xml:id="subtitle1005" begin="43858750000t" end="43877083333t" region="region1" style="style0">-你想干什么？<br/>-去追他</p>
+<p xml:id="subtitle1006" begin="43877916666t" end="43902916666t" region="region1" style="style0">-可是…<br/>-我们必须救他 这是我们的责任</p>
+<p xml:id="subtitle1007" begin="43916250000t" end="43937916666t" region="region1" style="style0">-好的 阿姨 跟我来<br/>-好</p>
+<p xml:id="subtitle1008" begin="43941666666t" end="43967916666t" region="region0" style="style0">（第79层 A2队 火灾事故）</p>
+<p xml:id="subtitle1009" begin="44060000000t" end="44080000000t" region="region1" style="style0">-进去！<br/>-进去！</p>
+<p xml:id="subtitle1010" begin="44090416666t" end="44105416666t" region="region1" style="style0">前进！</p>
+<p xml:id="subtitle1011" begin="44125000000t" end="44135833333t" region="region1" style="style0">前进！</p>
+<p xml:id="subtitle1012" begin="44165416666t" end="44186250000t" region="region1" style="style0">向前推进！</p>
+<p xml:id="subtitle1013" begin="44230833333t" end="44242083333t" region="region1" style="style0">嘿！</p>
+<p xml:id="subtitle1014" begin="44259166666t" end="44277916666t" region="region1" style="style0">向前推进！</p>
+<p xml:id="subtitle1015" begin="44320000000t" end="44331666666t" region="region1" style="style0">不要打开！</p>
+<p xml:id="subtitle1016" begin="44371666666t" end="44381666666t" region="region1" style="style0">停下！</p>
+<p xml:id="subtitle1017" begin="44389583333t" end="44399583333t" region="region1" style="style0">蹲下！</p>
+<p xml:id="subtitle1018" begin="44447500000t" end="44461666666t" region="region1" style="style0">听着</p>
+<p xml:id="subtitle1019" begin="44462500000t" end="44478333333t" region="region1" style="style0">这层的火势正在蔓延</p>
+<p xml:id="subtitle1020" begin="44481250000t" end="44493333333t" region="region1" style="style0">你想活命的话</p>
+<p xml:id="subtitle1021" begin="44504583333t" end="44517916666t" region="region1" style="style0">就跟我走</p>
+<p xml:id="subtitle1022" begin="44535000000t" end="44545416666t" region="region1" style="style0">抬起来！</p>
+<p xml:id="subtitle1023" begin="44547500000t" end="44575416666t" region="region0" style="style0">我们在第79层喷洒了镁粉</p>
+<p xml:id="subtitle1024" begin="44592500000t" end="44604166666t" region="region1" style="style0">喷水！</p>
+<p xml:id="subtitle1025" begin="44613750000t" end="44625000000t" region="region1" style="style0">停！</p>
+<p xml:id="subtitle1026" begin="44625833333t" end="44642500000t" region="region1" style="style0">79层有镁粉！</p>
+<p xml:id="subtitle1027" begin="44913750000t" end="44941666666t" region="region0" style="style0">（第77层 A2队 集结点）</p>
+<p xml:id="subtitle1028" begin="44947916666t" end="44956250000t" region="region1" style="style0">消防指挥中心</p>
+<p xml:id="subtitle1029" begin="44957083333t" end="44969583333t" region="region1" style="style0">这里是A2队</p>
+<p xml:id="subtitle1030" begin="44970416666t" end="44984166666t" region="region1" style="style0">火势太大</p>
+<p xml:id="subtitle1031" begin="44994166666t" end="45010833333t" region="region0" style="style0">我们无法控制</p>
+<p xml:id="subtitle1032" begin="45011666666t" end="45044166666t" region="region0" style="style0">A2队 不要进入第79层</p>
+<p xml:id="subtitle1033" begin="45045000000t" end="45055000000t" region="region1" style="style0">待命</p>
+<p xml:id="subtitle1034" begin="45063750000t" end="45077083333t" region="region1" style="style0">消防指挥中心 这里是B队</p>
+<p xml:id="subtitle1035" begin="45077916666t" end="45086666666t" region="region1" style="style0">我们已经到达</p>
+<p xml:id="subtitle1036" begin="45087500000t" end="45104583333t" region="region1" style="style0">收到 B队</p>
+<p xml:id="subtitle1037" begin="45105416666t" end="45117916666t" region="region1" style="style0">等待指示</p>
+<p xml:id="subtitle1038" begin="45171666666t" end="45183333333t" region="region1" style="style0">等等！</p>
+<p xml:id="subtitle1039" begin="45244583333t" end="45255000000t" region="region1" style="style0">可以了</p>
+<p xml:id="subtitle1040" begin="45299166666t" end="45307500000t" region="region1" style="style0">长官</p>
+<p xml:id="subtitle1041" begin="45312500000t" end="45342083333t" region="region1" style="style0">为什么不让你的队员直接进去灭火？</p>
+<p xml:id="subtitle1042" begin="45342916666t" end="45385833333t" region="region1" style="style0">恐怖分子已经在第79层喷洒了镁粉</p>
+<p xml:id="subtitle1043" begin="45388333333t" end="45417916666t" region="region1" style="style0">用水只会让火势更大</p>
+<p xml:id="subtitle1044" begin="45419583333t" end="45439583333t" region="region1" style="style0">而且水压也不足</p>
+<p xml:id="subtitle1045" begin="45450416666t" end="45479583333t" region="region1" style="style0">除非 我们能暂时压制火焰</p>
+<p xml:id="subtitle1046" begin="45510000000t" end="45522083333t" region="region1" style="style0">所有小队注意！</p>
+<p xml:id="subtitle1047" begin="45534166666t" end="45545833333t" region="region1" style="style0">我们要人为引发回燃</p>
+<p xml:id="subtitle1048" begin="45546666666t" end="45575833333t" region="region0" style="style0">（第117层 A1队）</p>
+<p xml:id="subtitle1049" begin="45593333333t" end="45605000000t" region="region0" style="style0">（液氮）</p>
+<p xml:id="subtitle1050" begin="45626666666t" end="45653750000t" region="region1" style="style0">长官 我们可以尝试引爆电梯马达室</p>
+<p xml:id="subtitle1051" begin="45669583333t" end="45692500000t" region="region1" style="style0">-阿姨 借用一下你的手机<br/>-什么？</p>
+<p xml:id="subtitle1052" begin="45693750000t" end="45704583333t" region="region1" style="style0">手机借我一下</p>
+<p xml:id="subtitle1053" begin="45722500000t" end="45735000000t" region="region1" style="style0">-给你<br/>-好</p>
+<p xml:id="subtitle1054" begin="45838750000t" end="45855833333t" region="region1" style="style0">-你们两个留在这里<br/>-好的</p>
+<p xml:id="subtitle1055" begin="45948750000t" end="45962916666t" region="region1" style="style0">我们的计划是什么？</p>
+<p xml:id="subtitle1056" begin="45987083333t" end="45997916666t" region="region1" style="style0">把那个拿来</p>
+<p xml:id="subtitle1057" begin="46044583333t" end="46096666666t" region="region1" style="style0">这是电梯井<br/>总共118层的防火空心结构</p>
+<p xml:id="subtitle1058" begin="46149583333t" end="46177500000t" region="region1" style="style0">这是整栋大楼 中间是电梯井</p>
+<p xml:id="subtitle1059" begin="46178750000t" end="46212083333t" region="region1" style="style0">-它的作用是什么？<br/>-这是屋顶 我们在这里</p>
+<p xml:id="subtitle1060" begin="46213750000t" end="46232500000t" region="region1" style="style0">我们会从这里引爆氮气罐</p>
+<p xml:id="subtitle1061" begin="46233333333t" end="46250000000t" region="region1" style="style0">爆炸向上传导到屋顶</p>
+<p xml:id="subtitle1062" begin="46250833333t" end="46269583333t" region="region1" style="style0">屋顶会被炸开 形成一个真空空间</p>
+<p xml:id="subtitle1063" begin="46270416666t" end="46304166666t" region="region1" style="style0">-把所有火焰从这里吸出去<br/>-好的</p>
+<p xml:id="subtitle1064" begin="46305000000t" end="46329166666t" region="region1" style="style0">这样我们的队伍才能进场<br/>扑灭剩余的大火</p>
+<p xml:id="subtitle1065" begin="46337916666t" end="46355416666t" region="region1" style="style0">-回燃<br/>-对吧？</p>
+<p xml:id="subtitle1066" begin="46359166666t" end="46368333333t" region="region1" style="style0">大家听好</p>
+<p xml:id="subtitle1067" begin="46378333333t" end="46404583333t" region="region1" style="style0">等阿米尔成功引爆电梯马达室</p>
+<p xml:id="subtitle1068" begin="46405416666t" end="46417916666t" region="region1" style="style0">并形成回燃</p>
+<p xml:id="subtitle1069" begin="46418750000t" end="46452083333t" region="region1" style="style0">所有队伍将在各自楼层灭火</p>
+<p xml:id="subtitle1070" begin="46457916666t" end="46466250000t" region="region1" style="style0">阿米尔</p>
+<p xml:id="subtitle1071" begin="46467083333t" end="46498750000t" region="region1" style="style0">引爆后请发出行动信号</p>
+<p xml:id="subtitle1072" begin="46499583333t" end="46512916666t" region="region1" style="style0">你的行动信号是什么？</p>
+<p xml:id="subtitle1073" begin="46537500000t" end="46548750000t" region="region0" style="style0">行动信号</p>
+<p xml:id="subtitle1074" begin="46549583333t" end="46561666666t" region="region0" style="style0">刺猬</p>
+<p xml:id="subtitle1075" begin="46562916666t" end="46583333333t" region="region0" style="style0">好的 你的行动信号是刺猬</p>
+<p xml:id="subtitle1076" begin="46584166666t" end="46596250000t" region="region1" style="style0">大家准备好了吗？</p>
+<p xml:id="subtitle1077" begin="46597083333t" end="46611250000t" region="region1" style="style0">收到 通话结束！</p>
+<p xml:id="subtitle1078" begin="46626666666t" end="46652500000t" region="region1" style="style0">长官 如果这个计划失败会怎样？</p>
+<p xml:id="subtitle1079" begin="46710416666t" end="46727083333t" region="region1" style="style0">如果我们什么都不做</p>
+<p xml:id="subtitle1080" begin="46727916666t" end="46742916666t" region="region1" style="style0">整栋大楼可能会倒塌</p>
+<p xml:id="subtitle1081" begin="46954166666t" end="46968750000t" region="region1" style="style0">B队注意！</p>
+<p xml:id="subtitle1082" begin="46969583333t" end="46994583333t" region="region1" style="style0">我们将把泡沫喷头送到第77层！</p>
+<p xml:id="subtitle1083" begin="46996666666t" end="47019166666t" region="region1" style="style0">你们两个去第40和第60层</p>
+<p xml:id="subtitle1084" begin="47020000000t" end="47029166666t" region="region1" style="style0">关闭阀门！</p>
+<p xml:id="subtitle1085" begin="47030000000t" end="47047500000t" region="region1" style="style0">-立即行动！<br/>-是 队长！</p>
+<p xml:id="subtitle1086" begin="47065000000t" end="47087916666t" region="region1" style="style0">费翠 准备水管 通话结束</p>
+<p xml:id="subtitle1087" begin="47088750000t" end="47104166666t" region="region1" style="style0">其他人 跟我来</p>
+<p xml:id="subtitle1088" begin="47173750000t" end="47200833333t" region="region0" style="style0">（首层 C队）</p>
+<p xml:id="subtitle1089" begin="47212500000t" end="47234583333t" region="region1" style="style0">关闭所有阀门<br/>只保留第79层及以上的！</p>
+<p xml:id="subtitle1090" begin="47235416666t" end="47248333333t" region="region1" style="style0">是 队长！</p>
+<p xml:id="subtitle1091" begin="47337916666t" end="47352500000t" region="region1" style="style0">温度正在持续升高</p>
+<p xml:id="subtitle1092" begin="47369583333t" end="47391666666t" region="region1" style="style0">我们要怎么安装氮气罐？</p>
+<p xml:id="subtitle1093" begin="47397083333t" end="47418750000t" region="region1" style="style0">乔丹 听我说</p>
+<p xml:id="subtitle1094" begin="47422083333t" end="47435416666t" region="region1" style="style0">这里我来处理</p>
+<p xml:id="subtitle1095" begin="47439166666t" end="47466250000t" region="region1" style="style0">你回去餐厅层照顾他们 明白吗？</p>
+<p xml:id="subtitle1096" begin="47481666666t" end="47500416666t" region="region1" style="style0">可是队长 我想留下来帮忙</p>
+<p xml:id="subtitle1097" begin="47517083333t" end="47530416666t" region="region1" style="style0">这是命令！</p>
+<p xml:id="subtitle1098" begin="47542083333t" end="47573750000t" region="region1" style="style0">但队长 我不能丢下你一个人</p>
+<p xml:id="subtitle1099" begin="47575833333t" end="47585000000t" region="region1" style="style0">-然后…<br/>-乔丹！</p>
+<p xml:id="subtitle1100" begin="47590416666t" end="47612500000t" region="region1" style="style0">我们没时间了 这是命令 听话！</p>
+<p xml:id="subtitle1101" begin="47652916666t" end="47664166666t" region="region1" style="style0">但是队长…</p>
+<p xml:id="subtitle1102" begin="47674583333t" end="47697500000t" region="region1" style="style0">我们不能让埃迪队长那件事再次发生</p>
+<p xml:id="subtitle1103" begin="47713750000t" end="47730833333t" region="region1" style="style0">活在自责之中</p>
+<p xml:id="subtitle1104" begin="47731666666t" end="47742083333t" region="region1" style="style0">我无法承受！</p>
+<p xml:id="subtitle1105" begin="47780833333t" end="47799583333t" region="region1" style="style0">我们也不能再失去另一个队长</p>
+<p xml:id="subtitle1106" begin="47821666666t" end="47832500000t" region="region1" style="style0">求你了 队长</p>
+<p xml:id="subtitle1107" begin="47843750000t" end="47865416666t" region="region1" style="style0">请撤回刚才的指令</p>
+<p xml:id="subtitle1108" begin="47985000000t" end="48013750000t" region="region1" style="style0">如果我们再比赛一次 你能赢我吗？</p>
+<p xml:id="subtitle1109" begin="48040833333t" end="48052083333t" region="region1" style="style0">能！</p>
+<p xml:id="subtitle1110" begin="48055000000t" end="48074583333t" region="region1" style="style0">如果再来一次 我一定能赢！</p>
+<p xml:id="subtitle1111" begin="48095833333t" end="48107083333t" region="region1" style="style0">先锋入场</p>
+<p xml:id="subtitle1112" begin="48120833333t" end="48130833333t" region="region1" style="style0">誓不先退</p>
+<p xml:id="subtitle1113" begin="48139583333t" end="48167083333t" region="region0" style="style0">（第40层 B队）</p>
+<p xml:id="subtitle1114" begin="48309583333t" end="48336250000t" region="region1" style="style0">第40层的水箱阀门已经关闭</p>
+<p xml:id="subtitle1115" begin="48375833333t" end="48390833333t" region="region1" style="style0">如果等会发生回燃</p>
+<p xml:id="subtitle1116" begin="48393750000t" end="48407500000t" region="region1" style="style0">我们能及时逃出吗？</p>
+<p xml:id="subtitle1117" begin="48506666666t" end="48521250000t" region="region1" style="style0">这样真的可以吗？</p>
+<p xml:id="subtitle1118" begin="48525416666t" end="48534166666t" region="region1" style="style0">听从真主意愿</p>
+<p xml:id="subtitle1119" begin="48544583333t" end="48573333333t" region="region1" style="style0">情况越来越严重</p>
+<p xml:id="subtitle1120" begin="48574166666t" end="48604166666t" region="region1" style="style0">据悉因为火灾现场有镁粉</p>
+<p xml:id="subtitle1121" begin="48605000000t" end="48627500000t" region="region1" style="style0">所以火势难以控制</p>
+<p xml:id="subtitle1122" begin="48628333333t" end="48665416666t" region="region1" style="style0">消防队正在全力扑救</p>
+<p xml:id="subtitle1123" begin="48669583333t" end="48708750000t" region="region1" style="style0">最后的方案是人为引发回燃</p>
+<p xml:id="subtitle1124" begin="48709583333t" end="48735416666t" region="region1" style="style0">这是一种高风险且极具挑战性的方法</p>
+<p xml:id="subtitle1125" begin="48736250000t" end="48746666666t" region="region1" style="style0">我们在此呼吁大众</p>
+<p xml:id="subtitle1126" begin="48747500000t" end="48772500000t" region="region1" style="style0">为我们消防员的安全祈祷</p>
+<p xml:id="subtitle1127" begin="48773333333t" end="48807083333t" region="region1" style="style0">他们正全力以赴地<br/>守护我们的生命安全</p>
+<p xml:id="subtitle1128" begin="48842500000t" end="48857916666t" region="region1" style="style0">消防控制中心 这里是C队</p>
+<p xml:id="subtitle1129" begin="48858750000t" end="48870000000t" region="region1" style="style0">水管已连接</p>
+<p xml:id="subtitle1130" begin="48870833333t" end="48879583333t" region="region1" style="style0">完毕</p>
+<p xml:id="subtitle1131" begin="48959166666t" end="48985000000t" region="region1" style="style0">第60层的阀门已经关闭</p>
+<p xml:id="subtitle1132" begin="48987083333t" end="49008750000t" region="region1" style="style0">费翠 做好放水准备</p>
+<p xml:id="subtitle1133" begin="49009583333t" end="49032916666t" region="region1" style="style0">C队其余队员前往第77层</p>
+<p xml:id="subtitle1134" begin="49033750000t" end="49044583333t" region="region1" style="style0">支援A队</p>
+<p xml:id="subtitle1135" begin="49079166666t" end="49087500000t" region="region1" style="style0">拉扎克长官</p>
+<p xml:id="subtitle1136" begin="49088750000t" end="49101666666t" region="region1" style="style0">你们的装备已全部送达</p>
+<p xml:id="subtitle1137" begin="49102500000t" end="49116250000t" region="region1" style="style0">我们一会见</p>
+<p xml:id="subtitle1138" begin="49142500000t" end="49151250000t" region="region1" style="style0">干得漂亮</p>
+<p xml:id="subtitle1139" begin="49247083333t" end="49257916666t" region="region1" style="style0">绳索已准备就绪！</p>
+<p xml:id="subtitle1140" begin="49264583333t" end="49296250000t" region="region1" style="style0">我会把它绑在电梯缆绳上</p>
+<p xml:id="subtitle1141" begin="49297083333t" end="49319583333t" region="region1" style="style0">然后切断并释放电梯舱</p>
+<p xml:id="subtitle1142" begin="49326666666t" end="49349166666t" region="region1" style="style0">配重会把氮气罐送上去</p>
+<p xml:id="subtitle1143" begin="49358333333t" end="49371250000t" region="region1" style="style0">那你呢？</p>
+<p xml:id="subtitle1144" begin="49408750000t" end="49421250000t" region="region1" style="style0">我需要你帮忙</p>
+<p xml:id="subtitle1145" begin="49444166666t" end="49455416666t" region="region1" style="style0">好的</p>
+<p xml:id="subtitle1146" begin="49585000000t" end="49610416666t" region="region1" style="style0">C队报到</p>
+<p xml:id="subtitle1147" begin="49611250000t" end="49632083333t" region="region1" style="style0">快快快！快走！</p>
+<p xml:id="subtitle1148" begin="49780416666t" end="49791666666t" region="region1" style="style0">氮气罐已准备就绪！</p>
+<p xml:id="subtitle1149" begin="49855000000t" end="49866250000t" region="region1" style="style0">好 完成了</p>
+<p xml:id="subtitle1150" begin="49970833333t" end="49980416666t" region="region1" style="style0">准备好了吗？</p>
+<p xml:id="subtitle1151" begin="50865416666t" end="50880000000t" region="region1" style="style0">刺猬！</p>
+<p xml:id="subtitle1152" begin="50880833333t" end="50903750000t" region="region1" style="style0">费翠 现在立刻放水！</p>
+<p xml:id="subtitle1153" begin="51311250000t" end="51340000000t" region="region1" style="style0">水位正在上升！</p>
+<p xml:id="subtitle1154" begin="51361666666t" end="51380416666t" region="region1" style="style0">队员们 灭火！</p>
+<p xml:id="subtitle1155" begin="51381250000t" end="51391250000t" region="region1" style="style0">上！</p>
+<p xml:id="subtitle1156" begin="51395416666t" end="51420000000t" region="region1" style="style0">B队 上！</p>
+<p xml:id="subtitle1157" begin="51700416666t" end="51714583333t" region="region1" style="style0">抬起来！</p>
+<p xml:id="subtitle1158" begin="51757083333t" end="51774583333t" region="region1" style="style0">向前推进 推进！</p>
+<p xml:id="subtitle1159" begin="51927083333t" end="51943333333t" region="region1" style="style0">向前推进 推进！</p>
+<p xml:id="subtitle1160" begin="52134166666t" end="52150000000t" region="region1" style="style0">消防控制中心 这里是B队</p>
+<p xml:id="subtitle1161" begin="52156250000t" end="52177916666t" region="region1" style="style0">第80层的大火已扑灭</p>
+<p xml:id="subtitle1162" begin="52208333333t" end="52230000000t" region="region1" style="style0">消防控制中心 这里是A2队</p>
+<p xml:id="subtitle1163" begin="52230833333t" end="52259166666t" region="region1" style="style0">第79层的火也已扑灭！</p>
+<p xml:id="subtitle1164" begin="52272500000t" end="52282916666t" region="region1" style="style0">通话结束</p>
+<p xml:id="subtitle1165" begin="52312083333t" end="52331250000t" region="region1" style="style0">A队 这里是消防控制中心 请回答</p>
+<p xml:id="subtitle1166" begin="52613750000t" end="52627500000t" region="region1" style="style0">阿米尔？乔丹？</p>
+<p xml:id="subtitle1167" begin="52637500000t" end="52647500000t" region="region1" style="style0">请回答</p>
+<p xml:id="subtitle1168" begin="52690833333t" end="52702083333t" region="region1" style="style0">消防控制中心</p>
+<p xml:id="subtitle1169" begin="52709583333t" end="52719583333t" region="region1" style="style0">这里是A队</p>
+<p xml:id="subtitle1170" begin="52753333333t" end="52765833333t" region="region1" style="style0">我们全员安全</p>
+<p xml:id="subtitle1171" begin="52819583333t" end="52830833333t" region="region1" style="style0">先锋入场</p>
+<p xml:id="subtitle1172" begin="52852916666t" end="52864583333t" region="region1" style="style0">誓不先退</p>
+<p xml:id="subtitle1173" begin="53148333333t" end="53198750000t" region="region1" style="style0">从不后退 哪怕灾难降临</p>
+<p xml:id="subtitle1174" begin="53203333333t" end="53252916666t" region="region1" style="style0">你无畏奋战 哪怕没人看见</p>
+<p xml:id="subtitle1175" begin="53253750000t" end="53304166666t" region="region1" style="style0">你聆听着受灾者的呐喊</p>
+<p xml:id="subtitle1176" begin="53305000000t" end="53358333333t" region="region1" style="style0">只求他们能脱离险境</p>
+<p xml:id="subtitle1177" begin="53359166666t" end="53412500000t" region="region1" style="style0">默默的你仍坚持奋战</p>
+<p xml:id="subtitle1178" begin="53413333333t" end="53446666666t" region="region1" style="style0">就像不熄的火焰一样</p>
+<p xml:id="subtitle1179" begin="53450833333t" end="53487083333t" region="region1" style="style0">你是真正的英雄</p>
+<p xml:id="subtitle1180" begin="53487916666t" end="53533333333t" region="region1" style="style0">真诚奋战 无惧无畏</p>
+<p xml:id="subtitle1181" begin="53538750000t" end="53590416666t" region="region1" style="style0">即使付出鲜血与生命</p>
+<p xml:id="subtitle1182" begin="53591250000t" end="53661250000t" region="region1" style="style0">你的牺牲将永远闪耀</p>
+<p xml:id="subtitle1183" begin="53949583333t" end="53962083333t" region="region1" style="style0">今天 我们站在这里</p>
+<p xml:id="subtitle1184" begin="53970000000t" end="54009583333t" region="region1" style="style0">不是为了奖牌</p>
+<p xml:id="subtitle1185" begin="54017500000t" end="54030000000t" region="region1" style="style0">而是为了</p>
+<p xml:id="subtitle1186" begin="54033750000t" end="54052083333t" region="region1" style="style0">马来西亚的尊严</p>
+<p xml:id="subtitle1187" begin="54063333333t" end="54097916666t" region="region1" style="style0">你们奔向危险</p>
+<p xml:id="subtitle1188" begin="54101250000t" end="54116250000t" region="region1" style="style0">毫不畏惧</p>
+<p xml:id="subtitle1189" begin="54121250000t" end="54145833333t" region="region1" style="style0">是为了拯救生命</p>
+<p xml:id="subtitle1190" begin="54153333333t" end="54187083333t" region="region1" style="style0">也是为了给人民带来希望</p>
+<p xml:id="subtitle1191" begin="54198333333t" end="54224166666t" region="region1" style="style0">你们是勇气之火</p>
+<p xml:id="subtitle1192" begin="54232083333t" end="54257083333t" region="region1" style="style0">是马来西亚的生命脉动</p>
+<p xml:id="subtitle1193" begin="54264166666t" end="54282083333t" region="region1" style="style0">发自我们内心深处</p>
+<p xml:id="subtitle1194" begin="54285000000t" end="54313750000t" region="region1" style="style0">我们说声 谢谢你们</p>
+<p xml:id="subtitle1195" begin="54314583333t" end="54323333333t" region="region1" style="style0">谢谢您 长官！</p>
+<p xml:id="subtitle1196" begin="54326666666t" end="54335416666t" region="region1" style="style0">恭喜你</p>
+<p xml:id="subtitle1197" begin="54336666666t" end="54358750000t" region="region1" style="style0">你们是马来西亚的荣耀</p>
+<p xml:id="subtitle1198" begin="54385000000t" end="54395416666t" region="region1" style="style0">这是什么 长官？</p>
+<p xml:id="subtitle1199" begin="54397500000t" end="54408333333t" region="region1" style="style0">阿米尔</p>
+<p xml:id="subtitle1200" begin="54412083333t" end="54427500000t" region="region1" style="style0">像你这样的英雄</p>
+<p xml:id="subtitle1201" begin="54428750000t" end="54454583333t" region="region1" style="style0">值得获得最高荣耀</p>
+<p xml:id="subtitle1202" begin="54455416666t" end="54466250000t" region="region1" style="style0">谢谢你</p>
+<p xml:id="subtitle1203" begin="54471666666t" end="54493333333t" region="region1" style="style0">因为你成为了勇敢的象征</p>
+<p xml:id="subtitle1204" begin="54495000000t" end="54512500000t" region="region1" style="style0">也是马来西亚的骄傲</p>
+<p xml:id="subtitle1205" begin="54532500000t" end="54540833333t" region="region1" style="style0">先锋入场</p>
+<p xml:id="subtitle1206" begin="54558333333t" end="54571250000t" region="region1" style="style0">誓不先退</p>
+<p xml:id="subtitle1207" begin="54668750000t" end="54678333333t" region="region1" style="style0">好了 来吧 快点！</p>
+<p xml:id="subtitle1208" begin="54682916666t" end="54701666666t" region="region1" style="style0">精神一点！跑起来！</p>
+<p xml:id="subtitle1209" begin="54702500000t" end="54725833333t" region="region1" style="style0">-快点！<br/>-快点！</p>
+<p xml:id="subtitle1210" begin="54726666666t" end="54739166666t" region="region1" style="style0">径直向前！</p>
+<p xml:id="subtitle1211" begin="54750833333t" end="54770833333t" region="region1" style="style0">冲冲冲！</p>
+<p xml:id="subtitle1212" begin="54771666666t" end="54803333333t" region="region1" style="style0">-跑起来！<br/>-一、二…</p>
+<p xml:id="subtitle1213" begin="54831666666t" end="54844583333t" region="region1" style="style0">还可以吗？</p>
+<p xml:id="subtitle1214" begin="54852500000t" end="54864166666t" region="region1" style="style0">-可以<br/>-他们跑远了</p>
+<p xml:id="subtitle1215" begin="54869583333t" end="54884166666t" region="region1" style="style0">好了 走吧</p>
+<p xml:id="subtitle1216" begin="54909583333t" end="54977916666t" region="region1" style="style0">一、二…</p>
+<p xml:id="subtitle1217" begin="55125416666t" end="55157500000t" region="region1" style="style0">（布城第14区消防救援站）</p>
+<p xml:id="subtitle1218" begin="55173750000t" end="55190833333t" region="region1" style="style0">这就是我们的生活</p>
+<p xml:id="subtitle1219" begin="55203333333t" end="55235416666t" region="region1" style="style0">无论在哪里 始终忠于职守</p>
+<p xml:id="subtitle1220" begin="55293333333t" end="55310416666t" region="region1" style="style0">无论发生什么</p>
+<p xml:id="subtitle1221" begin="55323333333t" end="55365000000t" region="region1" style="style0">我们总是在前线<br/>时刻准备着为人民服务</p>
+<p xml:id="subtitle1222" begin="55385000000t" end="55395833333t" region="region0" style="style0">这就是…</p>
+<p xml:id="subtitle1223" begin="55409166666t" end="55427500000t" region="region0" style="style0">我们的传承</p>
+<p xml:id="subtitle1224" begin="55428333333t" end="55447500000t" region="region0" style="style0">（先锋入场 誓不先退）</p>
+<p xml:id="subtitle1225" begin="55522083333t" end="55550416666t" region="region0" style="style0">（2015年 京那巴鲁山地震<br/>致18人遇难）</p>
+<p xml:id="subtitle1226" begin="55551250000t" end="55579166666t" region="region0" style="style0">（消防员成功救出130名登山者）</p>
+<p xml:id="subtitle1227" begin="55580000000t" end="55637083333t" region="region0" style="style0">（2020年 波德申炼油厂<br/>火势受控十小时 成功避免爆炸）</p>
+<p xml:id="subtitle1228" begin="55637916666t" end="55697500000t" region="region0" style="style0">（2025年 布特拉高原爆炸事故<br/>火势受控七小时 150人获救）</p>
+<p xml:id="subtitle1229" begin="55698333333t" end="55755416666t" region="region0" style="style0">（1993年 淡江高峰塔倒塌事故<br/>消防员寻获48具遗体并救出婴儿）</p>
+<p xml:id="subtitle1230" begin="55756250000t" end="55814166666t" region="region0" style="style0">（2022年 峇冬加里山体滑坡<br/>消防员寻获31具遗体 救出61人）</p>
+<p xml:id="subtitle1231" begin="55815000000t" end="55842083333t" region="region0" style="style0">（2019年 金金河污染事件<br/>导致多所学校停课）</p>
+<p xml:id="subtitle1232" begin="55842916666t" end="55871666666t" region="region0" style="style0">（危险品紧急处理小组清除污染物<br/>拯救了6000人）</p>
+<p xml:id="subtitle1233" begin="55872500000t" end="55931666666t" region="region0" style="style0">（2023年 土耳其地震<br/>马来西亚消防员协助救出12人）</p>
+<p xml:id="subtitle1234" begin="55932500000t" end="55950000000t" region="region1" style="style0">（谨以此片献给<br/>马来西亚消防救援部门）</p>
+<p xml:id="subtitle1235" begin="55950833333t" end="55985833333t" region="region1" style="style0">（感谢各位赤红战士的服务和牺牲）</p>
+<p xml:id="subtitle1236" begin="56212083333t" end="56237916666t" region="region1" style="style0">消防员！</p>
+<p xml:id="subtitle1237" begin="56238750000t" end="56264583333t" region="region1" style="style0">声音在哪里？</p>
+<p xml:id="subtitle1238" begin="56302083333t" end="56340833333t" region="region1" style="style0">火越烧越旺 越烧越猛！</p>
+<p xml:id="subtitle1239" begin="56355833333t" end="56390000000t" region="region1" style="style0">只要还有力量 就继续奋斗！</p>
+<p xml:id="subtitle1240" begin="56403750000t" end="56418333333t" region="region1" style="style0">来吧 赤红战士！</p>
+<p xml:id="subtitle1241" begin="56419166666t" end="56450000000t" region="region1" style="style0">熟能生巧 百炼成钢！</p>
+<p xml:id="subtitle1242" begin="56450833333t" end="56491250000t" region="region1" style="style0">是的！熟能生巧 百炼成钢！</p>
+<p xml:id="subtitle1243" begin="56492083333t" end="56510833333t" region="region1" style="style0">先锋入场 誓不先退！</p>
+<p xml:id="subtitle1244" begin="56511666666t" end="56520000000t" region="region1" style="style0">举起来！</p>
+<p xml:id="subtitle1245" begin="56520833333t" end="56540833333t" region="region1" style="style0">先锋入场 誓不先退！</p>
+<p xml:id="subtitle1246" begin="56550833333t" end="56595833333t" region="region1" style="style0">-举起来！气势！<br/>-举起来！气势！</p>
+<p xml:id="subtitle1247" begin="56602083333t" end="56615416666t" region="region1" style="style0">消防员！</p>
+<p xml:id="subtitle1248" begin="56711250000t" end="56739583333t" region="region1" style="style0">-嘿 赤红战士 嘿！<br/>-嘿 赤红战士 嘿！</p>
+<p xml:id="subtitle1249" begin="56740416666t" end="56768750000t" region="region1" style="style0">-团结灵魂 嘿！<br/>-团结灵魂 嘿！</p>
+<p xml:id="subtitle1250" begin="56769583333t" end="56799583333t" region="region1" style="style0">-嘿 赤红战士 嘿！<br/>-嘿 赤红战士 嘿！</p>
+<p xml:id="subtitle1251" begin="56800416666t" end="56829166666t" region="region1" style="style0">-团结灵魂 嘿！<br/>-团结灵魂 嘿！</p>
+<p xml:id="subtitle1252" begin="56830000000t" end="56854166666t" region="region1" style="style0">-随时准备！<br/>-随时准备！</p>
+<p xml:id="subtitle1253" begin="56855000000t" end="56883333333t" region="region1" style="style0">-每时每刻！<br/>-每时每刻！</p>
+<p xml:id="subtitle1254" begin="56884166666t" end="56912500000t" region="region1" style="style0">-熟能生巧…<br/>-熟能生巧…</p>
+<p xml:id="subtitle1255" begin="56913333333t" end="56947083333t" region="region1" style="style0">-百炼成钢！<br/>-百炼成钢！</p>
+<p xml:id="subtitle1256" begin="56970833333t" end="56987083333t" region="region1" style="style0">我们是谁？</p>
+<p xml:id="subtitle1257" begin="56997916666t" end="57022083333t" region="region1" style="style0">赤红战士！</p>
+<p xml:id="subtitle1258" begin="57026250000t" end="57059166666t" region="region1" style="style0">我们忍受痛苦</p>
+<p xml:id="subtitle1259" begin="57060000000t" end="57092083333t" region="region1" style="style0">我们忍受艰辛</p>
+<p xml:id="subtitle1260" begin="57092916666t" end="57129583333t" region="region1" style="style0">只为成为一名消防员</p>
+<p xml:id="subtitle1261" begin="57130416666t" end="57159583333t" region="region1" style="style0">随时待命的消防员</p>
+<p xml:id="subtitle1262" begin="57160416666t" end="57192916666t" region="region1" style="style0">在蔚蓝的天空下</p>
+<p xml:id="subtitle1263" begin="57193750000t" end="57226666666t" region="region1" style="style0">带着母亲的祝福</p>
+<p xml:id="subtitle1264" begin="57227500000t" end="57265833333t" region="region1" style="style0">我的红色贝雷帽和灵魂</p>
+<p xml:id="subtitle1265" begin="57266666666t" end="57296250000t" region="region1" style="style0">都是我奉献的见证</p>
+<p xml:id="subtitle1266" begin="57297083333t" end="57332916666t" region="region1" style="style0">这份工作 我将终生坚守</p>
+<p xml:id="subtitle1267" begin="57333750000t" end="57366666666t" region="region1" style="style0">成为真正的人</p>
+<p xml:id="subtitle1268" begin="57367500000t" end="57400833333t" region="region1" style="style0">成为消防员并不容易</p>
+<p xml:id="subtitle1269" begin="57401666666t" end="57432916666t" region="region1" style="style0">虽然艰难 但我必须尝试</p>
+<p xml:id="subtitle1270" begin="57433750000t" end="57448333333t" region="region1" style="style0">为了我佩戴的贝雷帽</p>
+<p xml:id="subtitle1271" begin="57449166666t" end="57465416666t" region="region1" style="style0">为了我引以为荣的制服</p>
+<p xml:id="subtitle1272" begin="57466250000t" end="57505833333t" region="region1" style="style0">一切都是为了祖国母亲</p>
+<p xml:id="subtitle1273" begin="57557916666t" end="57570000000t" region="region1" style="style0">A队</p>
+<p xml:id="subtitle1274" begin="57580416666t" end="57598333333t" region="region1" style="style0">有个新人要加入我们的小队</p>
+<p xml:id="subtitle1275" begin="57613750000t" end="57629583333t" region="region1" style="style0">请自我介绍一下</p>
+<p xml:id="subtitle1276" begin="57632083333t" end="57645416666t" region="region1" style="style0">我叫穆罕默德·阿米尔</p>
+<p xml:id="subtitle1277" begin="57646250000t" end="57666666666t" region="region1" style="style0">编号14943</p>
+<p xml:id="subtitle1278" begin="57667500000t" end="57682916666t" region="region1" style="style0">来自霹雳州怡保</p>
+<p xml:id="subtitle1279" begin="57686250000t" end="57700416666t" region="region1" style="style0">我已经服役五年了</p>
+<p xml:id="subtitle1280" begin="57722916666t" end="57736250000t" region="region1" style="style0">要加入A队</p>
+<p xml:id="subtitle1281" begin="57748333333t" end="57762083333t" region="region1" style="style0">你必须接受考验</p>
+<p xml:id="subtitle1282" begin="57778333333t" end="57802916666t" region="region1" style="style0">你要跟我比赛</p>
+<p xml:id="subtitle1283" begin="57810416666t" end="57820833333t" region="region1" style="style0">好的 队长</p>
+<p xml:id="subtitle1284" begin="58385000000t" end="58423333333t" region="region1" style="style0">-把这两卷水管都搬下去<br/>-什么？</p>
+<p xml:id="subtitle1285" begin="58425833333t" end="58445833333t" region="region1" style="style0">输了的人要搬水管</p>
+<p xml:id="subtitle1286" begin="58453333333t" end="58463333333t" region="region1" style="style0">好的</p>
+<p xml:id="subtitle1287" begin="58473333333t" end="58487083333t" region="region1" style="style0">欢迎加入A队</p>
+<p xml:id="subtitle1288" begin="58505000000t" end="58515833333t" region="region1" style="style0">谢谢队长</p>
+<p xml:id="subtitle1289" begin="58552500000t" end="58570416666t" region="region1" style="style0">（剧终）</p>
+</div>
+</body>
+</tt>

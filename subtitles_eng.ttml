@@ -1,0 +1,1041 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt ttp:contentProfiles="http://www.w3.org/ns/ttml/profile/imsc1.1/text" xmlns="http://www.w3.org/ns/ttml" xmlns:nttm="http://www.netflix.com/ns/ttml#metadata" xmlns:tt="http://www.w3.org/ns/ttml" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:xml="http://www.w3.org/XML/1998/namespace" ttp:tickRate="10000000" ttp:timeBase="media" xml:lang="en">
+<head>
+<metadata nttm:schemaVersion="0" nttm:textType="SUBS" nttm:uuid="66920c6f-1ea4-4125-8467-4138155e794e"/>
+<styling>
+<initial tts:backgroundColor="transparent" tts:color="white" tts:displayAlign="after" tts:extent="80.000% 80.000%" tts:opacity="1.000" tts:origin="10.000% 10.000%" tts:showBackground="whenActive" tts:textAlign="center" tts:textOutline="black 0.300rh" tts:writingMode="lrtb"/>
+<style xml:id="style0" tts:fontWeight="normal"/>
+<style xml:id="style1" tts:fontStyle="italic" tts:fontWeight="normal"/>
+</styling>
+<layout>
+<region xml:id="region0" tts:displayAlign="after" tts:extent="80.000% 80.000%" tts:origin="10.000% 10.000%"/>
+<region xml:id="region1" tts:displayAlign="before" tts:extent="80.000% 80.000%" tts:origin="10.000% 10.000%"/>
+</layout>
+</head>
+<body>
+<div>
+<p xml:id="subtitle1" begin="377083333t" end="400000000t" region="region0" style="style0"><span style="style1">MOSAR, this is Sabah PGO.</span></p>
+<p xml:id="subtitle2" begin="406666666t" end="437500000t" region="region0" style="style0"><span style="style1">PGO, this is MOSAR. Go ahead.</span></p>
+<p xml:id="subtitle3" begin="438333333t" end="463750000t" region="region0" style="style0"><span style="style1">State PGO received an emergency call</span></p>
+<p xml:id="subtitle4" begin="464583333t" end="500833333t" region="region0" style="style0"><span style="style1">reporting that three hikers</span><br/><span style="style1">had gone missing in the mountains.</span></p>
+<p xml:id="subtitle5" begin="522916666t" end="559166666t" region="region0" style="style0"><span style="style1">This is an order to commence</span><br/><span style="style1">search and rescue operations immediately.</span></p>
+<p xml:id="subtitle6" begin="560000000t" end="572083333t" region="region0" style="style0"><span style="style1">Order received.</span></p>
+<p xml:id="subtitle7" begin="1016250000t" end="1036250000t" region="region0" style="style0"><span style="style1">PKB, this is Alpha-1.</span></p>
+<p xml:id="subtitle8" begin="1037083333t" end="1060000000t" region="region0" style="style0"><span style="style1">We have found the missing hikers' bags</span></p>
+<p xml:id="subtitle9" begin="1060833333t" end="1089166666t" region="region0" style="style0"><span style="style1">and we believe</span><br/><span style="style1">that they are trapped at the peak.</span></p>
+<p xml:id="subtitle10" begin="1090000000t" end="1121250000t" region="region0" style="style0"><span style="style1">Request permission to climb to the peak.</span><br/><span style="style1">Over.</span></p>
+<p xml:id="subtitle11" begin="1122083333t" end="1167083333t" region="region0" style="style0"><span style="style1">Alpha-1, proceed.</span><br/><span style="style1">Report status from time to time.</span></p>
+<p xml:id="subtitle12" begin="1283750000t" end="1293750000t" region="region0" style="style0">Let's go.</p>
+<p xml:id="subtitle13" begin="1390833333t" end="1412500000t" region="region0" style="style0"><span style="style1">Air Unit ETA, one minute.</span></p>
+<p xml:id="subtitle14" begin="1605000000t" end="1620416666t" region="region0" style="style0">Alpha, get on board immediately!</p>
+<p xml:id="subtitle15" begin="2593333333t" end="2606250000t" region="region1" style="style0">Bro, hold up.</p>
+<p xml:id="subtitle16" begin="2645833333t" end="2656250000t" region="region0" style="style0">What is it, Amir?</p>
+<p xml:id="subtitle17" begin="2678333333t" end="2691250000t" region="region0" style="style0">Let's stop for a bit.</p>
+<p xml:id="subtitle18" begin="2749583333t" end="2762500000t" region="region0" style="style0">I'm beat, bro!</p>
+<p xml:id="subtitle19" begin="2778333333t" end="2791250000t" region="region0" style="style0">This is nothing.</p>
+<p xml:id="subtitle20" begin="2969583333t" end="2999166666t" region="region0" style="style0">-Come on, let's go.<br/>-Huh?</p>
+<p xml:id="subtitle21" begin="3007083333t" end="3020833333t" region="region0" style="style0">All right, let's go!</p>
+<p xml:id="subtitle22" begin="3407500000t" end="3418333333t" region="region0" style="style0">Hedgehog.</p>
+<p xml:id="subtitle23" begin="3431666666t" end="3442916666t" region="region0" style="style0">Hedgehog.</p>
+<p xml:id="subtitle24" begin="3529166666t" end="3539583333t" region="region0" style="style0">Razak.</p>
+<p xml:id="subtitle25" begin="3551250000t" end="3573333333t" region="region0" style="style0">-Here's next month's schedule.<br/>-Right.</p>
+<p xml:id="subtitle26" begin="3574166666t" end="3584583333t" region="region0" style="style0">Eddy.</p>
+<p xml:id="subtitle27" begin="3596250000t" end="3606666666t" region="region0" style="style0">-Razak.<br/>-Yes.</p>
+<p xml:id="subtitle28" begin="3607500000t" end="3630833333t" region="region0" style="style0">You'll handle<br/>the firefighter training course</p>
+<p xml:id="subtitle29" begin="3631666666t" end="3655416666t" region="region0" style="style0">-for the public this month.<br/>-Sure.</p>
+<p xml:id="subtitle30" begin="3656250000t" end="3678333333t" region="region0" style="style0">Eddy, you'll handle demonstrations</p>
+<p xml:id="subtitle31" begin="3679166666t" end="3701666666t" region="region0" style="style0">-for primary school kids.<br/>-Yes, sir.</p>
+<p xml:id="subtitle32" begin="3702500000t" end="3715416666t" region="region0" style="style0">One more thing, Eddy.</p>
+<p xml:id="subtitle33" begin="3716250000t" end="3739166666t" region="region0" style="style0">A new guy just got transferred to us.</p>
+<p xml:id="subtitle34" begin="3747083333t" end="3771250000t" region="region0" style="style0">He will join Alpha Unit.</p>
+<p xml:id="subtitle35" begin="3772083333t" end="3805833333t" region="region0" style="style0">Please introduce him<br/>to the rest of the crew.</p>
+<p xml:id="subtitle36" begin="3806666666t" end="3817500000t" region="region0" style="style0">Yes, sir.</p>
+<p xml:id="subtitle37" begin="3818333333t" end="3839166666t" region="region0" style="style0">Anyway, have you decided?</p>
+<p xml:id="subtitle38" begin="3863333333t" end="3873750000t" region="region0" style="style0">Not yet, sir.</p>
+<p xml:id="subtitle39" begin="3874583333t" end="3898333333t" region="region0" style="style0">Don't take too long to decide.</p>
+<p xml:id="subtitle40" begin="3899166666t" end="3922500000t" region="region0" style="style0">The Southern Division really needs you.</p>
+<p xml:id="subtitle41" begin="3930833333t" end="3955833333t" region="region0" style="style0">Besides, you truly deserve this promotion.</p>
+<p xml:id="subtitle42" begin="3956666666t" end="3972083333t" region="region0" style="style0">Is it that hard to decide?</p>
+<p xml:id="subtitle43" begin="3982916666t" end="3993333333t" region="region0" style="style0">It is.</p>
+<p xml:id="subtitle44" begin="4000833333t" end="4019583333t" region="region0" style="style0">I understand.</p>
+<p xml:id="subtitle45" begin="4020416666t" end="4049166666t" region="region0" style="style0">Leaving isn't easy<br/>'cause we're tight as a team.</p>
+<p xml:id="subtitle46" begin="4050000000t" end="4073333333t" region="region0" style="style0">Exactly, it's hard to leave all of you.</p>
+<p xml:id="subtitle47" begin="4093750000t" end="4112500000t" region="region0" style="style0">So, who's your replacement?</p>
+<p xml:id="subtitle48" begin="4113333333t" end="4127916666t" region="region0" style="style0">-Amir.<br/>-Amir?</p>
+<p xml:id="subtitle49" begin="4143750000t" end="4154166666t" region="region0" style="style0">Does he know yet?</p>
+<p xml:id="subtitle50" begin="4165416666t" end="4175833333t" region="region0" style="style0">Not yet.</p>
+<p xml:id="subtitle51" begin="4190416666t" end="4218750000t" region="region0" style="style0">What's with that smirk?<br/>Something on your mind?</p>
+<p xml:id="subtitle52" begin="4226250000t" end="4274166666t" region="region0" style="style0">From what I see, Amir has potential.</p>
+<p xml:id="subtitle53" begin="4275000000t" end="4302500000t" region="region0" style="style0">But he's not mature enough yet, is he?</p>
+<p xml:id="subtitle54" begin="4303333333t" end="4351666666t" region="region0" style="style0">Come on, bro. Mature?<br/>Hey, we were late bloomers too.</p>
+<p xml:id="subtitle55" begin="4352500000t" end="4383333333t" region="region0" style="style0">Have you forgotten how we were back then?</p>
+<p xml:id="subtitle56" begin="4407916666t" end="4421250000t" region="region0" style="style0">Give him a chance.</p>
+<p xml:id="subtitle57" begin="4422083333t" end="4444166666t" region="region0" style="style0">Let him carry the responsibility.</p>
+<p xml:id="subtitle58" begin="4527500000t" end="4539166666t" region="region0" style="style0">Listen up, Alpha!</p>
+<p xml:id="subtitle59" begin="4552500000t" end="4582083333t" region="region0" style="style0">We have a new joiner.</p>
+<p xml:id="subtitle60" begin="4598333333t" end="4613750000t" region="region0" style="style0">Please introduce yourself.</p>
+<p xml:id="subtitle61" begin="4621666666t" end="4631666666t" region="region0" style="style0">Yes, sir.</p>
+<p xml:id="subtitle62" begin="4640833333t" end="4663333333t" region="region0" style="style0">How's everyone doing?<br/>My name is Jordan Chan.</p>
+<p xml:id="subtitle63" begin="4664166666t" end="4696250000t" region="region0" style="style0">I'm 34 years-old.<br/>Originally from Tuaran, Sabah.</p>
+<p xml:id="subtitle64" begin="4697083333t" end="4736250000t" region="region0" style="style0">ID number 20262.<br/>I've served for five years.</p>
+<p xml:id="subtitle65" begin="4742916666t" end="4756250000t" region="region0" style="style0">Out of all the units,</p>
+<p xml:id="subtitle66" begin="4762083333t" end="4778333333t" region="region0" style="style0">what made you choose STORM?</p>
+<p xml:id="subtitle67" begin="4779166666t" end="4830416666t" region="region0" style="style0">Because I heard that STORM is the best<br/>and not everyone is qualified to join.</p>
+<p xml:id="subtitle68" begin="4831250000t" end="4851250000t" region="region0" style="style0">Why do you think<br/>you qualify for this team?</p>
+<p xml:id="subtitle69" begin="4852083333t" end="4889166666t" region="region0" style="style0">If I weren't qualified,<br/>I wouldn't be standing here.</p>
+<p xml:id="subtitle70" begin="4923750000t" end="4935000000t" region="region0" style="style0">But, Jordan,</p>
+<p xml:id="subtitle71" begin="4942500000t" end="4959583333t" region="region0" style="style0">in order to join Alpha,</p>
+<p xml:id="subtitle72" begin="4979583333t" end="5001666666t" region="region0" style="style0">-you'll need to be tested.<br/>-Yes, sir.</p>
+<p xml:id="subtitle73" begin="5002500000t" end="5024166666t" region="region0" style="style0">You will race against Amir.</p>
+<p xml:id="subtitle74" begin="5085416666t" end="5096666666t" region="region0" style="style0">Go, go, go!</p>
+<p xml:id="subtitle75" begin="5102083333t" end="5112083333t" region="region0" style="style0">Go, Amir!</p>
+<p xml:id="subtitle76" begin="5404166666t" end="5423333333t" region="region0" style="style0">Go, go, go!</p>
+<p xml:id="subtitle77" begin="5806666666t" end="5816666666t" region="region0" style="style0">Amir.</p>
+<p xml:id="subtitle78" begin="5833750000t" end="5845000000t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle79" begin="5874583333t" end="5890416666t" region="region0" style="style0">Bring down the hose.</p>
+<p xml:id="subtitle80" begin="5891250000t" end="5901666666t" region="region0" style="style0">Me?</p>
+<p xml:id="subtitle81" begin="5908750000t" end="5922500000t" region="region0" style="style0">Ahmad Syafiq bin Zubir.</p>
+<p xml:id="subtitle82" begin="5923333333t" end="5943750000t" region="region0" style="style0">-Syafiq.<br/>-I'm from Chendering, Terengganu.</p>
+<p xml:id="subtitle83" begin="5944583333t" end="5955000000t" region="region0" style="style0">-Sanjay.<br/>-Sanjay.</p>
+<p xml:id="subtitle84" begin="5955833333t" end="5968333333t" region="region0" style="style0">-I'm Hisham.<br/>-Hisham.</p>
+<p xml:id="subtitle85" begin="5969166666t" end="5980000000t" region="region0" style="style0">I'm Charlie Unit's lead.</p>
+<p xml:id="subtitle86" begin="5980833333t" end="5990833333t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle87" begin="6009583333t" end="6035833333t" region="region0" style="style0">-Eddy.<br/>-We call him Chief.</p>
+<p xml:id="subtitle88" begin="6060833333t" end="6092916666t" region="region0" style="style0">-What are you doing this weekend?<br/>-Why do you ask, Chief?</p>
+<p xml:id="subtitle89" begin="6525833333t" end="6538750000t" region="region0" style="style0">-Awesome!<br/>-Nice!</p>
+<p xml:id="subtitle90" begin="6539583333t" end="6564166666t" region="region0" style="style0">-That was great.<br/>-You've outdone yourself, Chief.</p>
+<p xml:id="subtitle91" begin="6565000000t" end="6582500000t" region="region0" style="style0">Impressive, right on time.</p>
+<p xml:id="subtitle92" begin="6583333333t" end="6611666666t" region="region0" style="style0">I only get to see Eddy once a week.</p>
+<p xml:id="subtitle93" begin="6612500000t" end="6651250000t" region="region0" style="style0">And you're okay with that?<br/>Don't you miss him?</p>
+<p xml:id="subtitle94" begin="6652083333t" end="6679166666t" region="region0" style="style0">I'm okay. This is his career, after all.</p>
+<p xml:id="subtitle95" begin="6680000000t" end="6732083333t" region="region0" style="style0">Once you marry a civil servant,<br/>you have to accept whatever comes with it.</p>
+<p xml:id="subtitle96" begin="6732916666t" end="6755000000t" region="region0" style="style0">You've got to be mentally strong too.</p>
+<p xml:id="subtitle97" begin="6763333333t" end="6782500000t" region="region0" style="style0">Sounds scary, but I agree.</p>
+<p xml:id="subtitle98" begin="6783333333t" end="6814583333t" region="region0" style="style0">-Why didn't you move to Kuala Lumpur?<br/>-Yeah, why didn't you?</p>
+<p xml:id="subtitle99" begin="6815416666t" end="6826666666t" region="region0" style="style0">That's the problem.</p>
+<p xml:id="subtitle100" begin="6827500000t" end="6891250000t" region="region0" style="style0">I really wish Eddy would get a transfer<br/>so distance won't keep us apart.</p>
+<p xml:id="subtitle101" begin="6892083333t" end="6906250000t" region="region0" style="style0">-True.<br/>-Indeed.</p>
+<p xml:id="subtitle102" begin="6993333333t" end="7032916666t" region="region0" style="style0">I'm replacing with the ceramic group set<br/>and then we can race again.</p>
+<p xml:id="subtitle103" begin="7041666666t" end="7079583333t" region="region0" style="style0">Sometimes, it's not about<br/>the ceramic group set</p>
+<p xml:id="subtitle104" begin="7089166666t" end="7111666666t" region="region0" style="style0">but it's about skills.</p>
+<p xml:id="subtitle105" begin="7112500000t" end="7136666666t" region="region0" style="style0">Wow, tooting your own horn.</p>
+<p xml:id="subtitle106" begin="7163750000t" end="7180000000t" region="region0" style="style0">-Amir.<br/>-Yeah.</p>
+<p xml:id="subtitle107" begin="7180833333t" end="7193333333t" region="region0" style="style0">I got promoted.</p>
+<p xml:id="subtitle108" begin="7214166666t" end="7229166666t" region="region0" style="style0">Praises to God.</p>
+<p xml:id="subtitle109" begin="7266250000t" end="7278750000t" region="region0" style="style0">What's the position?</p>
+<p xml:id="subtitle110" begin="7279583333t" end="7302916666t" region="region0" style="style0">Senior Fire Officer, Southern Division.</p>
+<p xml:id="subtitle111" begin="7327083333t" end="7357083333t" region="region0" style="style0">-Southern Division?<br/>-They want me to lead the team there.</p>
+<p xml:id="subtitle112" begin="7357916666t" end="7399583333t" region="region0" style="style0">-Then, what about our station?<br/>-You're the new lead.</p>
+<p xml:id="subtitle113" begin="7420416666t" end="7436666666t" region="region0" style="style0">That's not right.</p>
+<p xml:id="subtitle114" begin="7437500000t" end="7449583333t" region="region0" style="style0">I'll come with you.</p>
+<p xml:id="subtitle115" begin="7458333333t" end="7492083333t" region="region0" style="style0">It's time you stop working under me.<br/>You can do it, Amir.</p>
+<p xml:id="subtitle116" begin="7504166666t" end="7514583333t" region="region0" style="style0">Look at them.</p>
+<p xml:id="subtitle117" begin="7557500000t" end="7582916666t" region="region0" style="style0">They need a leader.</p>
+<p xml:id="subtitle118" begin="7595000000t" end="7637500000t" region="region0" style="style0">Show them that<br/>you're more than just any firefighter.</p>
+<p xml:id="subtitle119" begin="7656666666t" end="7683333333t" region="region0" style="style0">Make your late father proud.</p>
+<p xml:id="subtitle120" begin="7725000000t" end="7752500000t" region="region0" style="style0">Make yourself proud too.</p>
+<p xml:id="subtitle121" begin="7935833333t" end="7978333333t" region="region0" style="style0">FIRE AND RESCUE</p>
+<p xml:id="subtitle122" begin="8038750000t" end="8056250000t" region="region0" style="style0">Jordan, wear the full set.</p>
+<p xml:id="subtitle123" begin="8066250000t" end="8077500000t" region="region0" style="style0">Me?</p>
+<p xml:id="subtitle124" begin="8088750000t" end="8098750000t" region="region0" style="style0">All right, kids.</p>
+<p xml:id="subtitle125" begin="8099583333t" end="8131666666t" region="region0" style="style0">This is the full outfit we wear<br/>when putting out fires.</p>
+<p xml:id="subtitle126" begin="8132500000t" end="8157916666t" region="region0" style="style0">We call it PPE…</p>
+<p xml:id="subtitle127" begin="8158750000t" end="8180416666t" region="region0" style="style0">Personal Protection Equipment.</p>
+<p xml:id="subtitle128" begin="8181250000t" end="8198750000t" region="region0" style="style0">How heavy is all that?</p>
+<p xml:id="subtitle129" begin="8199583333t" end="8217083333t" region="region0" style="style0">Around 25 kilograms.</p>
+<p xml:id="subtitle130" begin="8217916666t" end="8235833333t" region="region0" style="style0">Excluding our tools.</p>
+<p xml:id="subtitle131" begin="8248333333t" end="8280416666t" region="region0" style="style0">So firefighters must be strong, right?</p>
+<p xml:id="subtitle132" begin="8281250000t" end="8296250000t" region="region0" style="style0">Correct.</p>
+<p xml:id="subtitle133" begin="8297083333t" end="8342500000t" region="region0" style="style0">When firefighters enter a burning building<br/>wearing this suit with face mask,</p>
+<p xml:id="subtitle134" begin="8343333333t" end="8362500000t" region="region0" style="style0">we have very limited visibility.</p>
+<p xml:id="subtitle135" begin="8373333333t" end="8388750000t" region="region0" style="style0">Any more questions?</p>
+<p xml:id="subtitle136" begin="8389583333t" end="8400416666t" region="region0" style="style0">Nope.</p>
+<p xml:id="subtitle137" begin="8430833333t" end="8442083333t" region="region0" style="style0">Careful.</p>
+<p xml:id="subtitle138" begin="8460000000t" end="8476666666t" region="region0" style="style0">The ones on top are cutters.</p>
+<p xml:id="subtitle139" begin="8477500000t" end="8508333333t" region="region0" style="style0">For your information,<br/>the back part is called crew cabin.</p>
+<p xml:id="subtitle140" begin="8509166666t" end="8540833333t" region="region0" style="style0">I need to ensure<br/>that the pressure is okay.</p>
+<p xml:id="subtitle141" begin="8541666666t" end="8573333333t" region="region0" style="style0">-We need to hold this tightly.<br/>-Yeah.</p>
+<p xml:id="subtitle142" begin="8592916666t" end="8617500000t" region="region0" style="style0">I'm taking pictures, smile! Big smiles!</p>
+<p xml:id="subtitle143" begin="8618333333t" end="8668333333t" region="region0" style="style0">Now we'll demonstrate how to put out<br/>a fire using the hose and nozzle. Okay?</p>
+<p xml:id="subtitle144" begin="8677083333t" end="8695416666t" region="region0" style="style0">This nozzle has a water shield mode.</p>
+<p xml:id="subtitle145" begin="8696250000t" end="8742083333t" region="region0" style="style0">The water shield mode<br/>shields us from the fire</p>
+<p xml:id="subtitle146" begin="8742916666t" end="8766666666t" region="region0" style="style0">so that we're all safe.</p>
+<p xml:id="subtitle147" begin="8767500000t" end="8778750000t" region="region0" style="style0">Wow!</p>
+<p xml:id="subtitle148" begin="8873750000t" end="8897500000t" region="region0" style="style0">-Take two steps forward. One, two.<br/>-Okay.</p>
+<p xml:id="subtitle149" begin="8898333333t" end="8911250000t" region="region0" style="style0">-Here?<br/>-A bit more.</p>
+<p xml:id="subtitle150" begin="8912083333t" end="8925416666t" region="region0" style="style0">Okay. Ready?</p>
+<p xml:id="subtitle151" begin="8933750000t" end="8945833333t" region="region0" style="style0">-Yes.<br/>-Okay.</p>
+<p xml:id="subtitle152" begin="8984583333t" end="9015416666t" region="region0" style="style0">Go further in. All right.</p>
+<p xml:id="subtitle153" begin="9041250000t" end="9051666666t" region="region0" style="style0">Okay?</p>
+<p xml:id="subtitle154" begin="9087500000t" end="9104583333t" region="region0" style="style0">Team, we depart in five minutes.</p>
+<p xml:id="subtitle155" begin="9105416666t" end="9117500000t" region="region0" style="style0">Okay, boss.</p>
+<p xml:id="subtitle156" begin="9118333333t" end="9143333333t" region="region0" style="style0">-Peace be upon you.<br/>-Peace be upon you too.</p>
+<p xml:id="subtitle157" begin="9175833333t" end="9192500000t" region="region0" style="style0">-Yes, teacher?<br/>-I'm Mustika.</p>
+<p xml:id="subtitle158" begin="9200000000t" end="9210416666t" region="region0" style="style0">Amir.</p>
+<p xml:id="subtitle159" begin="9216250000t" end="9248750000t" region="region0" style="style0">Thank you for coming<br/>and inspiring the youth.</p>
+<p xml:id="subtitle160" begin="9249583333t" end="9272500000t" region="region0" style="style0">They look very excited today.</p>
+<p xml:id="subtitle161" begin="9273333333t" end="9287916666t" region="region0" style="style0">Yes, I'm excited too.</p>
+<p xml:id="subtitle162" begin="9301250000t" end="9326666666t" region="region0" style="style0">-Huh?<br/>-No, I mean…</p>
+<p xml:id="subtitle163" begin="9327500000t" end="9366250000t" region="region0" style="style0">I'm excited to share with the kids<br/>about firefighting work.</p>
+<p xml:id="subtitle164" begin="9373333333t" end="9392916666t" region="region0" style="style0">-Work for the community.<br/>-Right.</p>
+<p xml:id="subtitle165" begin="9393750000t" end="9406250000t" region="region0" style="style0">A noble endeavor.</p>
+<p xml:id="subtitle166" begin="9416250000t" end="9444583333t" region="region0" style="style0">Thank you. Your job is equally noble too.</p>
+<p xml:id="subtitle167" begin="9445416666t" end="9457916666t" region="region0" style="style0">True.</p>
+<p xml:id="subtitle168" begin="9472916666t" end="9517500000t" region="region0" style="style0">Do you think I could drive the fire truck?</p>
+<p xml:id="subtitle169" begin="9544583333t" end="9563750000t" region="region0" style="style0">Civilians aren't allowed to drive it.</p>
+<p xml:id="subtitle170" begin="9564583333t" end="9593333333t" region="region0" style="style0">But if you'd like,<br/>I could drive with you beside me.</p>
+<p xml:id="subtitle171" begin="9605000000t" end="9618333333t" region="region0" style="style0">-Anytime?<br/>-Yes.</p>
+<p xml:id="subtitle172" begin="9625000000t" end="9635416666t" region="region0" style="style0">How about now?</p>
+<p xml:id="subtitle173" begin="9642500000t" end="9653333333t" region="region0" style="style0">Now?</p>
+<p xml:id="subtitle174" begin="9694166666t" end="9705833333t" region="region0" style="style0">-Mustika.<br/>-Yes?</p>
+<p xml:id="subtitle175" begin="9706666666t" end="9727083333t" region="region0" style="style0">Would you like a picture together?</p>
+<p xml:id="subtitle176" begin="9727916666t" end="9748333333t" region="region0" style="style0">-Together?<br/>-Yes, as a keepsake.</p>
+<p xml:id="subtitle177" begin="9756250000t" end="9766666666t" region="region0" style="style0">Is that okay?</p>
+<p xml:id="subtitle178" begin="9773333333t" end="9783333333t" region="region0" style="style0">Sure.</p>
+<p xml:id="subtitle179" begin="9784166666t" end="9801666666t" region="region0" style="style0">All right, it's not every day we get this.</p>
+<p xml:id="subtitle180" begin="9802500000t" end="9837083333t" region="region0" style="style0">-Don't only take pictures with him!<br/>-We want to be in too!</p>
+<p xml:id="subtitle181" begin="9837916666t" end="9852500000t" region="region0" style="style0">-Please, Teacher Mustika?<br/>-Sure!</p>
+<p xml:id="subtitle182" begin="9853333333t" end="9863333333t" region="region0" style="style0">All right!</p>
+<p xml:id="subtitle183" begin="9864166666t" end="9875000000t" region="region0" style="style0">All of you want in the picture as well?</p>
+<p xml:id="subtitle184" begin="9875833333t" end="9888333333t" region="region0" style="style0">-Yes!<br/>-Sure!</p>
+<p xml:id="subtitle185" begin="9889166666t" end="9920833333t" region="region0" style="style0">Okay then. One, two, three.</p>
+<p xml:id="subtitle186" begin="9927916666t" end="9947500000t" region="region0" style="style0">Goodbye firefighters!</p>
+<p xml:id="subtitle187" begin="9948333333t" end="9979583333t" region="region0" style="style0">-Thank you firefighters!<br/>-Thank you!</p>
+<p xml:id="subtitle188" begin="10018333333t" end="10030833333t" region="region0" style="style0">Let's go back!</p>
+<p xml:id="subtitle189" begin="10076666666t" end="10096666666t" region="region0" style="style0">FIRE AND RESCUE STATION<br/>PRECINCT 14, PUTRAJAYA</p>
+<p xml:id="subtitle190" begin="10172500000t" end="10220833333t" region="region0" style="style0">Since more industry players<br/>are using nitrogen gas,</p>
+<p xml:id="subtitle191" begin="10229583333t" end="10265416666t" region="region0" style="style0">the number of accidents<br/>related to this gas has increased.</p>
+<p xml:id="subtitle192" begin="10266250000t" end="10304166666t" region="region0" style="style0">Can anyone explain in detail<br/>about nitrogen gas?</p>
+<p xml:id="subtitle193" begin="10322083333t" end="10363750000t" region="region0" style="style0">Since nitrogen gas<br/>is both odorless and tasteless,</p>
+<p xml:id="subtitle194" begin="10364583333t" end="10404583333t" region="region0" style="style0">if leakage occurs,<br/>especially in enclosed spaces,</p>
+<p xml:id="subtitle195" begin="10405416666t" end="10450833333t" region="region0" style="style0">nitrogen can be very dangerous<br/>because it can displace oxygen in the air</p>
+<p xml:id="subtitle196" begin="10451666666t" end="10470000000t" region="region0" style="style0">and cause suffocation.</p>
+<p xml:id="subtitle197" begin="10500833333t" end="10548333333t" region="region0" style="style0">Okay, let's watch the next video.</p>
+<p xml:id="subtitle198" begin="10767500000t" end="10782500000t" region="region0" style="style0">Breathe normally, miss.</p>
+<p xml:id="subtitle199" begin="10872500000t" end="10883750000t" region="region0" style="style0">Forty-six!</p>
+<p xml:id="subtitle200" begin="10928750000t" end="10941666666t" region="region0" style="style0">Cutter, get in!</p>
+<p xml:id="subtitle201" begin="10981666666t" end="11001666666t" region="region0" style="style0">Jordan, cut from the top first!</p>
+<p xml:id="subtitle202" begin="11002500000t" end="11022500000t" region="region0" style="style0">No need, I've already started.<br/>This is faster!</p>
+<p xml:id="subtitle203" begin="11023333333t" end="11036666666t" region="region0" style="style0">Follow orders, Jordan!</p>
+<p xml:id="subtitle204" begin="11113750000t" end="11126250000t" region="region0" style="style0">Kick the ball!</p>
+<p xml:id="subtitle205" begin="11127083333t" end="11137916666t" region="region0" style="style0">Goal!</p>
+<p xml:id="subtitle206" begin="11190416666t" end="11208333333t" region="region0" style="style0">Why didn't you follow orders?</p>
+<p xml:id="subtitle207" begin="11209166666t" end="11243333333t" region="region0" style="style0">Because I'm used to<br/>cutting from the bottom.</p>
+<p xml:id="subtitle208" begin="11244166666t" end="11275833333t" region="region0" style="style0">Cutting from the top or bottom,<br/>what's the difference?</p>
+<p xml:id="subtitle209" begin="11276666666t" end="11299166666t" region="region0" style="style0">The procedure here<br/>is to start cutting from the top.</p>
+<p xml:id="subtitle210" begin="11313750000t" end="11336250000t" region="region0" style="style0">Do you guys know what's in the middle?</p>
+<p xml:id="subtitle211" begin="11374583333t" end="11397916666t" region="region0" style="style0">You two need to settle that yourselves.</p>
+<p xml:id="subtitle212" begin="11517083333t" end="11531250000t" region="region0" style="style0">Listen up, everyone.</p>
+<p xml:id="subtitle213" begin="11532083333t" end="11552083333t" region="region0" style="style0">I have an announcement to make.</p>
+<p xml:id="subtitle214" begin="11563750000t" end="11575416666t" region="region0" style="style0">Firstly,</p>
+<p xml:id="subtitle215" begin="11589583333t" end="11608750000t" region="region0" style="style0">I've been promoted.</p>
+<p xml:id="subtitle216" begin="11665833333t" end="11695416666t" region="region0" style="style0">I'll be transferred to Southern Division.</p>
+<p xml:id="subtitle217" begin="11718750000t" end="11729583333t" region="region0" style="style0">It's okay, Chief.</p>
+<p xml:id="subtitle218" begin="11730416666t" end="11764166666t" region="region0" style="style0">All the best in everything.</p>
+<p xml:id="subtitle219" begin="11765000000t" end="11775000000t" region="region0" style="style0">Thanks.</p>
+<p xml:id="subtitle220" begin="11785416666t" end="11820833333t" region="region0" style="style0">-When will you be transferred, Chief?<br/>-In a month.</p>
+<p xml:id="subtitle221" begin="11840416666t" end="11852083333t" region="region0" style="style0">Why the long faces?</p>
+<p xml:id="subtitle222" begin="11858333333t" end="11872083333t" region="region0" style="style0">We can still go biking.</p>
+<p xml:id="subtitle223" begin="11892500000t" end="11902916666t" region="region0" style="style0">Good!</p>
+<p xml:id="subtitle224" begin="11912916666t" end="11929583333t" region="region1" style="style0">Who are we?</p>
+<p xml:id="subtitle225" begin="11930416666t" end="11967500000t" region="region0" style="style0">Red Warriors!</p>
+<p xml:id="subtitle226" begin="11980416666t" end="11992916666t" region="region0" style="style0">Congrats Chief!</p>
+<p xml:id="subtitle227" begin="12000833333t" end="12011250000t" region="region0" style="style0">Treat us after this.</p>
+<p xml:id="subtitle228" begin="12012083333t" end="12025416666t" region="region0" style="style0">-Treat us, okay?<br/>-Sure.</p>
+<p xml:id="subtitle229" begin="12026250000t" end="12053750000t" region="region0" style="style0">-Congrats!<br/>-Thank you!</p>
+<p xml:id="subtitle230" begin="12054583333t" end="12067916666t" region="region0" style="style0">Congrats, Chief!</p>
+<p xml:id="subtitle231" begin="12068750000t" end="12083333333t" region="region0" style="style0">-Congrats, Chief!<br/>-Thank you!</p>
+<p xml:id="subtitle232" begin="12084166666t" end="12098333333t" region="region0" style="style0">-All the best, Chief.<br/>-Thank you!</p>
+<p xml:id="subtitle233" begin="12099166666t" end="12110416666t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle234" begin="12119166666t" end="12135000000t" region="region0" style="style0">You know that<br/>our standard operating procedure</p>
+<p xml:id="subtitle235" begin="12135833333t" end="12153750000t" region="region0" style="style0">is to cut from the top, right?</p>
+<p xml:id="subtitle236" begin="12166250000t" end="12182916666t" region="region0" style="style0">Yes. I know, Chief.</p>
+<p xml:id="subtitle237" begin="12197083333t" end="12220416666t" region="region0" style="style0">You don't need to prove anything…</p>
+<p xml:id="subtitle238" begin="12221250000t" end="12245000000t" region="region0" style="style0">because you're already part of Alpha.</p>
+<p xml:id="subtitle239" begin="12277083333t" end="12292083333t" region="region0" style="style0">Thank you, Chief.</p>
+<p xml:id="subtitle240" begin="12397916666t" end="12429166666t" region="region0" style="style0">What about Hedgehog?<br/>Are you taking Hedgehog with you?</p>
+<p xml:id="subtitle241" begin="12430000000t" end="12440833333t" region="region0" style="style0">Of course!</p>
+<p xml:id="subtitle242" begin="12450833333t" end="12470833333t" region="region0" style="style0">You can go look for a new mascot.</p>
+<p xml:id="subtitle243" begin="12471666666t" end="12507500000t" region="region0" style="style0">You can name the new mascot<br/>after your girlfriends.</p>
+<p xml:id="subtitle244" begin="12515416666t" end="12529583333t" region="region0" style="style0">Girlfriends?</p>
+<p xml:id="subtitle245" begin="12530416666t" end="12553750000t" region="region0" style="style0">I don't have girlfriends, I'm single.</p>
+<p xml:id="subtitle246" begin="12559583333t" end="12573333333t" region="region0" style="style0">-Really?<br/>-Yeah.</p>
+<p xml:id="subtitle247" begin="12574166666t" end="12597916666t" region="region0" style="style0">Syafiq told me<br/>that your teacher friend is pretty.</p>
+<p xml:id="subtitle248" begin="12598750000t" end="12617083333t" region="region0" style="style0">You didn't ask for her number?</p>
+<p xml:id="subtitle249" begin="12631666666t" end="12643333333t" region="region0" style="style0">I didn't.</p>
+<p xml:id="subtitle250" begin="12649583333t" end="12672083333t" region="region0" style="style0">I didn't have the time, I was busy.</p>
+<p xml:id="subtitle251" begin="12688333333t" end="12720833333t" region="region0" style="style0">Didn't have the time<br/>or did you chicken out?</p>
+<p xml:id="subtitle252" begin="12721666666t" end="12750833333t" region="region0" style="style0">Come on, I'm Amir. I don't chicken out.</p>
+<p xml:id="subtitle253" begin="12765000000t" end="12786666666t" region="region0" style="style0">But you have to remember something.</p>
+<p xml:id="subtitle254" begin="12792500000t" end="12825416666t" region="region1" style="style0">When we wear this uniform,<br/>we're like a family.</p>
+<p xml:id="subtitle255" begin="12906666666t" end="12917500000t" region="region0" style="style0">I understand.</p>
+<p xml:id="subtitle256" begin="13849583333t" end="13891666666t" region="region0" style="style0">Eddy, we've got a level four emergency.<br/>We need to get there right away.</p>
+<p xml:id="subtitle257" begin="13892500000t" end="13906250000t" region="region0" style="style0">-Where is it?<br/>-Kuantan.</p>
+<p xml:id="subtitle258" begin="14560833333t" end="14574583333t" region="region0" style="style0">Is the equipment ready?</p>
+<p xml:id="subtitle259" begin="14575416666t" end="14608750000t" region="region0" style="style0">All packed and ready, Chief.<br/>Just waiting for the word to move.</p>
+<p xml:id="subtitle260" begin="14621250000t" end="14648750000t" region="region0" style="style0">-Amir, get everyone ready.<br/>-Yes, sir!</p>
+<p xml:id="subtitle261" begin="14660416666t" end="14677083333t" region="region0" style="style0">Move now!</p>
+<p xml:id="subtitle262" begin="14693333333t" end="14707083333t" region="region0" style="style0">Move! Go, go!</p>
+<p xml:id="subtitle263" begin="14724583333t" end="14746666666t" region="region0" style="style0">Eddy, Sir Anuar is waiting for you.</p>
+<p xml:id="subtitle264" begin="14747500000t" end="14775416666t" region="region0" style="style0">I saw Station 1 from the sky.<br/>It's really bad.</p>
+<p xml:id="subtitle265" begin="14776250000t" end="14788333333t" region="region0" style="style0">Have you received any updates?</p>
+<p xml:id="subtitle266" begin="14789166666t" end="14802500000t" region="region0" style="style0">As far as I know,<br/>there are only three stations.</p>
+<p xml:id="subtitle267" begin="14803333333t" end="14817916666t" region="region0" style="style0">One station is close<br/>to a residential area.</p>
+<p xml:id="subtitle268" begin="14818750000t" end="14840833333t" region="region0" style="style0">Now other units from different states<br/>are on their way.</p>
+<p xml:id="subtitle269" begin="14970833333t" end="14995000000t" region="region0" style="style0">Sir, what happened?</p>
+<p xml:id="subtitle270" begin="14995833333t" end="15025833333t" region="region0" style="style0">There was an explosion<br/>at the main Texvin plant.</p>
+<p xml:id="subtitle271" begin="15026666666t" end="15058333333t" region="region0" style="style0">All local units are there<br/>controlling the fire.</p>
+<p xml:id="subtitle272" begin="15059166666t" end="15096250000t" region="region0" style="style0">Alpha and Charlie team,<br/>I need you at Station 2.</p>
+<p xml:id="subtitle273" begin="15097083333t" end="15116666666t" region="region0" style="style0">Bravo team is still on the way</p>
+<p xml:id="subtitle274" begin="15117500000t" end="15147500000t" region="region0" style="style0">and will be sent there<br/>to assist you at Station 2.</p>
+<p xml:id="subtitle275" begin="15148333333t" end="15170000000t" region="region0" style="style0">There's a possibility<br/>that the fire at Station 1</p>
+<p xml:id="subtitle276" begin="15170833333t" end="15192083333t" region="region0" style="style0">might spread to Station 2.</p>
+<p xml:id="subtitle277" begin="15192916666t" end="15212916666t" region="region0" style="style0">So I need you to stand by there.</p>
+<p xml:id="subtitle278" begin="15213750000t" end="15237916666t" region="region0" style="style0">Is there any way<br/>to prevent Station 2 from exploding?</p>
+<p xml:id="subtitle279" begin="15238750000t" end="15259166666t" region="region0" style="style0">We're still waiting for Texvin's team.</p>
+<p xml:id="subtitle280" begin="15260000000t" end="15283333333t" region="region1" style="style0">What about Station 4<br/>at Pekan Kincang, sir?</p>
+<p xml:id="subtitle281" begin="15284166666t" end="15307916666t" region="region0" style="style0">Other units are evacuating residents<br/>in Pekan Kincang.</p>
+<p xml:id="subtitle282" begin="15308750000t" end="15345833333t" region="region0" style="style0">We'll give them time to evacuate.<br/>That's all we can do for now.</p>
+<p xml:id="subtitle283" begin="15371250000t" end="15381666666t" region="region0" style="style0">Hey.</p>
+<p xml:id="subtitle284" begin="15401666666t" end="15412916666t" region="region0" style="style0">Follow orders.</p>
+<p xml:id="subtitle285" begin="15425833333t" end="15441250000t" region="region0" style="style0">-Yes, sir.<br/>-Listen up!</p>
+<p xml:id="subtitle286" begin="15442083333t" end="15470416666t" region="region0" style="style0">There's a chance<br/>that Station 2 will be affected.</p>
+<p xml:id="subtitle287" begin="15471250000t" end="15488750000t" region="region0" style="style0">We need to control the fire<br/>if the station explodes.</p>
+<p xml:id="subtitle288" begin="15507916666t" end="15554166666t" region="region0" style="style0"><span style="style1">We must ensure there's enough time</span><br/><span style="style1">for residents to evacuate safely.</span></p>
+<p xml:id="subtitle289" begin="15555000000t" end="15567500000t" region="region0" style="style0"><span style="style1">-Understood?</span><br/><span style="style1">-Yes, Chief!</span></p>
+<p xml:id="subtitle290" begin="15760000000t" end="15782500000t" region="region0" style="style0"><span style="style1">This is an emergency.</span></p>
+<p xml:id="subtitle291" begin="15783333333t" end="15807500000t" region="region0" style="style0"><span style="style1">Please leave the area</span></p>
+<p xml:id="subtitle292" begin="15808333333t" end="15837083333t" region="region0" style="style0"><span style="style1">and follow us to the safety center.</span></p>
+<p xml:id="subtitle293" begin="15844583333t" end="15913750000t" region="region1" style="style0">STATION 2</p>
+<p xml:id="subtitle294" begin="15961250000t" end="15973333333t" region="region0" style="style0">Disembark!</p>
+<p xml:id="subtitle295" begin="16002500000t" end="16045416666t" region="region0" style="style0">PKB, this is Alpha-1.<br/>We've arrived at Station 2. Over.</p>
+<p xml:id="subtitle296" begin="16046250000t" end="16081250000t" region="region0" style="style0">Okay, Alpha.<br/>Set up the perimeter and stand by.</p>
+<p xml:id="subtitle297" begin="16082083333t" end="16096250000t" region="region0" style="style0"><span style="style1">-Copy.</span><br/>-Out.</p>
+<p xml:id="subtitle298" begin="16097083333t" end="16128333333t" region="region0" style="style0">Sir, this is the CEO of Texvin.</p>
+<p xml:id="subtitle299" begin="16142500000t" end="16176666666t" region="region0" style="style0">I'm Deputy Fire Superintendent 2 Anuar.<br/>Incident Commander.</p>
+<p xml:id="subtitle300" begin="16177500000t" end="16193333333t" region="region0" style="style0">I'm Mariana.</p>
+<p xml:id="subtitle301" begin="16194166666t" end="16226250000t" region="region0" style="style0">This is our Lead Engineering Supervisor,<br/>Mr. Faizal.</p>
+<p xml:id="subtitle302" begin="16227083333t" end="16235416666t" region="region0" style="style0">Sir.</p>
+<p xml:id="subtitle303" begin="16241666666t" end="16270833333t" region="region0" style="style0">How is the situation at the main plant?</p>
+<p xml:id="subtitle304" begin="16271666666t" end="16311250000t" region="region0" style="style0">The fire is under control<br/>and has been contained.</p>
+<p xml:id="subtitle305" begin="16312083333t" end="16349583333t" region="region0" style="style0">It may take another one or two days<br/>to be fully extinguished.</p>
+<p xml:id="subtitle306" begin="16350416666t" end="16360416666t" region="region0" style="style0">Most importantly,</p>
+<p xml:id="subtitle307" begin="16361250000t" end="16397083333t" region="region0" style="style0">we need to know<br/>the integrity of pipelines at Station 2.</p>
+<p xml:id="subtitle308" begin="16427083333t" end="16452083333t" region="region1" style="style0">So, what are the risks?</p>
+<p xml:id="subtitle309" begin="16458333333t" end="16499583333t" region="region0" style="style0">We still haven't been able to open<br/>the valve to stabilize the pressure.</p>
+<p xml:id="subtitle310" begin="16500416666t" end="16535416666t" region="region0" style="style0">If the pressure keeps rising,<br/>the station could blow.</p>
+<p xml:id="subtitle311" begin="16536250000t" end="16557500000t" region="region0" style="style0">A chain reaction is imminent, sir.</p>
+<p xml:id="subtitle312" begin="16581666666t" end="16624166666t" region="region0" style="style0">Hisham, I want you and your team<br/>to cover that area over there.</p>
+<p xml:id="subtitle313" begin="16625000000t" end="16636250000t" region="region0" style="style0">Yes, Chief.</p>
+<p xml:id="subtitle314" begin="16671250000t" end="16700833333t" region="region0" style="style0">This place is huge.<br/>Do we have enough men to cover this place?</p>
+<p xml:id="subtitle315" begin="16701666666t" end="16718333333t" region="region0" style="style0">It's okay,<br/>let's set up the perimeter first.</p>
+<p xml:id="subtitle316" begin="16719166666t" end="16731666666t" region="region0" style="style0">Bravo is on the way.</p>
+<p xml:id="subtitle317" begin="16834583333t" end="16846666666t" region="region0" style="style0">Okay, ready!</p>
+<p xml:id="subtitle318" begin="17036250000t" end="17060833333t" region="region0" style="style0">Sir, live drone feed from Station 2<br/>just came in.</p>
+<p xml:id="subtitle319" begin="17061666666t" end="17070416666t" region="region0" style="style0">All right.</p>
+<p xml:id="subtitle320" begin="17187083333t" end="17212083333t" region="region0" style="style0">Sir, evacuate your team immediately.</p>
+<p xml:id="subtitle321" begin="17336250000t" end="17359166666t" region="region0" style="style0">Sir, there's a second explosion!</p>
+<p xml:id="subtitle322" begin="17369583333t" end="17406250000t" region="region0" style="style0"><span style="style1">Pressure's building fast,</span><br/><span style="style1">it's pushing toward Station 3!</span></p>
+<p xml:id="subtitle323" begin="17430000000t" end="17454166666t" region="region0" style="style0">-Is there any way to relieve the pressure?<br/>-Yes.</p>
+<p xml:id="subtitle324" begin="17455000000t" end="17480833333t" region="region0" style="style0">Alpha, this is Mr. Faizal from Texvin.</p>
+<p xml:id="subtitle325" begin="17490833333t" end="17510416666t" region="region1" style="style0">Manual valve release is required.</p>
+<p xml:id="subtitle326" begin="17511250000t" end="17524583333t" region="region0" style="style0">-You're sure?<br/>-Yes.</p>
+<p xml:id="subtitle327" begin="17549166666t" end="17581250000t" region="region1" style="style0">Head to the chamber room,<br/>compressor room 168 at Station 3.</p>
+<p xml:id="subtitle328" begin="17582083333t" end="17593333333t" region="region0" style="style0">Copy PKB.</p>
+<p xml:id="subtitle329" begin="17594166666t" end="17625000000t" region="region0" style="style0">Alpha, get to Station 3 now! Out!</p>
+<p xml:id="subtitle330" begin="17625833333t" end="17656250000t" region="region0" style="style0">Okay. Three of you,<br/>stay here and assist Charlie.</p>
+<p xml:id="subtitle331" begin="17657083333t" end="17685000000t" region="region0" style="style0">-The rest, follow me.<br/>-Yes, Chief!</p>
+<p xml:id="subtitle332" begin="17709166666t" end="17719583333t" region="region0" style="style0">Jordan!</p>
+<p xml:id="subtitle333" begin="17740000000t" end="17757083333t" region="region0" style="style0">Whatever happens,</p>
+<p xml:id="subtitle334" begin="17773333333t" end="17787083333t" region="region0" style="style0">prioritize the team.</p>
+<p xml:id="subtitle335" begin="17821250000t" end="17831666666t" region="region0" style="style0">Yes, Chief.</p>
+<p xml:id="subtitle336" begin="17869583333t" end="17879166666t" region="region0" style="style0">Hurry up!</p>
+<p xml:id="subtitle337" begin="17956250000t" end="17974583333t" region="region0" style="style0">Pressure's rising at Station 3.</p>
+<p xml:id="subtitle338" begin="17975416666t" end="17997916666t" region="region0" style="style0">But the temperature is still stable.</p>
+<p xml:id="subtitle339" begin="18122500000t" end="18153333333t" region="region0" style="style0">Apologies, sir. My truck broke down.<br/>I can't move it.</p>
+<p xml:id="subtitle340" begin="18154166666t" end="18190416666t" region="region0" style="style0">Chief, the road is too narrow.<br/>The fire truck can't get through.</p>
+<p xml:id="subtitle341" begin="18191250000t" end="18207083333t" region="region0" style="style0">Okay, sir. I need you<br/>to get inside your vehicle.</p>
+<p xml:id="subtitle342" begin="18207916666t" end="18228750000t" region="region0" style="style0">Please turn the steering wheel<br/>to the left.</p>
+<p xml:id="subtitle343" begin="18229583333t" end="18242500000t" region="region0" style="style0">-All right.<br/>-Okay.</p>
+<p xml:id="subtitle344" begin="18243333333t" end="18259583333t" region="region0" style="style0">-Let's push it.<br/>-Yes, Chief.</p>
+<p xml:id="subtitle345" begin="18283333333t" end="18297500000t" region="region0" style="style0">One, two.</p>
+<p xml:id="subtitle346" begin="18421666666t" end="18447916666t" region="region0" style="style0">One, two, three!</p>
+<p xml:id="subtitle347" begin="18448750000t" end="18467083333t" region="region0" style="style0">Zarul, come on.</p>
+<p xml:id="subtitle348" begin="18506250000t" end="18531250000t" region="region0" style="style0">Push! Push!</p>
+<p xml:id="subtitle349" begin="18532083333t" end="18570000000t" region="region0" style="style0">-Push! Push!<br/>-Push!</p>
+<p xml:id="subtitle350" begin="18570833333t" end="18582083333t" region="region0" style="style0">Push more!</p>
+<p xml:id="subtitle351" begin="18632916666t" end="18653750000t" region="region0" style="style0">Sanjay, get the fire truck through.</p>
+<p xml:id="subtitle352" begin="18687083333t" end="18711250000t" region="region0" style="style0">-Thank you, everyone.<br/>-Move!</p>
+<p xml:id="subtitle353" begin="18814583333t" end="18858333333t" region="region1" style="style0">STATION 3</p>
+<p xml:id="subtitle354" begin="18866666666t" end="18878750000t" region="region0" style="style0"><span style="style1">Alpha, what's the status?</span></p>
+<p xml:id="subtitle355" begin="18879583333t" end="18892083333t" region="region0" style="style0">PKB, this is Alpha-1.</p>
+<p xml:id="subtitle356" begin="18892916666t" end="18905833333t" region="region0" style="style0">We've arrived at Station 3</p>
+<p xml:id="subtitle357" begin="18906666666t" end="18932083333t" region="region0" style="style0">and are ready to enter<br/>the compressor building. Over.</p>
+<p xml:id="subtitle358" begin="18932916666t" end="18972083333t" region="region0" style="style0">Alpha, turn on four red valves<br/>on second floor.</p>
+<p xml:id="subtitle359" begin="18972916666t" end="18990833333t" region="region1" style="style0"><span style="style1">They're at the outer platform.</span></p>
+<p xml:id="subtitle360" begin="19028750000t" end="19039166666t" region="region1" style="style0">Get the crowbar.</p>
+<p xml:id="subtitle361" begin="19052083333t" end="19064166666t" region="region0" style="style0">How much time do we have?</p>
+<p xml:id="subtitle362" begin="19065000000t" end="19095416666t" region="region0" style="style0">Maybe five to ten minutes<br/>if nothing goes wrong.</p>
+<p xml:id="subtitle363" begin="19226666666t" end="19253333333t" region="region0" style="style0">Syafiq, Jordan, get over there.<br/>The red valves.</p>
+<p xml:id="subtitle364" begin="19254166666t" end="19278750000t" region="region0" style="style0">Once the valves are opened,<br/>regroup at the fire truck.</p>
+<p xml:id="subtitle365" begin="19279583333t" end="19288333333t" region="region0" style="style0">-Got it?<br/>-Yes, Chief!</p>
+<p xml:id="subtitle366" begin="19289166666t" end="19304583333t" region="region0" style="style0">-Amir, follow me!<br/>-Yes.</p>
+<p xml:id="subtitle367" begin="19350000000t" end="19360833333t" region="region0" style="style0">It's really tight.</p>
+<p xml:id="subtitle368" begin="19712916666t" end="19723750000t" region="region0" style="style0">Move aside.</p>
+<p xml:id="subtitle369" begin="19766666666t" end="19780416666t" region="region0" style="style0"><span style="style1">Urgency is escalating.</span></p>
+<p xml:id="subtitle370" begin="19781250000t" end="19812916666t" region="region0" style="style0"><span style="style1">Due to the explosion at Station 2,</span><br/><span style="style1">the situation has grown more critical.</span></p>
+<p xml:id="subtitle371" begin="19813750000t" end="19842083333t" region="region0" style="style0"><span style="style1">The evacuation process</span><br/><span style="style1">is currently in progress.</span></p>
+<p xml:id="subtitle372" begin="19842916666t" end="19882916666t" region="region0" style="style0"><span style="style1">If Station 3 explodes as well,</span><br/><span style="style1">Ujong Pasir Village will be affected.</span></p>
+<p xml:id="subtitle373" begin="19930833333t" end="19940833333t" region="region0" style="style0">Done!</p>
+<p xml:id="subtitle374" begin="19947916666t" end="19982916666t" region="region0" style="style0">Valve 1 is open!<br/>The pressure is dropping! It's dropping!</p>
+<p xml:id="subtitle375" begin="20010000000t" end="20044166666t" region="region0" style="style0">PKB, this is Bravo.<br/>Fire at Station 2 is now under control.</p>
+<p xml:id="subtitle376" begin="20114166666t" end="20127083333t" region="region0" style="style0">One, two.</p>
+<p xml:id="subtitle377" begin="20202083333t" end="20212083333t" region="region0" style="style0">Done!</p>
+<p xml:id="subtitle378" begin="20235833333t" end="20257916666t" region="region0" style="style0">Why is the pressure rising so fast?</p>
+<p xml:id="subtitle379" begin="20258750000t" end="20314583333t" region="region0" style="style0">The fire at Station 2 is causing<br/>the pressure at Station 3 to rise.</p>
+<p xml:id="subtitle380" begin="20325000000t" end="20348333333t" region="region0" style="style0">Station 3 might explode soon.</p>
+<p xml:id="subtitle381" begin="20386666666t" end="20408750000t" region="region0" style="style0">Sir, one valve's still not open.</p>
+<p xml:id="subtitle382" begin="20409583333t" end="20434583333t" region="region0" style="style0">Alpha, evacuate your unit now!</p>
+<p xml:id="subtitle383" begin="20435416666t" end="20465416666t" region="region0" style="style0"><span style="style1">Sir, if the valve stays shut, it'll blow!</span><br/><span style="style1">What about the villagers?</span></p>
+<p xml:id="subtitle384" begin="20466250000t" end="20490000000t" region="region0" style="style0"><span style="style1">This is the last one, sir, the last one!</span></p>
+<p xml:id="subtitle385" begin="20532500000t" end="20542916666t" region="region0" style="style0">Done!</p>
+<p xml:id="subtitle386" begin="20551250000t" end="20562500000t" region="region0" style="style0">Stay back!</p>
+<p xml:id="subtitle387" begin="20691250000t" end="20702500000t" region="region0" style="style0">Chief!</p>
+<p xml:id="subtitle388" begin="20809583333t" end="20823750000t" region="region0" style="style0">Alpha, can you hear me?</p>
+<p xml:id="subtitle389" begin="20956250000t" end="20966666666t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle390" begin="21014166666t" end="21024583333t" region="region0" style="style0">Chief!</p>
+<p xml:id="subtitle391" begin="21025416666t" end="21035416666t" region="region0" style="style0">Chief!</p>
+<p xml:id="subtitle392" begin="21075833333t" end="21085833333t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle393" begin="21086666666t" end="21104166666t" region="region0" style="style0">Jordan, get them out of here!</p>
+<p xml:id="subtitle394" begin="21105000000t" end="21116666666t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle395" begin="21117500000t" end="21129166666t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle396" begin="21130000000t" end="21161666666t" region="region0" style="style0">God is the greatest!</p>
+<p xml:id="subtitle397" begin="21170416666t" end="21187500000t" region="region0" style="style0">We have to help him!</p>
+<p xml:id="subtitle398" begin="21188333333t" end="21200833333t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle399" begin="21217500000t" end="21247083333t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle400" begin="21247916666t" end="21281666666t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle401" begin="21282500000t" end="21304583333t" region="region0" style="style0">Save Eddy!</p>
+<p xml:id="subtitle402" begin="21467500000t" end="21488333333t" region="region0" style="style0">Station 3 is now stable.</p>
+<p xml:id="subtitle403" begin="21510000000t" end="21524583333t" region="region0" style="style0"><span style="style1">Alpha to PKB.</span></p>
+<p xml:id="subtitle404" begin="21550833333t" end="21566666666t" region="region0" style="style0"><span style="style1">We've lost a team member.</span></p>
+<p xml:id="subtitle405" begin="21592916666t" end="21604583333t" region="region0" style="style0"><span style="style1">Sir.</span></p>
+<p xml:id="subtitle406" begin="21632500000t" end="21644166666t" region="region0" style="style0"><span style="style1">We've lost Eddy.</span></p>
+<p xml:id="subtitle407" begin="21664166666t" end="21692500000t" region="region0" style="style0"><span style="style1">The fire department</span><br/><span style="style1">will conduct an investigation</span></p>
+<p xml:id="subtitle408" begin="21693333333t" end="21738750000t" region="region0" style="style0"><span style="style1">into the oil and gas plant explosion</span><br/><span style="style1">owned by Texvin in Kuantan.</span></p>
+<p xml:id="subtitle409" begin="21739583333t" end="21774166666t" region="region0" style="style0"><span style="style1">Several firefighters were injured</span><br/><span style="style1">in the fire and rescue operation</span></p>
+<p xml:id="subtitle410" begin="21775000000t" end="21812500000t" region="region0" style="style0"><span style="style1">while Officer Ahmad Rozaidi</span><br/><span style="style1">was killed in the incident.</span></p>
+<p xml:id="subtitle411" begin="21813333333t" end="21852916666t" region="region0" style="style0"><span style="style1">He had served for 15 years</span><br/><span style="style1">and is survived by his widow.</span></p>
+<p xml:id="subtitle412" begin="21853750000t" end="21879583333t" region="region0" style="style0"><span style="style1">The fire department is currently</span><br/><span style="style1">identifying the cause of the incident</span></p>
+<p xml:id="subtitle413" begin="21880416666t" end="21906250000t" region="region0" style="style0"><span style="style1">and establishing further safety measures.</span></p>
+<p xml:id="subtitle414" begin="21955416666t" end="21981666666t" region="region0" style="style0">AHMAD ROZAIDI BIN AHMAD ROSLAN<br/>SENIOR FIRE OFFICER 1</p>
+<p xml:id="subtitle415" begin="22075416666t" end="22100833333t" region="region0" style="style0">We'd like to extend<br/>our deepest condolences.</p>
+<p xml:id="subtitle416" begin="22101666666t" end="22117916666t" region="region0" style="style0">to you and your family.</p>
+<p xml:id="subtitle417" begin="22166250000t" end="22187916666t" region="region0" style="style0">And also to return these to you.</p>
+<p xml:id="subtitle418" begin="22188750000t" end="22201666666t" region="region0" style="style0">All of these</p>
+<p xml:id="subtitle419" begin="22221666666t" end="22235000000t" region="region0" style="style0">were Eddy's.</p>
+<p xml:id="subtitle420" begin="22377083333t" end="22395000000t" region="region0" style="style0">Because of Eddy</p>
+<p xml:id="subtitle421" begin="22407500000t" end="22427083333t" region="region0" style="style0">the villagers are safe.</p>
+<p xml:id="subtitle422" begin="22605416666t" end="22620416666t" region="region0" style="style0">Do you know that</p>
+<p xml:id="subtitle423" begin="22627916666t" end="22642916666t" region="region0" style="style0">he loved all of you?</p>
+<p xml:id="subtitle424" begin="22654166666t" end="22667083333t" region="region0" style="style0">He saw the department</p>
+<p xml:id="subtitle425" begin="22677500000t" end="22698750000t" region="region0" style="style0">as his second home,</p>
+<p xml:id="subtitle426" begin="22719583333t" end="22733333333t" region="region0" style="style0">and to him,</p>
+<p xml:id="subtitle427" begin="22741666666t" end="22758750000t" region="region0" style="style0">you were like family.</p>
+<p xml:id="subtitle428" begin="22806666666t" end="22821250000t" region="region0" style="style0">He always told me that,</p>
+<p xml:id="subtitle429" begin="22859583333t" end="22873750000t" region="region0" style="style0">besides us,</p>
+<p xml:id="subtitle430" begin="22893750000t" end="22938333333t" region="region0" style="style0">the department and his team<br/>were also his responsibilities.</p>
+<p xml:id="subtitle431" begin="22951250000t" end="22970416666t" region="region0" style="style0">Eddy was our rock,</p>
+<p xml:id="subtitle432" begin="22987500000t" end="23009166666t" region="region0" style="style0">and we all owe him our lives.</p>
+<p xml:id="subtitle433" begin="23040000000t" end="23056666666t" region="region0" style="style0">As long as we're around,</p>
+<p xml:id="subtitle434" begin="23073333333t" end="23091666666t" region="region0" style="style0">we will not disappoint him.</p>
+<p xml:id="subtitle435" begin="23117083333t" end="23145416666t" region="region0" style="style0">What you ask of us,<br/>we will honor as his command.</p>
+<p xml:id="subtitle436" begin="23159166666t" end="23175416666t" region="region0" style="style0">If you need help,</p>
+<p xml:id="subtitle437" begin="23194166666t" end="23213333333t" region="region0" style="style0">we will all be there right away.</p>
+<p xml:id="subtitle438" begin="23312500000t" end="23324166666t" region="region0" style="style0">Jordan!</p>
+<p xml:id="subtitle439" begin="23334583333t" end="23365833333t" region="region0" style="style0">Mr. Amir, Jordan,<br/>don't fight with each other.</p>
+<p xml:id="subtitle440" begin="23366666666t" end="23381666666t" region="region0" style="style0">It isn't right.</p>
+<p xml:id="subtitle441" begin="23397500000t" end="23412083333t" region="region0" style="style0">Why did you stop me?</p>
+<p xml:id="subtitle442" begin="23427500000t" end="23443333333t" region="region0" style="style0">Because Eddy ordered me to.</p>
+<p xml:id="subtitle443" begin="23444166666t" end="23477500000t" region="region0" style="style0">If you refuse to help Eddy, that's on you,<br/>but don't stand in my way!</p>
+<p xml:id="subtitle444" begin="23478333333t" end="23493333333t" region="region0" style="style0">Those were Eddy's orders.</p>
+<p xml:id="subtitle445" begin="23499583333t" end="23519583333t" region="region0" style="style0">You're a coward.</p>
+<p xml:id="subtitle446" begin="23543333333t" end="23570833333t" region="region0" style="style0">-He died because of you! Understand?<br/>-Mr. Amir!</p>
+<p xml:id="subtitle447" begin="23571666666t" end="23607916666t" region="region0" style="style0">-You really are a coward!<br/>-Mr. Amir, Mr. Eddy gave that order.</p>
+<p xml:id="subtitle448" begin="23608750000t" end="23620416666t" region="region0" style="style0">Shut up!</p>
+<p xml:id="subtitle449" begin="23649583333t" end="23679583333t" region="region0" style="style0">If you weren't here,<br/>Eddy would still be alive.</p>
+<p xml:id="subtitle450" begin="23680416666t" end="23697083333t" region="region0" style="style0">I was just following orders.</p>
+<p xml:id="subtitle451" begin="23697916666t" end="23717916666t" region="region0" style="style0">-Following orders, you say?<br/>-Hey!</p>
+<p xml:id="subtitle452" begin="23718750000t" end="23728333333t" region="region0" style="style0">Amir!</p>
+<p xml:id="subtitle453" begin="23729166666t" end="23745416666t" region="region0" style="style0">-Sir!<br/>-Sir!</p>
+<p xml:id="subtitle454" begin="23760000000t" end="23770000000t" region="region0" style="style0">Sir!</p>
+<p xml:id="subtitle455" begin="23790000000t" end="23810000000t" region="region0" style="style0">What's the matter with all of you?</p>
+<p xml:id="subtitle456" begin="23810833333t" end="23832916666t" region="region0" style="style0">Eddy just passed away.</p>
+<p xml:id="subtitle457" begin="23833750000t" end="23859166666t" region="region0" style="style0">Is this how you respect him?</p>
+<p xml:id="subtitle458" begin="23860000000t" end="23870833333t" region="region0" style="style0">Dismissed!</p>
+<p xml:id="subtitle459" begin="23879166666t" end="23897083333t" region="region0" style="style0">-Yes, sir.<br/>-Sir.</p>
+<p xml:id="subtitle460" begin="23928333333t" end="23939583333t" region="region0" style="style0">Amir!</p>
+<p xml:id="subtitle461" begin="23960000000t" end="23975833333t" region="region0" style="style0">Be in my office tomorrow.</p>
+<p xml:id="subtitle462" begin="24129166666t" end="24172083333t" region="region0" style="style0"><span style="style1">Eddy's death</span><br/><span style="style1">had nothing to do with anyone.</span></p>
+<p xml:id="subtitle463" begin="24182916666t" end="24204166666t" region="region0" style="style0">That was the risk he took.</p>
+<p xml:id="subtitle464" begin="24205000000t" end="24225416666t" region="region0" style="style0">He made that decision himself.</p>
+<p xml:id="subtitle465" begin="24226250000t" end="24266250000t" region="region0" style="style0"><span style="style1">Jordan was only following Eddy's orders.</span></p>
+<p xml:id="subtitle466" begin="24267083333t" end="24290833333t" region="region0" style="style0"><span style="style1">And this is not our way.</span></p>
+<p xml:id="subtitle467" begin="24291666666t" end="24312083333t" region="region0" style="style0"><span style="style1">We don't blame others.</span></p>
+<p xml:id="subtitle468" begin="24312916666t" end="24335833333t" region="region0" style="style0">I want you to take a temporary leave.</p>
+<p xml:id="subtitle469" begin="24346666666t" end="24359583333t" region="region0" style="style0">Take a break</p>
+<p xml:id="subtitle470" begin="24368333333t" end="24387083333t" region="region0" style="style0">and think this through calmly.</p>
+<p xml:id="subtitle471" begin="24387916666t" end="24425416666t" region="region0" style="style0">After the break,<br/>if you still can't accept reality,</p>
+<p xml:id="subtitle472" begin="24437916666t" end="24450416666t" region="region0" style="style0"><span style="style1">you may resign.</span></p>
+<p xml:id="subtitle473" begin="24482916666t" end="24492916666t" region="region0" style="style0">Amir.</p>
+<p xml:id="subtitle474" begin="24504583333t" end="24537500000t" region="region0" style="style0">Eddy placed high hopes in you<br/>to lead the unit.</p>
+<p xml:id="subtitle475" begin="24547083333t" end="24562500000t" region="region0" style="style0">Don't let him down.</p>
+<p xml:id="subtitle476" begin="24586250000t" end="24604166666t" region="region0" style="style0">This is Eddy's beloved cat.</p>
+<p xml:id="subtitle477" begin="24657500000t" end="24672083333t" region="region0" style="style0">Promise me, Amir,</p>
+<p xml:id="subtitle478" begin="24705833333t" end="24725833333t" region="region0" style="style0">that you'll take good care of it.</p>
+<p xml:id="subtitle479" begin="25074583333t" end="25085833333t" region="region0" style="style0">Peace be upon you.</p>
+<p xml:id="subtitle480" begin="25092083333t" end="25106666666t" region="region0" style="style0">Peace be upon you too.</p>
+<p xml:id="subtitle481" begin="25142083333t" end="25155416666t" region="region0" style="style0">-Grandpa.<br/>-Yeah.</p>
+<p xml:id="subtitle482" begin="25167916666t" end="25191250000t" region="region0" style="style0">It's been a while since you came back.</p>
+<p xml:id="subtitle483" begin="25202500000t" end="25223333333t" region="region0" style="style0">-How are you?<br/>-Praise God, I'm good.</p>
+<p xml:id="subtitle484" begin="25224166666t" end="25236666666t" region="region0" style="style0">Come inside.</p>
+<p xml:id="subtitle485" begin="25563750000t" end="25577083333t" region="region0" style="style0"><span style="style1">What's wrong, Mother?</span></p>
+<p xml:id="subtitle486" begin="25726666666t" end="25754166666t" region="region0" style="style0"><span style="style1">Even though I'm moving,</span><br/><span style="style1">we're still buddies.</span></p>
+<p xml:id="subtitle487" begin="25755000000t" end="25765000000t" region="region0" style="style0"><span style="style1">Always.</span></p>
+<p xml:id="subtitle488" begin="25830833333t" end="25862500000t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle489" begin="25915416666t" end="25941250000t" region="region0" style="style0">I seek forgiveness from Allah,<br/>the Almighty.</p>
+<p xml:id="subtitle490" begin="26579166666t" end="26602500000t" region="region0" style="style0"><span style="style1">What is it, Amir? Come on, let's go.</span></p>
+<p xml:id="subtitle491" begin="26603333333t" end="26614583333t" region="region0" style="style0">Eddy?</p>
+<p xml:id="subtitle492" begin="26686250000t" end="26697083333t" region="region0" style="style0">Eddy?</p>
+<p xml:id="subtitle493" begin="26999166666t" end="27011250000t" region="region0" style="style0">God is great.</p>
+<p xml:id="subtitle494" begin="27041250000t" end="27071666666t" region="region0" style="style0">-Tam, you're here?<br/>-Hussein.</p>
+<p xml:id="subtitle495" begin="27072500000t" end="27099583333t" region="region0" style="style0">You're here early, Hussein.</p>
+<p xml:id="subtitle496" begin="27100416666t" end="27130416666t" region="region0" style="style0">-There's a lot to be done.<br/>-Allah.</p>
+<p xml:id="subtitle497" begin="27415416666t" end="27442916666t" region="region0" style="style0">Hey, you seem deep in thought.</p>
+<p xml:id="subtitle498" begin="27455833333t" end="27476250000t" region="region0" style="style0">What are you thinking about, Amir?</p>
+<p xml:id="subtitle499" begin="27489166666t" end="27509166666t" region="region0" style="style0">I'm thinking of quitting, Grandpa.</p>
+<p xml:id="subtitle500" begin="27552083333t" end="27575000000t" region="region0" style="style0">Being a firefighter is hard, isn't it?</p>
+<p xml:id="subtitle501" begin="27580416666t" end="27622083333t" region="region0" style="style0">The hardest job is to carry trust.</p>
+<p xml:id="subtitle502" begin="27642916666t" end="27664583333t" region="region0" style="style0">It comes with great responsibility.</p>
+<p xml:id="subtitle503" begin="27671250000t" end="27723333333t" region="region0" style="style0">It's like holding someone else's life<br/>in our hands.</p>
+<p xml:id="subtitle504" begin="27733333333t" end="27795000000t" region="region0" style="style0">But wasn't that what you wanted<br/>when you chose to become a firefighter?</p>
+<p xml:id="subtitle505" begin="27809166666t" end="27845416666t" region="region0" style="style0">To follow in your late father's footsteps?</p>
+<p xml:id="subtitle506" begin="27876250000t" end="27910000000t" region="region0" style="style0">The difference is he knew the risks.</p>
+<p xml:id="subtitle507" begin="27926250000t" end="27951666666t" region="region0" style="style0">He had unwavering enthusiasm.</p>
+<p xml:id="subtitle508" begin="27960833333t" end="28002916666t" region="region0" style="style0">He was ready to face<br/>whatever came his way.</p>
+<p xml:id="subtitle509" begin="28018333333t" end="28034583333t" region="region0" style="style0">It's not the same, Grandpa.</p>
+<p xml:id="subtitle510" begin="28041666666t" end="28054166666t" region="region0" style="style0">You don't understand.</p>
+<p xml:id="subtitle511" begin="28055000000t" end="28072083333t" region="region0" style="style0">What don't I understand?</p>
+<p xml:id="subtitle512" begin="28086250000t" end="28099166666t" region="region0" style="style0">About death?</p>
+<p xml:id="subtitle513" begin="28147916666t" end="28163750000t" region="region0" style="style0">What about when</p>
+<p xml:id="subtitle514" begin="28173333333t" end="28194166666t" region="region0" style="style0">your late grandmother passed away?</p>
+<p xml:id="subtitle515" begin="28208333333t" end="28239583333t" region="region0" style="style0">You still think I don't understand death?</p>
+<p xml:id="subtitle516" begin="28272916666t" end="28287083333t" region="region0" style="style0">No, what I meant was…</p>
+<p xml:id="subtitle517" begin="28287916666t" end="28342083333t" region="region0" style="style0">Life and death rest in God's hands.<br/>Am I right?</p>
+<p xml:id="subtitle518" begin="28352916666t" end="28401666666t" region="region0" style="style0">Firefighters prioritize others' lives<br/>above their own.</p>
+<p xml:id="subtitle519" begin="28417083333t" end="28447916666t" region="region0" style="style0">Isn't that the very principle<br/>of being a firefighter?</p>
+<p xml:id="subtitle520" begin="28471250000t" end="28482500000t" region="region0" style="style0">But</p>
+<p xml:id="subtitle521" begin="28492083333t" end="28505416666t" region="region0" style="style0">think deeply</p>
+<p xml:id="subtitle522" begin="28522500000t" end="28558333333t" region="region0" style="style0">on what legacy<br/>you would like to leave in this world</p>
+<p xml:id="subtitle523" begin="28565833333t" end="28584583333t" region="region0" style="style0">when you're no longer here.</p>
+<p xml:id="subtitle524" begin="28667083333t" end="28698333333t" region="region0" style="style0">I would never have guessed that's his son.</p>
+<p xml:id="subtitle525" begin="28699166666t" end="28712083333t" region="region0" style="style0">That's right.</p>
+<p xml:id="subtitle526" begin="28730416666t" end="28747916666t" region="region0" style="style0">They've arrived, Hussein.</p>
+<p xml:id="subtitle527" begin="28756666666t" end="28782916666t" region="region0" style="style0">-Are they the guests?<br/>-Yes.</p>
+<p xml:id="subtitle528" begin="28783750000t" end="28805833333t" region="region0" style="style0">There are quite a lot of them.</p>
+<p xml:id="subtitle529" begin="28806666666t" end="28838750000t" region="region0" style="style0">Hussein, here's a small token.</p>
+<p xml:id="subtitle530" begin="28849583333t" end="28862916666t" region="region0" style="style0">Thank you.</p>
+<p xml:id="subtitle531" begin="29119166666t" end="29145833333t" region="region0" style="style0">-To the orphanage?<br/>-Yes.</p>
+<p xml:id="subtitle532" begin="29154166666t" end="29189166666t" region="region0" style="style0">It's not that far from here.<br/>We're here to deliver supplies.</p>
+<p xml:id="subtitle533" begin="29208750000t" end="29225000000t" region="region0" style="style0">Do you come here often?</p>
+<p xml:id="subtitle534" begin="29225833333t" end="29256250000t" region="region0" style="style0">Not really. This is my second time here.</p>
+<p xml:id="subtitle535" begin="29263333333t" end="29295833333t" region="region0" style="style0">We go to any community that needs help.</p>
+<p xml:id="subtitle536" begin="29322083333t" end="29335416666t" region="region0" style="style0">Here we are.</p>
+<p xml:id="subtitle537" begin="29350000000t" end="29369583333t" region="region0" style="style0">-Can I put this here?<br/>-Yes, here.</p>
+<p xml:id="subtitle538" begin="29370416666t" end="29387916666t" region="region0" style="style0">-Thank you.<br/>-Thank you.</p>
+<p xml:id="subtitle539" begin="29398750000t" end="29411666666t" region="region0" style="style0">This is Dr. Liza.</p>
+<p xml:id="subtitle540" begin="29432083333t" end="29456250000t" region="region0" style="style0">-Hi, I'm Amir.<br/>-Amir.</p>
+<p xml:id="subtitle541" begin="29457083333t" end="29490000000t" region="region0" style="style0">Mustika, check the medical supplies.</p>
+<p xml:id="subtitle542" begin="29490833333t" end="29521666666t" region="region0" style="style0">Once that's done,<br/>let's have a short meeting here.</p>
+<p xml:id="subtitle543" begin="29522500000t" end="29534166666t" region="region0" style="style0">-Okay.<br/>-Okay?</p>
+<p xml:id="subtitle544" begin="29535000000t" end="29550000000t" region="region0" style="style0">-I'm going upstairs.<br/>-Right.</p>
+<p xml:id="subtitle545" begin="29550833333t" end="29561250000t" region="region0" style="style0">Okay.</p>
+<p xml:id="subtitle546" begin="29592083333t" end="29613333333t" region="region0" style="style0">-So, she's a doctor?<br/>-Yes.</p>
+<p xml:id="subtitle547" begin="29621666666t" end="29652083333t" region="region0" style="style0">We have doctors, engineers, lecturers.</p>
+<p xml:id="subtitle548" begin="29652916666t" end="29673750000t" region="region0" style="style0">We all come from different fields.</p>
+<p xml:id="subtitle549" begin="29712083333t" end="29737500000t" region="region0" style="style0">Hey. Why don't you come with us tomorrow?</p>
+<p xml:id="subtitle550" begin="29756666666t" end="29774166666t" region="region0" style="style0">-Join you?<br/>-Yeah.</p>
+<p xml:id="subtitle551" begin="29775000000t" end="29805833333t" region="region0" style="style0">We're delivering all of these tomorrow.<br/>Come along.</p>
+<p xml:id="subtitle552" begin="29877500000t" end="29888750000t" region="region0" style="style0">Who's that?</p>
+<p xml:id="subtitle553" begin="29909166666t" end="29925833333t" region="region0" style="style0">A friend from the city.</p>
+<p xml:id="subtitle554" begin="29944166666t" end="29967083333t" region="region0" style="style0">Grandpa, tomorrow I'm going to…</p>
+<p xml:id="subtitle555" begin="29967916666t" end="30012500000t" region="region0" style="style0">Just go. I can fish on my own.</p>
+<p xml:id="subtitle556" begin="30100000000t" end="30145416666t" region="region0" style="style0">SRI FATIMAH ORPHANAGE</p>
+<p xml:id="subtitle557" begin="30206250000t" end="30217083333t" region="region0" style="style0">Peace be upon you!</p>
+<p xml:id="subtitle558" begin="30677500000t" end="30690833333t" region="region0" style="style0">Amir, what do you do?</p>
+<p xml:id="subtitle559" begin="30750000000t" end="30761666666t" region="region0" style="style0">He's a firefighter.</p>
+<p xml:id="subtitle560" begin="30762500000t" end="30775833333t" region="region0" style="style0">That's impressive.</p>
+<p xml:id="subtitle561" begin="30776666666t" end="30815833333t" region="region0" style="style0">If you're free and interested,<br/>join our program.</p>
+<p xml:id="subtitle562" begin="30822916666t" end="30847500000t" region="region0" style="style0">We could use impressive figures like you.</p>
+<p xml:id="subtitle563" begin="30853333333t" end="30863750000t" region="region0" style="style0">True.</p>
+<p xml:id="subtitle564" begin="30870833333t" end="30882083333t" region="region0" style="style0">God willing.</p>
+<p xml:id="subtitle565" begin="30904166666t" end="30942916666t" region="region0" style="style0">There was an oil and gas plant incident,<br/>wasn't there?</p>
+<p xml:id="subtitle566" begin="30950416666t" end="30984583333t" region="region0" style="style0">A firefighter was killed.<br/>Do you know who died?</p>
+<p xml:id="subtitle567" begin="31028333333t" end="31045000000t" region="region0" style="style0">Yes, he was my best friend.</p>
+<p xml:id="subtitle568" begin="31077083333t" end="31106666666t" region="region0" style="style0">Really? I'm sorry for asking.</p>
+<p xml:id="subtitle569" begin="31121250000t" end="31135416666t" region="region0" style="style0">Please enjoy the food.</p>
+<p xml:id="subtitle570" begin="31141666666t" end="31159583333t" region="region0" style="style0">Would you like anything else?</p>
+<p xml:id="subtitle571" begin="31278333333t" end="31289166666t" region="region0" style="style0">Coffee?</p>
+<p xml:id="subtitle572" begin="31339583333t" end="31350000000t" region="region0" style="style0">Thank you.</p>
+<p xml:id="subtitle573" begin="31474583333t" end="31502500000t" region="region0" style="style0">Was becoming a firefighter<br/>your childhood dream?</p>
+<p xml:id="subtitle574" begin="31568333333t" end="31584583333t" region="region0" style="style0">Because of my father.</p>
+<p xml:id="subtitle575" begin="31607500000t" end="31627500000t" region="region0" style="style0">-He was a firefighter too.<br/>-Really?</p>
+<p xml:id="subtitle576" begin="31653333333t" end="31670833333t" region="region0" style="style0">He died while saving a child.</p>
+<p xml:id="subtitle577" begin="31685416666t" end="31705000000t" region="region0" style="style0">I was a little boy at that time.</p>
+<p xml:id="subtitle578" begin="31746666666t" end="31764583333t" region="region0" style="style0">I still remember that moment.</p>
+<p xml:id="subtitle579" begin="31784166666t" end="31821250000t" region="region0" style="style0">My late father received a medal<br/>and my mom accepted it for him.</p>
+<p xml:id="subtitle580" begin="31842916666t" end="31878750000t" region="region0" style="style0">Many people went to my mom afterward,<br/>to thank her,</p>
+<p xml:id="subtitle581" begin="31891250000t" end="31912083333t" region="region0" style="style0">because my father helped others.</p>
+<p xml:id="subtitle582" begin="31912916666t" end="31934583333t" region="region0" style="style0">To them, he was a hero.</p>
+<p xml:id="subtitle583" begin="31963333333t" end="31983333333t" region="region0" style="style0">That's why I want to be like him.</p>
+<p xml:id="subtitle584" begin="32048333333t" end="32082083333t" region="region0" style="style0">There are many people out there<br/>who need people like us.</p>
+<p xml:id="subtitle585" begin="32099166666t" end="32136666666t" region="region0" style="style0">Do good<br/>without expecting anything in return.</p>
+<p xml:id="subtitle586" begin="32210000000t" end="32222916666t" region="region1" style="style0">What makes you happy?</p>
+<p xml:id="subtitle587" begin="32229166666t" end="32240000000t" region="region0" style="style0">Me?</p>
+<p xml:id="subtitle588" begin="32257500000t" end="32277500000t" region="region0" style="style0">Same as you. Helping people.</p>
+<p xml:id="subtitle589" begin="32287500000t" end="32300833333t" region="region0" style="style0">Doing my level best.</p>
+<p xml:id="subtitle590" begin="32381250000t" end="32412500000t" region="region0" style="style0">Besides teaching,<br/>I also do charity work, like this.</p>
+<p xml:id="subtitle591" begin="32435833333t" end="32466250000t" region="region0" style="style0">Every time my friends and I help people,</p>
+<p xml:id="subtitle592" begin="32475416666t" end="32502083333t" region="region0" style="style0">I feel satisfied.</p>
+<p xml:id="subtitle593" begin="32514166666t" end="32531250000t" region="region0" style="style0">That's what makes me happy.</p>
+<p xml:id="subtitle594" begin="32889166666t" end="32913333333t" region="region0" style="style0">-So, I'll see you in Kuala Lumpur?<br/>-Sure.</p>
+<p xml:id="subtitle595" begin="32991666666t" end="33014166666t" region="region0" style="style0">Can I really see you anytime?</p>
+<p xml:id="subtitle596" begin="33027083333t" end="33043750000t" region="region0" style="style0">You owe me a firetruck ride.</p>
+<p xml:id="subtitle597" begin="33093333333t" end="33107916666t" region="region0" style="style0">Everyone ready?</p>
+<p xml:id="subtitle598" begin="33108750000t" end="33125000000t" region="region0" style="style0">We'll take the usual route.</p>
+<p xml:id="subtitle599" begin="33125833333t" end="33136666666t" region="region0" style="style0">-Okay.<br/>-Let's go.</p>
+<p xml:id="subtitle600" begin="33240833333t" end="33267083333t" region="region0" style="style0"><span style="style1">What about you? What makes you happy?</span></p>
+<p xml:id="subtitle601" begin="33289166666t" end="33310000000t" region="region0" style="style0">When I save someone's life…</p>
+<p xml:id="subtitle602" begin="33327083333t" end="33347916666t" region="region0" style="style0"><span style="style1">I feel like I've made a difference.</span></p>
+<p xml:id="subtitle603" begin="33354583333t" end="33375833333t" region="region0" style="style0"><span style="style1">Helping society with my abilities.</span></p>
+<p xml:id="subtitle604" begin="33383750000t" end="33395416666t" region="region0" style="style0">Even though…</p>
+<p xml:id="subtitle605" begin="33425833333t" end="33443333333t" region="region0" style="style0">we can't fight what's fated.</p>
+<p xml:id="subtitle606" begin="33473333333t" end="33484166666t" region="region0" style="style0">I understand.</p>
+<p xml:id="subtitle607" begin="33513333333t" end="33542916666t" region="region0" style="style0">Yes, we really can't fight fate.</p>
+<p xml:id="subtitle608" begin="33564583333t" end="33605833333t" region="region0" style="style0">But what matters most<br/>is picking ourselves back up.</p>
+<p xml:id="subtitle609" begin="33659166666t" end="33671666666t" region="region0" style="style0">Don't give up.</p>
+<p xml:id="subtitle610" begin="33837916666t" end="33860833333t" region="region0" style="style0">-Grandpa, I'm heading back now.<br/>-Okay.</p>
+<p xml:id="subtitle611" begin="34237500000t" end="34247083333t" region="region0" style="style0">Sir.</p>
+<p xml:id="subtitle612" begin="34282916666t" end="34293333333t" region="region0" style="style0">Amir.</p>
+<p xml:id="subtitle613" begin="34300416666t" end="34314166666t" region="region0" style="style0">Ready for duty?</p>
+<p xml:id="subtitle614" begin="34326666666t" end="34336666666t" region="region0" style="style0">Ready, sir.</p>
+<p xml:id="subtitle615" begin="34410000000t" end="34422500000t" region="region0" style="style0">I apologize.</p>
+<p xml:id="subtitle616" begin="34430416666t" end="34452500000t" region="region0" style="style0">I shouldn't have acted the way I did.</p>
+<p xml:id="subtitle617" begin="34453333333t" end="34472916666t" region="region0" style="style0">I hope all of you can forgive me.</p>
+<p xml:id="subtitle618" begin="34560833333t" end="34569583333t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle619" begin="34643750000t" end="34660833333t" region="region0" style="style0">It's okay 'cause it's you.</p>
+<p xml:id="subtitle620" begin="34668333333t" end="34692500000t" region="region0" style="style0">If I can, I'd like to race you again.</p>
+<p xml:id="subtitle621" begin="34739166666t" end="34770000000t" region="region0" style="style0">Starting today, Amir will lead Alpha Unit.</p>
+<p xml:id="subtitle622" begin="34858333333t" end="34893750000t" region="region1" style="style0">TEXVIN BUILDING<br/>TEXVIN OIL AND GAS HEADQUARTERS</p>
+<p xml:id="subtitle623" begin="34900833333t" end="34910833333t" region="region0" style="style0">Sir.</p>
+<p xml:id="subtitle624" begin="34911666666t" end="34925416666t" region="region0" style="style0">-Hello.<br/>-Welcome.</p>
+<p xml:id="subtitle625" begin="34926250000t" end="34955416666t" region="region0" style="style0">-The CEO is waiting for you. This way.<br/>-Thank you.</p>
+<p xml:id="subtitle626" begin="34956250000t" end="35004583333t" region="region0" style="style0">Our officers discovered a van chassis</p>
+<p xml:id="subtitle627" begin="35005416666t" end="35037083333t" region="region0" style="style0">near the explosion zone<br/>at the main Texvin plant.</p>
+<p xml:id="subtitle628" begin="35053750000t" end="35079583333t" region="region1" style="style0">We believe this is the van you found.</p>
+<p xml:id="subtitle629" begin="35080416666t" end="35094166666t" region="region0" style="style0">They parked it there</p>
+<p xml:id="subtitle630" begin="35095000000t" end="35127083333t" region="region0" style="style0">and left with other workers<br/>when they exchanged shifts.</p>
+<p xml:id="subtitle631" begin="35160833333t" end="35182500000t" region="region0" style="style0">But according to the plant plan,</p>
+<p xml:id="subtitle632" begin="35183333333t" end="35225833333t" region="region0" style="style0"><span style="style1">that area was under strict control,</span><br/><span style="style1">ordinary vehicles weren't allowed in.</span></p>
+<p xml:id="subtitle633" begin="35226666666t" end="35253750000t" region="region0" style="style0">We checked with security.</p>
+<p xml:id="subtitle634" begin="35254583333t" end="35283333333t" region="region0" style="style0"><span style="style1">There were two people in the van,</span><br/><span style="style1">including the driver.</span></p>
+<p xml:id="subtitle635" begin="35284166666t" end="35322500000t" region="region0" style="style0">But when we investigated,<br/>turns out they gave us fake information.</p>
+<p xml:id="subtitle636" begin="35432083333t" end="35457083333t" region="region0" style="style0">We need help! We need help!</p>
+<p xml:id="subtitle637" begin="35464166666t" end="35483750000t" region="region0" style="style0">There's an emergency<br/>at the Texvin building.</p>
+<p xml:id="subtitle638" begin="35484583333t" end="35504583333t" region="region0" style="style0">Let's go!</p>
+<p xml:id="subtitle639" begin="35522916666t" end="35533750000t" region="region0" style="style0">What's happening?</p>
+<p xml:id="subtitle640" begin="35534583333t" end="35550000000t" region="region0" style="style0">There was an incident<br/>at the Texvin building.</p>
+<p xml:id="subtitle641" begin="35550833333t" end="35576666666t" region="region0" style="style0"><span style="style1">PDRM's Anti-Terrorism Force</span></p>
+<p xml:id="subtitle642" begin="35577500000t" end="35615000000t" region="region0" style="style0"><span style="style1">has arrived at Texvin's building entrance</span><br/><span style="style1">about an hour ago,</span></p>
+<p xml:id="subtitle643" begin="35615833333t" end="35655000000t" region="region0" style="style0"><span style="style1">after an emergency call was made</span><br/><span style="style1">by the building's security team.</span></p>
+<p xml:id="subtitle644" begin="35655833333t" end="35682083333t" region="region0" style="style0"><span style="style1">Just now, we heard</span></p>
+<p xml:id="subtitle645" begin="35682916666t" end="35710000000t" region="region0" style="style0"><span style="style1">a series of gun shots</span><br/><span style="style1">from inside the building.</span></p>
+<p xml:id="subtitle646" begin="35710833333t" end="35724166666t" region="region0" style="style0">Sir Anuar and Hisham are there, right?</p>
+<p xml:id="subtitle647" begin="35725000000t" end="35740833333t" region="region0" style="style0">We tried calling them earlier<br/>but no answer.</p>
+<p xml:id="subtitle648" begin="35741666666t" end="35751666666t" region="region0" style="style0">Any firefighters already at the scene?</p>
+<p xml:id="subtitle649" begin="35752500000t" end="35787500000t" region="region0" style="style0">Yes, a team from Pudu Fire Station.<br/>They're on standby there.</p>
+<p xml:id="subtitle650" begin="35788333333t" end="35806250000t" region="region0" style="style0">We need to be prepared.</p>
+<p xml:id="subtitle651" begin="35837916666t" end="35854166666t" region="region0" style="style0">-Stand by everyone. Go!<br/>-Go!</p>
+<p xml:id="subtitle652" begin="35885833333t" end="35906666666t" region="region0" style="style0">-What's happening?<br/>-What's going on?</p>
+<p xml:id="subtitle653" begin="35907500000t" end="35928333333t" region="region0" style="style0">We're not sure what's happening,</p>
+<p xml:id="subtitle654" begin="35929166666t" end="35982500000t" region="region0" style="style0">but we can see a body being carried out<br/>and a person being detained by the police.</p>
+<p xml:id="subtitle655" begin="36051250000t" end="36062500000t" region="region0" style="style0">Run! Run! Run!</p>
+<p xml:id="subtitle656" begin="36127083333t" end="36162916666t" region="region0" style="style0"><span style="style1">Attention! Attention!</span><br/><span style="style1">This is an emergency announcement.</span></p>
+<p xml:id="subtitle657" begin="36163750000t" end="36185416666t" region="region0" style="style0"><span style="style1">All employees and visitors</span></p>
+<p xml:id="subtitle658" begin="36186250000t" end="36226250000t" region="region0" style="style0"><span style="style1">must leave the building immediately</span><br/><span style="style1">in a calm and orderly manner.</span></p>
+<p xml:id="subtitle659" begin="36227083333t" end="36249583333t" region="region0" style="style0"><span style="style1">Please use the emergency exit.</span></p>
+<p xml:id="subtitle660" begin="36250416666t" end="36271250000t" region="region0" style="style0"><span style="style1">Attention please, attention please.</span></p>
+<p xml:id="subtitle661" begin="36272083333t" end="36294583333t" region="region1" style="style0"><span style="style1">Emergency call.</span></p>
+<p xml:id="subtitle662" begin="36295416666t" end="36319166666t" region="region1" style="style0"><span style="style1">-Building on fire.</span><br/>-Oh, God.</p>
+<p xml:id="subtitle663" begin="36335833333t" end="36347083333t" region="region0" style="style0">Faster!</p>
+<p xml:id="subtitle664" begin="36347916666t" end="36392500000t" region="region0" style="style0"><span style="style1">Fire at Texvin Tower.</span></p>
+<p xml:id="subtitle665" begin="36402916666t" end="36417083333t" region="region0" style="style0"><span style="style1">Jalan Sultan Ismail…</span></p>
+<p xml:id="subtitle666" begin="36541666666t" end="36566666666t" region="region1" style="style0">BANDAR TUN RAZAK FIRE AND RESCUE STATION</p>
+<p xml:id="subtitle667" begin="36705416666t" end="36716666666t" region="region1" style="style0">Go, go, go!</p>
+<p xml:id="subtitle668" begin="36717500000t" end="36737500000t" region="region1" style="style0">SENTUL FIRE AND RESCUE STATION</p>
+<p xml:id="subtitle669" begin="36919166666t" end="36943750000t" region="region1" style="style0">HANG TUAH FIRE AND RESCUE STATION</p>
+<p xml:id="subtitle670" begin="36967500000t" end="36994166666t" region="region1" style="style0">PRECINCT 14, PUTRAJAYA<br/>FIRE AND RESCUE STATION</p>
+<p xml:id="subtitle671" begin="37259583333t" end="37291250000t" region="region0" style="style0">Miss, can you explain the situation to us?</p>
+<p xml:id="subtitle672" begin="37292083333t" end="37313333333t" region="region0" style="style0"><span style="style1">I'm not sure what's going on either.</span></p>
+<p xml:id="subtitle673" begin="37314166666t" end="37338333333t" region="region0" style="style0"><span style="style1">We had to rush down from the 30th floor.</span></p>
+<p xml:id="subtitle674" begin="37339166666t" end="37356666666t" region="region0" style="style0"><span style="style1">I thought I was going to die!</span></p>
+<p xml:id="subtitle675" begin="37419583333t" end="37432083333t" region="region0" style="style0">POLICE</p>
+<p xml:id="subtitle676" begin="37551250000t" end="37586250000t" region="region1" style="style0"><span style="style1">Amir, we just received word</span><br/><span style="style1">there are victims at the helipad</span></p>
+<p xml:id="subtitle677" begin="37587083333t" end="37612916666t" region="region1" style="style0"><span style="style1">-including Sir Anuar and Hisham.</span><br/>-Copy, sir.</p>
+<p xml:id="subtitle678" begin="37645833333t" end="37663750000t" region="region0" style="style0">I have a visual on them.</p>
+<p xml:id="subtitle679" begin="37788333333t" end="37798333333t" region="region0" style="style0">-Sir!<br/>-Amir!</p>
+<p xml:id="subtitle680" begin="37799166666t" end="37815833333t" region="region0" style="style0">What's happening, sir?</p>
+<p xml:id="subtitle681" begin="37816666666t" end="37859166666t" region="region0" style="style0">Terrorists. Two bombs have exploded,<br/>but we don't know if they planted more.</p>
+<p xml:id="subtitle682" begin="37860000000t" end="37874583333t" region="region0" style="style0">All firefighting systems<br/>have been damaged.</p>
+<p xml:id="subtitle683" begin="37875416666t" end="37891250000t" region="region0" style="style0">Anyone on the 85th floor, sir?</p>
+<p xml:id="subtitle684" begin="37892083333t" end="37905000000t" region="region0" style="style0">I'm not sure. According to Texvin staff,</p>
+<p xml:id="subtitle685" begin="37905833333t" end="37931250000t" region="region0" style="style0">no one is stationed on the 85th floor<br/>or higher.</p>
+<p xml:id="subtitle686" begin="37932083333t" end="37961250000t" region="region0" style="style0">Many had already been rescued<br/>during the earlier hostage incident.</p>
+<p xml:id="subtitle687" begin="37962083333t" end="37985416666t" region="region0" style="style0">Okay. Jordan and I will enter<br/>to rescue those still inside.</p>
+<p xml:id="subtitle688" begin="37986250000t" end="38001666666t" region="region0" style="style0">Understood. I will return to PKB,<br/>contact you from there.</p>
+<p xml:id="subtitle689" begin="38002500000t" end="38017500000t" region="region0" style="style0">-Understood, sir!<br/>-Okay.</p>
+<p xml:id="subtitle690" begin="38082500000t" end="38100833333t" region="region0" style="style0">I want you to go to the upper floors</p>
+<p xml:id="subtitle691" begin="38101666666t" end="38127916666t" region="region0" style="style0">and ensure all victims<br/>are safely evacuated, understood?</p>
+<p xml:id="subtitle692" begin="38128750000t" end="38138750000t" region="region0" style="style0">Understood!</p>
+<p xml:id="subtitle693" begin="38139583333t" end="38162916666t" region="region0" style="style0">Sir, what's the current situation?</p>
+<p xml:id="subtitle694" begin="38163750000t" end="38196250000t" region="region0" style="style0">Currently our unit<br/>is searching the 79th floor and below</p>
+<p xml:id="subtitle695" begin="38197083333t" end="38210000000t" region="region0" style="style0">for any remaining victims.</p>
+<p xml:id="subtitle696" begin="38210833333t" end="38232500000t" region="region0" style="style0">We need to set up a staging point<br/>on the 77th floor.</p>
+<p xml:id="subtitle697" begin="38233333333t" end="38260000000t" region="region0" style="style0">-What about the emergency elevator?<br/>-Out of service</p>
+<p xml:id="subtitle698" begin="38260833333t" end="38285416666t" region="region0" style="style0">-due to a motor room incident.<br/>-Okay, sir.</p>
+<p xml:id="subtitle699" begin="38286250000t" end="38302083333t" region="region0" style="style0">Our unit will set up</p>
+<p xml:id="subtitle700" begin="38302916666t" end="38319166666t" region="region0" style="style0">-the staging point.<br/>-Noted.</p>
+<p xml:id="subtitle701" begin="38320000000t" end="38348750000t" region="region0" style="style0">Fami, get ready<br/>and take out the high-rise pack.</p>
+<p xml:id="subtitle702" begin="38349583333t" end="38362500000t" region="region0" style="style0">-Okay. Let's go!<br/>-All right.</p>
+<p xml:id="subtitle703" begin="38363333333t" end="38388333333t" region="region0" style="style0">We have received an update<br/>that Sir Hisham is on his way.</p>
+<p xml:id="subtitle704" begin="38389166666t" end="38411250000t" region="region0" style="style0">-Good, good!<br/>-Move, move!</p>
+<p xml:id="subtitle705" begin="38430000000t" end="38455416666t" region="region0" style="style0">The emergency exit<br/>has collapsed completely.</p>
+<p xml:id="subtitle706" begin="38463333333t" end="38482500000t" region="region0" style="style0">It's okay. We'll try this route.</p>
+<p xml:id="subtitle707" begin="38537083333t" end="38564166666t" region="region0" style="style0"><span style="style1">We're still on site.</span></p>
+<p xml:id="subtitle708" begin="38565000000t" end="38595416666t" region="region0" style="style0"><span style="style1">A second explosion has occurred just now.</span></p>
+<p xml:id="subtitle709" begin="38596250000t" end="38642500000t" region="region0" style="style0"><span style="style1">Firefighters have entered the building</span><br/><span style="style1">to extinguish the fire on the 79th floor</span></p>
+<p xml:id="subtitle710" begin="38643333333t" end="38690000000t" region="region1" style="style0"><span style="style1">and victims were rescued</span><br/><span style="style1">by the Air Unit via the helipad as well.</span></p>
+<p xml:id="subtitle711" begin="38690833333t" end="38703333333t" region="region1" style="style0">12TH FLOOR</p>
+<p xml:id="subtitle712" begin="39011666666t" end="39037500000t" region="region0" style="style0">Mama!</p>
+<p xml:id="subtitle713" begin="39077500000t" end="39111666666t" region="region0" style="style0">-Make way, stick to your left!<br/>-Step aside!</p>
+<p xml:id="subtitle714" begin="39112500000t" end="39135416666t" region="region0" style="style0">-Make way!<br/>-Stick to your left!</p>
+<p xml:id="subtitle715" begin="39136250000t" end="39160416666t" region="region0" style="style0">Make way, stick to your left!</p>
+<p xml:id="subtitle716" begin="39161250000t" end="39172083333t" region="region0" style="style0">Step aside!</p>
+<p xml:id="subtitle717" begin="39173333333t" end="39230416666t" region="region0" style="style0">-Sir, how many in your unit?<br/>-I have twenty firefighters ready, sir.</p>
+<p xml:id="subtitle718" begin="39231250000t" end="39246666666t" region="region0" style="style0">Got it! Alpha, let's go!</p>
+<p xml:id="subtitle719" begin="39247500000t" end="39266666666t" region="region0" style="style0">-Go, go, go!<br/>-Make way, make way!</p>
+<p xml:id="subtitle720" begin="39267500000t" end="39278750000t" region="region0" style="style0">Step aside!</p>
+<p xml:id="subtitle721" begin="39279583333t" end="39309583333t" region="region0" style="style0">-Clear the way.<br/>-Make way, everyone!</p>
+<p xml:id="subtitle722" begin="39310416666t" end="39340000000t" region="region0" style="style0">Syami, Amirul, Zarul, follow me.</p>
+<p xml:id="subtitle723" begin="39340833333t" end="39365833333t" region="region0" style="style0">-The rest, stand by and await orders.<br/>-Understood, sir!</p>
+<p xml:id="subtitle724" begin="39366666666t" end="39377083333t" region="region0" style="style0">Let's move!</p>
+<p xml:id="subtitle725" begin="39377916666t" end="39405000000t" region="region1" style="style0">117TH FLOOR<br/>(ALPHA-1 UNIT)</p>
+<p xml:id="subtitle726" begin="39724583333t" end="39746666666t" region="region0" style="style0">-Connect me to all units.<br/>-On it, sir!</p>
+<p xml:id="subtitle727" begin="39764166666t" end="39779583333t" region="region0" style="style0">Sir, channels are up.</p>
+<p xml:id="subtitle728" begin="39794166666t" end="39820833333t" region="region0" style="style0">All units in the building,<br/>on reaching the staging point,</p>
+<p xml:id="subtitle729" begin="39821666666t" end="39853750000t" region="region0" style="style0">perform fire level assessment<br/>before entering the 79th floor.</p>
+<p xml:id="subtitle730" begin="39901250000t" end="39918333333t" region="region0" style="style0"><span style="style1">PKB, this is Alpha.</span></p>
+<p xml:id="subtitle731" begin="39919166666t" end="39938333333t" region="region0" style="style0"><span style="style1">Alpha has entered the building.</span></p>
+<p xml:id="subtitle732" begin="39939166666t" end="39954583333t" region="region0" style="style0"><span style="style1">We're on the 100th floor.</span></p>
+<p xml:id="subtitle733" begin="39976250000t" end="39997916666t" region="region0" style="style0">Other units in the building<br/>have not yet reached the staging point.</p>
+<p xml:id="subtitle734" begin="39998750000t" end="40014583333t" region="region0" style="style0">The fire is not yet under control.</p>
+<p xml:id="subtitle735" begin="40032916666t" end="40045416666t" region="region0" style="style0">Floor plan, please.</p>
+<p xml:id="subtitle736" begin="40310833333t" end="40340000000t" region="region1" style="style0">SECURITY CONTROL ROOM, GROUND FLOOR<br/>(CHARLIE UNIT)</p>
+<p xml:id="subtitle737" begin="40376250000t" end="40392083333t" region="region0" style="style0">Fauzi, Syami.</p>
+<p xml:id="subtitle738" begin="40392916666t" end="40410833333t" region="region0" style="style0">-Check this room.<br/>-Got it, sir.</p>
+<p xml:id="subtitle739" begin="40460416666t" end="40477500000t" region="region0" style="style0">How's the water pump system?</p>
+<p xml:id="subtitle740" begin="40490416666t" end="40517500000t" region="region0" style="style0">They've cut power<br/>to the water pump system.</p>
+<p xml:id="subtitle741" begin="40525833333t" end="40549166666t" region="region0" style="style0">Water pump system is not functioning.</p>
+<p xml:id="subtitle742" begin="40550000000t" end="40584583333t" region="region0" style="style0">PKB, this is Charlie.<br/>Water pump system is not functioning.</p>
+<p xml:id="subtitle743" begin="40585416666t" end="40610000000t" region="region0" style="style0">We may not have enough water supply<br/>to extinguish the fire.</p>
+<p xml:id="subtitle744" begin="40610833333t" end="40619166666t" region="region0" style="style0"><span style="style1">Charlie.</span></p>
+<p xml:id="subtitle745" begin="40620000000t" end="40637083333t" region="region0" style="style0">Report back immediately<br/>if you have updates.</p>
+<p xml:id="subtitle746" begin="40637916666t" end="40652083333t" region="region0" style="style0">Charlie copy, sir. Out.</p>
+<p xml:id="subtitle747" begin="40652916666t" end="40682916666t" region="region0" style="style0">The water pump system's not functioning.</p>
+<p xml:id="subtitle748" begin="40692500000t" end="40712916666t" region="region0" style="style0">-What do you mean, sir?<br/>-Water resources are insufficient</p>
+<p xml:id="subtitle749" begin="40713750000t" end="40735416666t" region="region0" style="style0">to control the fire on 79th floor.</p>
+<p xml:id="subtitle750" begin="40786666666t" end="40815000000t" region="region1" style="style0">89TH FLOOR<br/>(ALPHA-1 UNIT)</p>
+<p xml:id="subtitle751" begin="41194583333t" end="41206666666t" region="region0" style="style0">PKB, this is Alpha.</p>
+<p xml:id="subtitle752" begin="41215833333t" end="41250833333t" region="region0" style="style0">We've checked the emergency stairs.<br/>Upper floors are inaccessible.</p>
+<p xml:id="subtitle753" begin="41251666666t" end="41264583333t" region="region0" style="style0">Smoke's getting into the lower floors.</p>
+<p xml:id="subtitle754" begin="41265416666t" end="41280000000t" region="region0" style="style0"><span style="style1">The fire-resistant doors</span><br/><span style="style1">may have been compromised.</span></p>
+<p xml:id="subtitle755" begin="41280833333t" end="41306250000t" region="region0" style="style0">-What about the elevator shaft?<br/><span style="style1">-Looks good.</span></p>
+<p xml:id="subtitle756" begin="41307083333t" end="41326250000t" region="region0" style="style0">No signs of smoke or fire.</p>
+<p xml:id="subtitle757" begin="41327083333t" end="41353333333t" region="region0" style="style0">But the elevator motor room<br/>appears unstable.</p>
+<p xml:id="subtitle758" begin="41354166666t" end="41367500000t" region="region0" style="style0">There's risk of collapse.</p>
+<p xml:id="subtitle759" begin="41368333333t" end="41390833333t" region="region0" style="style0">Alpha, continue Search and Rescue.</p>
+<p xml:id="subtitle760" begin="41391666666t" end="41402083333t" region="region0" style="style0"><span style="style1">Out.</span></p>
+<p xml:id="subtitle761" begin="41465833333t" end="41497916666t" region="region0" style="style0"><span style="style1">Full evacuation of the Texvin building</span><br/><span style="style1">has been completed successfully.</span></p>
+<p xml:id="subtitle762" begin="41498750000t" end="41543750000t" region="region1" style="style0"><span style="style1">Firefighters are geared-up and heading</span><br/><span style="style1">to the 77th floor to put out the fire.</span></p>
+<p xml:id="subtitle763" begin="41567500000t" end="41586666666t" region="region0" style="style0">-Keep going!<br/>-40th floor!</p>
+<p xml:id="subtitle764" begin="41587500000t" end="41597916666t" region="region0" style="style0">Hurry!</p>
+<p xml:id="subtitle765" begin="41605833333t" end="41617916666t" region="region0" style="style0">Are you okay?</p>
+<p xml:id="subtitle766" begin="41624166666t" end="41640416666t" region="region0" style="style0">-Okay.<br/>-Hurry up.</p>
+<p xml:id="subtitle767" begin="41653333333t" end="41663333333t" region="region0" style="style0">Sir, look.</p>
+<p xml:id="subtitle768" begin="41671666666t" end="41694583333t" region="region1" style="style0">-Which elevator is that?<br/>-East wing elevator.</p>
+<p xml:id="subtitle769" begin="41695416666t" end="41720416666t" region="region0" style="style0">It's stuck between floors 80 and 81.</p>
+<p xml:id="subtitle770" begin="41730416666t" end="41747083333t" region="region0" style="style0">Charlie to PKB.</p>
+<p xml:id="subtitle771" begin="41747916666t" end="41769166666t" region="region0" style="style0">There are victims trapped<br/>in the east wing elevator,</p>
+<p xml:id="subtitle772" begin="41770000000t" end="41790000000t" region="region0" style="style0"><span style="style1">between floors 80 and 81.</span></p>
+<p xml:id="subtitle773" begin="41790833333t" end="41807083333t" region="region0" style="style0">How many of them?</p>
+<p xml:id="subtitle774" begin="41807916666t" end="41845416666t" region="region0" style="style0">Two. A woman and a technician<br/>who may be a terrorist.</p>
+<p xml:id="subtitle775" begin="41851250000t" end="41872500000t" region="region0" style="style0"><span style="style1">Alpha, did you receive Charlie's report?</span></p>
+<p xml:id="subtitle776" begin="41873333333t" end="41896666666t" region="region0" style="style0">Copy, sir. We're heading there.</p>
+<p xml:id="subtitle777" begin="41897500000t" end="41926250000t" region="region1" style="style0">81ST FLOOR<br/>(ALPHA-1 UNIT)</p>
+<p xml:id="subtitle778" begin="41935833333t" end="41950416666t" region="region0" style="style0">Inspect this elevator.</p>
+<p xml:id="subtitle779" begin="41975416666t" end="41994583333t" region="region0" style="style0">-Help!<br/>-Sir!</p>
+<p xml:id="subtitle780" begin="41995416666t" end="42012916666t" region="region0" style="style0">-Help!<br/>-Don't be afraid.</p>
+<p xml:id="subtitle781" begin="42013750000t" end="42035416666t" region="region0" style="style0">-Stay calm, all right?<br/>-Quick!</p>
+<p xml:id="subtitle782" begin="42071666666t" end="42106250000t" region="region0" style="style0">-Move away from the door!<br/>-Okay, faster please!</p>
+<p xml:id="subtitle783" begin="42170416666t" end="42182916666t" region="region0" style="style0">Okay, stay calm.</p>
+<p xml:id="subtitle784" begin="42183750000t" end="42199166666t" region="region0" style="style0">-Don't move too much.<br/>-Let me out first.</p>
+<p xml:id="subtitle785" begin="42200000000t" end="42222500000t" region="region0" style="style0">Don't panic. Let her out first.</p>
+<p xml:id="subtitle786" begin="42223333333t" end="42251250000t" region="region0" style="style0">-No, she's slow. Let me out first!<br/>-Hey!</p>
+<p xml:id="subtitle787" begin="42267916666t" end="42280000000t" region="region0" style="style0">Hey!</p>
+<p xml:id="subtitle788" begin="42378750000t" end="42408750000t" region="region0" style="style0">Auntie. Auntie, reach for my hand.</p>
+<p xml:id="subtitle789" begin="42409583333t" end="42425416666t" region="region0" style="style0">Don't worry, I'm here.</p>
+<p xml:id="subtitle790" begin="42443750000t" end="42455833333t" region="region0" style="style0">Take my hand.</p>
+<p xml:id="subtitle791" begin="42485833333t" end="42507500000t" region="region0" style="style0">Auntie. Breathe, Auntie.</p>
+<p xml:id="subtitle792" begin="42508333333t" end="42520000000t" region="region0" style="style0">I'll go in.</p>
+<p xml:id="subtitle793" begin="42714166666t" end="42725833333t" region="region0" style="style0">Okay.</p>
+<p xml:id="subtitle794" begin="42854166666t" end="42882083333t" region="region0" style="style0">Auntie, don't be scared.</p>
+<p xml:id="subtitle795" begin="42899166666t" end="42912500000t" region="region0" style="style0">Take my hand.</p>
+<p xml:id="subtitle796" begin="42939166666t" end="42954583333t" region="region1" style="style0">Don't be scared, I'm here.</p>
+<p xml:id="subtitle797" begin="42967083333t" end="42980833333t" region="region0" style="style0">Don't worry, I'm here.</p>
+<p xml:id="subtitle798" begin="43020416666t" end="43032916666t" region="region0" style="style0">Slowly.</p>
+<p xml:id="subtitle799" begin="43047083333t" end="43058333333t" region="region0" style="style0">Slowly.</p>
+<p xml:id="subtitle800" begin="43072083333t" end="43087083333t" region="region0" style="style0">Don't be afraid.</p>
+<p xml:id="subtitle801" begin="43117083333t" end="43127500000t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle802" begin="43133750000t" end="43149583333t" region="region0" style="style0">Give me your hand, Auntie.</p>
+<p xml:id="subtitle803" begin="43162083333t" end="43174166666t" region="region0" style="style0">Step on my foot.</p>
+<p xml:id="subtitle804" begin="43383333333t" end="43398333333t" region="region0" style="style0">Auntie, please wait here.</p>
+<p xml:id="subtitle805" begin="43539166666t" end="43572083333t" region="region1" style="style0"><span style="style1">I understand</span><br/><span style="style1">that if the fire cannot be contained,</span></p>
+<p xml:id="subtitle806" begin="43572916666t" end="43613750000t" region="region1" style="style0"><span style="style1">and structural damage worsens,</span><br/><span style="style1">the building's core may collapse.</span></p>
+<p xml:id="subtitle807" begin="43614583333t" end="43645416666t" region="region0" style="style0"><span style="style1">If that happens, nearby roads,</span><br/><span style="style1">offices and residences</span></p>
+<p xml:id="subtitle808" begin="43646250000t" end="43662500000t" region="region0" style="style0"><span style="style1">-will be affected.</span><br/>-Hurry!</p>
+<p xml:id="subtitle809" begin="43707500000t" end="43717500000t" region="region0" style="style0">Here!</p>
+<p xml:id="subtitle810" begin="43718333333t" end="43745833333t" region="region0" style="style0">PKB, this is Alpha-2, we've just reached</p>
+<p xml:id="subtitle811" begin="43746666666t" end="43784583333t" region="region0" style="style0">the staging point on 77th floor.<br/>Take out the tools.</p>
+<p xml:id="subtitle812" begin="43813750000t" end="43834583333t" region="region0" style="style0">-Hey!<br/>-Hey!</p>
+<p xml:id="subtitle813" begin="43835416666t" end="43858750000t" region="region0" style="style0">Jordan, escort Auntie<br/>to the restaurant floor.</p>
+<p xml:id="subtitle814" begin="43859583333t" end="43877500000t" region="region0" style="style0">-What will you do?<br/>-Chase him.</p>
+<p xml:id="subtitle815" begin="43878333333t" end="43905416666t" region="region0" style="style0">-But--<br/>-We have to save him too. It's our job.</p>
+<p xml:id="subtitle816" begin="43917083333t" end="43940833333t" region="region0" style="style0">-Okay, Auntie. Follow me.<br/>-Okay.</p>
+<p xml:id="subtitle817" begin="43941666666t" end="43967916666t" region="region1" style="style0">79TH FLOOR<br/>(ALPHA-2 UNIT - FIRE INCIDENT)</p>
+<p xml:id="subtitle818" begin="44230833333t" end="44242083333t" region="region0" style="style0">Hey!</p>
+<p xml:id="subtitle819" begin="44320000000t" end="44331666666t" region="region0" style="style0">Don't open it!</p>
+<p xml:id="subtitle820" begin="44447500000t" end="44480416666t" region="region0" style="style0">Listen, fire is spreading on this floor.</p>
+<p xml:id="subtitle821" begin="44481250000t" end="44493333333t" region="region0" style="style0">If you want to live,</p>
+<p xml:id="subtitle822" begin="44504583333t" end="44517916666t" region="region0" style="style0">you need to follow me.</p>
+<p xml:id="subtitle823" begin="44535000000t" end="44545416666t" region="region0" style="style0">Lift!</p>
+<p xml:id="subtitle824" begin="44546250000t" end="44575416666t" region="region1" style="style0">We placed magnesium dust<br/>on the 79th floor.</p>
+<p xml:id="subtitle825" begin="44592500000t" end="44604166666t" region="region0" style="style0">Spray!</p>
+<p xml:id="subtitle826" begin="44625833333t" end="44641666666t" region="region0" style="style0">There's magnesium dust on the 79th floor!</p>
+<p xml:id="subtitle827" begin="44913750000t" end="44941666666t" region="region1" style="style0">77TH FLOOR<br/>(ALPHA-2 UNIT - STAGING POINT)</p>
+<p xml:id="subtitle828" begin="44948750000t" end="44966666666t" region="region0" style="style0">PKB, this is Alpha-2.</p>
+<p xml:id="subtitle829" begin="44967500000t" end="44982916666t" region="region0" style="style0">The fire is too big.</p>
+<p xml:id="subtitle830" begin="44994166666t" end="45010833333t" region="region1" style="style0">We can't control it.</p>
+<p xml:id="subtitle831" begin="45011666666t" end="45044166666t" region="region1" style="style0"><span style="style1">Alpha-2, do not enter 79th floor.</span></p>
+<p xml:id="subtitle832" begin="45063750000t" end="45077083333t" region="region0" style="style0">PKB, this is Bravo.</p>
+<p xml:id="subtitle833" begin="45077916666t" end="45117083333t" region="region0" style="style0"><span style="style1">-We've arrived.</span><br/>-Copy. Bravo, stand by for instructions.</p>
+<p xml:id="subtitle834" begin="45171666666t" end="45183333333t" region="region0" style="style0">Wait, wait!</p>
+<p xml:id="subtitle835" begin="45300833333t" end="45342083333t" region="region0" style="style0">Sir, why aren't they instructed<br/>to go in directly and put out the fire?</p>
+<p xml:id="subtitle836" begin="45342916666t" end="45385416666t" region="region0" style="style0">The terrorists have sprayed<br/>magnesium powder on the 79th floor.</p>
+<p xml:id="subtitle837" begin="45386250000t" end="45416666666t" region="region0" style="style0">Water will make the fire worse,</p>
+<p xml:id="subtitle838" begin="45417500000t" end="45442916666t" region="region0" style="style0">and the water pressure<br/>isn't enough anyway.</p>
+<p xml:id="subtitle839" begin="45450833333t" end="45479583333t" region="region0" style="style0">Unless we can suppress the fire<br/>temporarily.</p>
+<p xml:id="subtitle840" begin="45510000000t" end="45545833333t" region="region0" style="style0">All units!<br/>We're going to initiate a backdraft.</p>
+<p xml:id="subtitle841" begin="45546666666t" end="45575833333t" region="region1" style="style0">117TH FLOOR<br/>(ALPHA-1 UNIT)</p>
+<p xml:id="subtitle842" begin="45624166666t" end="45653750000t" region="region0" style="style0">Sir, we can try blowing up<br/>the elevator motor room.</p>
+<p xml:id="subtitle843" begin="45669583333t" end="45693333333t" region="region0" style="style0">-Auntie, please lend me your phone.<br/>-Huh?</p>
+<p xml:id="subtitle844" begin="45694166666t" end="45706666666t" region="region0" style="style0">Lend me your phone.</p>
+<p xml:id="subtitle845" begin="45722500000t" end="45735416666t" region="region0" style="style0">-Here.<br/>-Okay.</p>
+<p xml:id="subtitle846" begin="45838750000t" end="45855416666t" region="region0" style="style0">-You two, stay here.<br/>-Okay.</p>
+<p xml:id="subtitle847" begin="45948750000t" end="45962916666t" region="region0" style="style0">So, what's the plan?</p>
+<p xml:id="subtitle848" begin="45987083333t" end="45997916666t" region="region0" style="style0">Take that.</p>
+<p xml:id="subtitle849" begin="46044583333t" end="46093750000t" region="region0" style="style0">This is the elevator shaft,<br/>a fireproof void running 118 floors.</p>
+<p xml:id="subtitle850" begin="46149583333t" end="46179166666t" region="region0" style="style0">This is the building,<br/>in the middle is the lift shaft.</p>
+<p xml:id="subtitle851" begin="46180000000t" end="46212083333t" region="region0" style="style0">-What's this one?<br/>-This is the roof. We're here.</p>
+<p xml:id="subtitle852" begin="46212916666t" end="46250416666t" region="region0" style="style0">We'll launch the nitrogen tank from here<br/>up towards to the roof.</p>
+<p xml:id="subtitle853" begin="46251250000t" end="46279166666t" region="region0" style="style0">The roof will blow open, creating a vacuum</p>
+<p xml:id="subtitle854" begin="46280000000t" end="46304166666t" region="region0" style="style0">-that pulls the fire out from here.<br/>-Okay.</p>
+<p xml:id="subtitle855" begin="46305000000t" end="46330416666t" region="region0" style="style0">Only then our team can enter<br/>and put out the remaining fire.</p>
+<p xml:id="subtitle856" begin="46337916666t" end="46355416666t" region="region0" style="style0">-Backdraft.<br/>-Right?</p>
+<p xml:id="subtitle857" begin="46356250000t" end="46368333333t" region="region0" style="style0">Listen up, everyone.</p>
+<p xml:id="subtitle858" begin="46375416666t" end="46404583333t" region="region0" style="style0"><span style="style1">After Amir successfully blows up</span><br/><span style="style1">the elevator motor room</span></p>
+<p xml:id="subtitle859" begin="46405416666t" end="46417916666t" region="region0" style="style0"><span style="style1">and creates a backdraft,</span></p>
+<p xml:id="subtitle860" begin="46418750000t" end="46458333333t" region="region0" style="style0"><span style="style1">all units go in to put out fire</span><br/><span style="style1">on their respective floors.</span></p>
+<p xml:id="subtitle861" begin="46459166666t" end="46498750000t" region="region0" style="style0">Amir, once the elevator motor room<br/>is blown up, give us the go-code.</p>
+<p xml:id="subtitle862" begin="46499583333t" end="46512916666t" region="region0" style="style0"><span style="style1">What's your go-code?</span></p>
+<p xml:id="subtitle863" begin="46537500000t" end="46555416666t" region="region1" style="style0">Go-code, Hedgehog.</p>
+<p xml:id="subtitle864" begin="46562916666t" end="46584166666t" region="region1" style="style0"><span style="style1">Okay, your go-code is Hedgehog.</span></p>
+<p xml:id="subtitle865" begin="46585000000t" end="46597083333t" region="region0" style="style0"><span style="style1">Everyone ready?</span></p>
+<p xml:id="subtitle866" begin="46597916666t" end="46610416666t" region="region0" style="style0"><span style="style1">Roger and out!</span></p>
+<p xml:id="subtitle867" begin="46625833333t" end="46651250000t" region="region0" style="style0">Sir, if this plan fails?</p>
+<p xml:id="subtitle868" begin="46710416666t" end="46727083333t" region="region0" style="style0">This building will collapse</p>
+<p xml:id="subtitle869" begin="46727916666t" end="46742916666t" region="region0" style="style0">if we don't do anything.</p>
+<p xml:id="subtitle870" begin="46952500000t" end="46969166666t" region="region0" style="style0">Bravo, listen up!</p>
+<p xml:id="subtitle871" begin="46970000000t" end="46995833333t" region="region0" style="style0">We're sending foam to the 77th floor!</p>
+<p xml:id="subtitle872" begin="46996666666t" end="47029166666t" region="region0" style="style0">You two, go to floors 40 and 60<br/>and shut off the valves!</p>
+<p xml:id="subtitle873" begin="47030000000t" end="47045000000t" region="region0" style="style0">-Now!<br/>-Yes, sir!</p>
+<p xml:id="subtitle874" begin="47088333333t" end="47104166666t" region="region0" style="style0">Everyone else, follow me.</p>
+<p xml:id="subtitle875" begin="47173750000t" end="47200833333t" region="region1" style="style0">GROUND FLOOR<br/>(CHARLIE UNIT)</p>
+<p xml:id="subtitle876" begin="47211250000t" end="47234583333t" region="region0" style="style0">Shut off all valves<br/>except for 79th floor and above!</p>
+<p xml:id="subtitle877" begin="47235416666t" end="47248333333t" region="region0" style="style0">Yes, sir!</p>
+<p xml:id="subtitle878" begin="47338333333t" end="47353333333t" region="region0" style="style0">The heat is intensifying.</p>
+<p xml:id="subtitle879" begin="47369583333t" end="47392500000t" region="region0" style="style0">How do we set up this nitrogen tank?</p>
+<p xml:id="subtitle880" begin="47398333333t" end="47434583333t" region="region0" style="style0">Jordan, listen to me.<br/>I'll handle everything here.</p>
+<p xml:id="subtitle881" begin="47435416666t" end="47472500000t" region="region0" style="style0">You go back to the restaurant<br/>and look after them. Understood?</p>
+<p xml:id="subtitle882" begin="47481666666t" end="47500416666t" region="region0" style="style0">But, sir, I want to help here.</p>
+<p xml:id="subtitle883" begin="47517083333t" end="47530000000t" region="region0" style="style0">That's an order!</p>
+<p xml:id="subtitle884" begin="47542083333t" end="47574166666t" region="region0" style="style0">But, sir, I can't leave you here.</p>
+<p xml:id="subtitle885" begin="47575000000t" end="47585000000t" region="region0" style="style0">-And--<br/>-Jordan!</p>
+<p xml:id="subtitle886" begin="47585833333t" end="47615000000t" region="region0" style="style0">We're out of time.<br/>This is an order. Listen to me!</p>
+<p xml:id="subtitle887" begin="47652916666t" end="47664166666t" region="region0" style="style0">But, sir…</p>
+<p xml:id="subtitle888" begin="47674583333t" end="47705833333t" region="region0" style="style0">We can't let what happened to Chief Eddy<br/>happen again.</p>
+<p xml:id="subtitle889" begin="47713333333t" end="47741666666t" region="region0" style="style0">I can't live with that guilt. I can't!</p>
+<p xml:id="subtitle890" begin="47780416666t" end="47799583333t" region="region0" style="style0">We can't lose another leader.</p>
+<p xml:id="subtitle891" begin="47821666666t" end="47832500000t" region="region0" style="style0">Please, Chief.</p>
+<p xml:id="subtitle892" begin="47843750000t" end="47865416666t" region="region0" style="style0">Take back that order.</p>
+<p xml:id="subtitle893" begin="47985416666t" end="48013333333t" region="region0" style="style0">Can you beat me if we race again?</p>
+<p xml:id="subtitle894" begin="48041666666t" end="48070416666t" region="region0" style="style0">Sure! If we race again, I'm sure I'll win!</p>
+<p xml:id="subtitle895" begin="48139583333t" end="48167083333t" region="region1" style="style0">40TH FLOOR<br/>BRAVO UNIT</p>
+<p xml:id="subtitle896" begin="48307500000t" end="48336250000t" region="region0" style="style0">The reservoir valve on 40th floor<br/>has been shut off.</p>
+<p xml:id="subtitle897" begin="48375833333t" end="48407500000t" region="region0" style="style0">If the backdraft happens,<br/>will we make it out in time?</p>
+<p xml:id="subtitle898" begin="48506666666t" end="48533750000t" region="region0" style="style0">-Will this really work?<br/>-God willing.</p>
+<p xml:id="subtitle899" begin="48544166666t" end="48573333333t" region="region0" style="style0"><span style="style1">The situation worsens. We've been informed</span></p>
+<p xml:id="subtitle900" begin="48574166666t" end="48604166666t" region="region0" style="style0"><span style="style1">that the fire is difficult to control</span><br/><span style="style1">due to the presence of</span></p>
+<p xml:id="subtitle901" begin="48605000000t" end="48627500000t" region="region0" style="style0"><span style="style1">magnesium powder at the location.</span></p>
+<p xml:id="subtitle902" begin="48628333333t" end="48668750000t" region="region0" style="style0"><span style="style1">The firefighters are doing everything</span><br/><span style="style1">they can to put the fire out.</span></p>
+<p xml:id="subtitle903" begin="48669583333t" end="48706666666t" region="region0" style="style0"><span style="style1">Their final measure</span><br/><span style="style1">is to create a backdraft,</span></p>
+<p xml:id="subtitle904" begin="48707500000t" end="48735833333t" region="region0" style="style0"><span style="style1">a high-risk and complicated technique.</span></p>
+<p xml:id="subtitle905" begin="48736666666t" end="48772500000t" region="region0" style="style0"><span style="style1">We ask the public</span><br/><span style="style1">to pray for the safety of the firefighters</span></p>
+<p xml:id="subtitle906" begin="48773333333t" end="48807083333t" region="region0" style="style0"><span style="style1">who are risking their lives</span><br/><span style="style1">for our safety.</span></p>
+<p xml:id="subtitle907" begin="48843750000t" end="48874583333t" region="region0" style="style0">PKB, this is Charlie.<br/>The hose is connected. Over.</p>
+<p xml:id="subtitle908" begin="48957500000t" end="48985000000t" region="region0" style="style0">The reservoir valve<br/>on the 60th floor is shut.</p>
+<p xml:id="subtitle909" begin="48985833333t" end="49009166666t" region="region0" style="style0">Fitri, get ready to turn on the water.</p>
+<p xml:id="subtitle910" begin="49010000000t" end="49046666666t" region="region0" style="style0">The rest of Charlie, get to the 77th floor<br/>and assist Alpha.</p>
+<p xml:id="subtitle911" begin="49076666666t" end="49088333333t" region="region0" style="style0">Sir Razak.</p>
+<p xml:id="subtitle912" begin="49089166666t" end="49116250000t" region="region0" style="style0">We brought the equipment.<br/>We'll see you soon.</p>
+<p xml:id="subtitle913" begin="49140416666t" end="49150416666t" region="region0" style="style0">Nice.</p>
+<p xml:id="subtitle914" begin="49245833333t" end="49257083333t" region="region0" style="style0">Rope secured!</p>
+<p xml:id="subtitle915" begin="49264583333t" end="49296250000t" region="region0" style="style0">Once I attach it to the lift cable,</p>
+<p xml:id="subtitle916" begin="49297083333t" end="49319166666t" region="region0" style="style0">I'll cut it and release the cabin.</p>
+<p xml:id="subtitle917" begin="49326666666t" end="49350416666t" region="region0" style="style0">The balancer will carry the tank upward.</p>
+<p xml:id="subtitle918" begin="49358333333t" end="49371250000t" region="region0" style="style0">What about you?</p>
+<p xml:id="subtitle919" begin="49612083333t" end="49632916666t" region="region0" style="style0">Faster, faster, faster! Go, go, go!</p>
+<p xml:id="subtitle920" begin="49855000000t" end="49866250000t" region="region0" style="style0">Okay, done.</p>
+<p xml:id="subtitle921" begin="50865416666t" end="50880000000t" region="region0" style="style0">Hedgehog! Hedgehog!</p>
+<p xml:id="subtitle922" begin="50880833333t" end="50903750000t" region="region0" style="style0">Fitri, release the water supply now!</p>
+<p xml:id="subtitle923" begin="51311250000t" end="51340833333t" region="region0" style="style0">Water level is rising!<br/>Water level is rising!</p>
+<p xml:id="subtitle924" begin="51700416666t" end="51714583333t" region="region0" style="style0">Lift!</p>
+<p xml:id="subtitle925" begin="52134166666t" end="52150000000t" region="region0" style="style0">PKB, this is Bravo.</p>
+<p xml:id="subtitle926" begin="52156250000t" end="52185833333t" region="region0" style="style0">The fire on the 80th floor<br/>has been extinguished.</p>
+<p xml:id="subtitle927" begin="52207083333t" end="52230000000t" region="region0" style="style0">PKB, this is Alpha-2.</p>
+<p xml:id="subtitle928" begin="52230833333t" end="52259583333t" region="region0" style="style0">The fire on the 79th floor<br/>has been extinguished.</p>
+<p xml:id="subtitle929" begin="52312083333t" end="52331250000t" region="region0" style="style0">Alpha, this is PKB. Come in.</p>
+<p xml:id="subtitle930" begin="52613750000t" end="52627500000t" region="region0" style="style0"><span style="style1">Amir? Jordan?</span></p>
+<p xml:id="subtitle931" begin="52637500000t" end="52647500000t" region="region0" style="style0"><span style="style1">Come in.</span></p>
+<p xml:id="subtitle932" begin="52690833333t" end="52701666666t" region="region0" style="style0">PKB,</p>
+<p xml:id="subtitle933" begin="52709583333t" end="52721250000t" region="region0" style="style0">this is Alpha.</p>
+<p xml:id="subtitle934" begin="52753333333t" end="52765833333t" region="region0" style="style0">We're safe.</p>
+<p xml:id="subtitle935" begin="53949583333t" end="53962083333t" region="region0" style="style0">We are here today,</p>
+<p xml:id="subtitle936" begin="53970000000t" end="54008333333t" region="region0" style="style0">not for medals,</p>
+<p xml:id="subtitle937" begin="54017916666t" end="54052083333t" region="region0" style="style0">but for the dignity of Malaysia.</p>
+<p xml:id="subtitle938" begin="54062916666t" end="54112916666t" region="region0" style="style0">You face danger head-on, without fear,</p>
+<p xml:id="subtitle939" begin="54121250000t" end="54145833333t" region="region0" style="style0">to save lives</p>
+<p xml:id="subtitle940" begin="54154166666t" end="54187083333t" region="region0" style="style0">and give hope to the people.</p>
+<p xml:id="subtitle941" begin="54198333333t" end="54224166666t" region="region0" style="style0">You are the flame of courage,</p>
+<p xml:id="subtitle942" begin="54231666666t" end="54257083333t" region="region0" style="style0">the heartbeat of Malaysia.</p>
+<p xml:id="subtitle943" begin="54264166666t" end="54285000000t" region="region0" style="style0">From the bottom of our hearts,</p>
+<p xml:id="subtitle944" begin="54285833333t" end="54313750000t" region="region0" style="style0">we thank you.</p>
+<p xml:id="subtitle945" begin="54314583333t" end="54335000000t" region="region0" style="style0">-Thank you, sir!<br/>-Congrats.</p>
+<p xml:id="subtitle946" begin="54383750000t" end="54395833333t" region="region0" style="style0">What is this, sir?</p>
+<p xml:id="subtitle947" begin="54396666666t" end="54427083333t" region="region0" style="style0">Amir, a hero like you</p>
+<p xml:id="subtitle948" begin="54427916666t" end="54454583333t" region="region0" style="style0">deserves the highest honor.</p>
+<p xml:id="subtitle949" begin="54455416666t" end="54465833333t" region="region0" style="style0">Thank you</p>
+<p xml:id="subtitle950" begin="54471666666t" end="54512500000t" region="region0" style="style0">for being a symbol of bravery<br/>and the pride of Malaysia.</p>
+<p xml:id="subtitle951" begin="54668333333t" end="54701666666t" region="region0" style="style0">Okay, let's go, let's go!<br/>Show some spirit! Run!</p>
+<p xml:id="subtitle952" begin="54702500000t" end="54725833333t" region="region0" style="style0">-Faster! faster!<br/>-Faster! faster!</p>
+<p xml:id="subtitle953" begin="54726666666t" end="54739166666t" region="region0" style="style0">Go straight!</p>
+<p xml:id="subtitle954" begin="54771666666t" end="54803333333t" region="region0" style="style0">-Go! Go!<br/>-One, two, one, two.</p>
+<p xml:id="subtitle955" begin="54830416666t" end="54844583333t" region="region0" style="style0">Hey, you okay?</p>
+<p xml:id="subtitle956" begin="54852083333t" end="54868750000t" region="region0" style="style0">-Okay.<br/>-They're getting far.</p>
+<p xml:id="subtitle957" begin="54869583333t" end="54884166666t" region="region0" style="style0">Okay. Let's go.</p>
+<p xml:id="subtitle958" begin="54909583333t" end="54977916666t" region="region0" style="style0">One, two, one, two</p>
+<p xml:id="subtitle959" begin="55125416666t" end="55157500000t" region="region0" style="style0">FIRE AND RESCUE STATION<br/>PRECINCT 14, PUTRAJAYA</p>
+<p xml:id="subtitle960" begin="55173750000t" end="55190000000t" region="region0" style="style0"><span style="style1">This is our life.</span></p>
+<p xml:id="subtitle961" begin="55203333333t" end="55235416666t" region="region0" style="style0"><span style="style1">Dedicated to duty wherever we are.</span></p>
+<p xml:id="subtitle962" begin="55293333333t" end="55312916666t" region="region0" style="style0"><span style="style1">No matter what happens,</span></p>
+<p xml:id="subtitle963" begin="55323333333t" end="55365000000t" region="region0" style="style0"><span style="style1">we will always be on the front line</span><br/><span style="style1">and ready to serve.</span></p>
+<p xml:id="subtitle964" begin="55385000000t" end="55395833333t" region="region1" style="style0"><span style="style1">This is…</span></p>
+<p xml:id="subtitle965" begin="55409166666t" end="55427500000t" region="region1" style="style0"><span style="style1">our legacy.</span></p>
+<p xml:id="subtitle966" begin="55522083333t" end="55579166666t" region="region1" style="style0">2015: Mount Kinabalu quake killed 18,<br/>firefighters rescued 130 hikers.</p>
+<p xml:id="subtitle967" begin="55580000000t" end="55637083333t" region="region1" style="style0">2020: Fire controlled for 10 hours at<br/>Port Dickson refinery to avoid explosion.</p>
+<p xml:id="subtitle968" begin="55637916666t" end="55697500000t" region="region1" style="style0">2025: Fire controlled for 7 hours<br/>at Putra Heights explosion, 150 rescued.</p>
+<p xml:id="subtitle969" begin="55698333333t" end="55755416666t" region="region1" style="style0">1993: Firefighters pulled out 48 bodies,<br/>rescued baby in Highland Tower collapse.</p>
+<p xml:id="subtitle970" begin="55756250000t" end="55814166666t" region="region1" style="style0">2022: Firefighters pulled out 31 bodies,<br/>saved 61 in Batang Kali landslide.</p>
+<p xml:id="subtitle971" begin="55815000000t" end="55842083333t" region="region1" style="style0">2019: Kim Kim River pollution<br/>closed schools.</p>
+<p xml:id="subtitle972" begin="55842916666t" end="55871666666t" region="region1" style="style0">HAZMAT cleared waste, saved 6,000.</p>
+<p xml:id="subtitle973" begin="55872500000t" end="55931666666t" region="region1" style="style0">2023: In Turkey's earthquake, Malaysian<br/>firefighters helped and save 12 lives.</p>
+<p xml:id="subtitle974" begin="55932500000t" end="55962916666t" region="region0" style="style0">This film is dedicated to the<br/>Malaysian Fire and Rescue Department.</p>
+<p xml:id="subtitle975" begin="55963750000t" end="55990416666t" region="region0" style="style0">Thank you Red Warriors<br/>for your service and sacrifices made.</p>
+<p xml:id="subtitle976" begin="56212083333t" end="56237916666t" region="region0" style="style0">Firefighters!</p>
+<p xml:id="subtitle977" begin="56238750000t" end="56265416666t" region="region0" style="style0">Where's the voice?</p>
+<p xml:id="subtitle978" begin="56303333333t" end="56338333333t" region="region0" style="style0">The hotter it gets, the more it burns!</p>
+<p xml:id="subtitle979" begin="56355833333t" end="56390416666t" region="region0" style="style0">Keep fighting as long as you can!</p>
+<p xml:id="subtitle980" begin="56403750000t" end="56419166666t" region="region0" style="style0">Come on, Red Warriors!</p>
+<p xml:id="subtitle981" begin="56420000000t" end="56450000000t" region="region0" style="style0">What's tough today is easy tomorrow!</p>
+<p xml:id="subtitle982" begin="56450833333t" end="56490416666t" region="region0" style="style0">Yeah! What's tough today is easy tomorrow!</p>
+<p xml:id="subtitle983" begin="56602916666t" end="56615416666t" region="region0" style="style0">Firefighters!</p>
+<p xml:id="subtitle984" begin="56711250000t" end="56739583333t" region="region0" style="style0"><span style="style1">-Hey, Red Warriors, hey!</span><br/><span style="style1">-Hey, Red Warriors, hey!</span></p>
+<p xml:id="subtitle985" begin="56740416666t" end="56768750000t" region="region0" style="style0"><span style="style1">-Unite your hearts, hey!</span><br/><span style="style1">-Unite your hearts, hey!</span></p>
+<p xml:id="subtitle986" begin="56769583333t" end="56799583333t" region="region0" style="style0"><span style="style1">-Hey, Red Warriors, hey!</span><br/><span style="style1">-Hey, Red Warriors, hey!</span></p>
+<p xml:id="subtitle987" begin="56800416666t" end="56829166666t" region="region0" style="style0"><span style="style1">-Unite your souls, hey!</span><br/><span style="style1">-Unite your souls, hey!</span></p>
+<p xml:id="subtitle988" begin="56830000000t" end="56854166666t" region="region0" style="style0"><span style="style1">-Always ready!</span><br/><span style="style1">-Always ready!</span></p>
+<p xml:id="subtitle989" begin="56855000000t" end="56883333333t" region="region0" style="style0"><span style="style1">-All the time!</span><br/><span style="style1">-All the time!</span></p>
+<p xml:id="subtitle990" begin="56884166666t" end="56912500000t" region="region0" style="style0"><span style="style1">-What's tough today…</span><br/><span style="style1">-What's tough today…</span></p>
+<p xml:id="subtitle991" begin="56913333333t" end="56947083333t" region="region0" style="style0"><span style="style1">-Is easy tomorrow!</span><br/><span style="style1">-Is easy tomorrow!</span></p>
+<p xml:id="subtitle992" begin="56970833333t" end="56987083333t" region="region0" style="style0">Who are we?</p>
+<p xml:id="subtitle993" begin="56997916666t" end="57025416666t" region="region0" style="style0">Red Warriors!</p>
+<p xml:id="subtitle994" begin="57026250000t" end="57059166666t" region="region0" style="style0"><span style="style1">We endure the pain</span></p>
+<p xml:id="subtitle995" begin="57060000000t" end="57092083333t" region="region0" style="style0"><span style="style1">We endure the hardship</span></p>
+<p xml:id="subtitle996" begin="57092916666t" end="57129583333t" region="region0" style="style0"><span style="style1">To become firefighters</span></p>
+<p xml:id="subtitle997" begin="57130416666t" end="57159583333t" region="region0" style="style0"><span style="style1">Who are always ready</span></p>
+<p xml:id="subtitle998" begin="57160416666t" end="57192916666t" region="region0" style="style0"><span style="style1">Under the blue sky</span></p>
+<p xml:id="subtitle999" begin="57193750000t" end="57226666666t" region="region0" style="style0"><span style="style1">With a mother's blessing</span></p>
+<p xml:id="subtitle1000" begin="57227500000t" end="57265833333t" region="region0" style="style0"><span style="style1">My red beret and my soul</span></p>
+<p xml:id="subtitle1001" begin="57266666666t" end="57296250000t" region="region0" style="style0"><span style="style1">Are proof of my deeds</span></p>
+<p xml:id="subtitle1002" begin="57297083333t" end="57332916666t" region="region0" style="style0"><span style="style1">I'll carry this duty to the grave</span></p>
+<p xml:id="subtitle1003" begin="57333750000t" end="57366666666t" region="region0" style="style0"><span style="style1">To be a true human being</span></p>
+<p xml:id="subtitle1004" begin="57367500000t" end="57400833333t" region="region0" style="style0"><span style="style1">It's not easy to be a firefighter</span></p>
+<p xml:id="subtitle1005" begin="57401666666t" end="57432916666t" region="region0" style="style0"><span style="style1">Not easy, but I must try</span></p>
+<p xml:id="subtitle1006" begin="57433750000t" end="57448333333t" region="region0" style="style0"><span style="style1">For the beret I wear</span></p>
+<p xml:id="subtitle1007" begin="57449166666t" end="57465416666t" region="region0" style="style0"><span style="style1">For the uniform I honor</span></p>
+<p xml:id="subtitle1008" begin="57466250000t" end="57503750000t" region="region0" style="style0"><span style="style1">All of it is for my motherland</span></p>
+<p xml:id="subtitle1009" begin="57557916666t" end="57569166666t" region="region0" style="style0">Alpha.</p>
+<p xml:id="subtitle1010" begin="57580416666t" end="57598333333t" region="region0" style="style0">We have a new joiner.</p>
+<p xml:id="subtitle1011" begin="57613750000t" end="57631250000t" region="region0" style="style0">Please introduce yourself.</p>
+<p xml:id="subtitle1012" begin="57632083333t" end="57665833333t" region="region0" style="style0">My name is Muhamad Amir. ID number 14943.</p>
+<p xml:id="subtitle1013" begin="57666666666t" end="57698750000t" region="region0" style="style0">I'm from Ipoh, Perak.<br/>I've been serving for five years.</p>
+<p xml:id="subtitle1014" begin="57722916666t" end="57735416666t" region="region0" style="style0">To join Alpha,</p>
+<p xml:id="subtitle1015" begin="57748333333t" end="57762083333t" region="region0" style="style0">you must be tested.</p>
+<p xml:id="subtitle1016" begin="57778333333t" end="57803333333t" region="region0" style="style0">You'll race against me.</p>
+<p xml:id="subtitle1017" begin="57810416666t" end="57820833333t" region="region0" style="style0">Okay, sir.</p>
+<p xml:id="subtitle1018" begin="58385000000t" end="58423750000t" region="region0" style="style0">-Carry both hoses down.<br/>-Huh?</p>
+<p xml:id="subtitle1019" begin="58424583333t" end="58444583333t" region="region0" style="style0">Loser carries the hoses.</p>
+<p xml:id="subtitle1020" begin="58472916666t" end="58485833333t" region="region0" style="style0">Welcome to Alpha.</p>
+<p xml:id="subtitle1021" begin="58505000000t" end="58515833333t" region="region0" style="style0">Thank you, sir.</p>
+<p xml:id="subtitle1022" begin="58552500000t" end="58570416666t" region="region0" style="style0">THE END</p>
+</div>
+</body>
+</tt>

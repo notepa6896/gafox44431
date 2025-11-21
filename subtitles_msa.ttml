@@ -1,0 +1,1312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt ttp:contentProfiles="http://www.w3.org/ns/ttml/profile/imsc1.1/text" xmlns="http://www.w3.org/ns/ttml" xmlns:nttm="http://www.netflix.com/ns/ttml#metadata" xmlns:tt="http://www.w3.org/ns/ttml" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:xml="http://www.w3.org/XML/1998/namespace" ttp:tickRate="10000000" ttp:timeBase="media" xml:lang="ms">
+<head>
+<metadata nttm:schemaVersion="0" nttm:textType="SUBS" nttm:uuid="7ba5a20b-25e5-4bb7-8961-448f98ee76b0"/>
+<styling>
+<initial tts:backgroundColor="transparent" tts:color="white" tts:displayAlign="after" tts:extent="80.000% 80.000%" tts:opacity="1.000" tts:origin="10.000% 10.000%" tts:showBackground="whenActive" tts:textAlign="center" tts:textOutline="black 0.300rh" tts:writingMode="lrtb"/>
+<style xml:id="style0" tts:fontWeight="normal"/>
+<style xml:id="style1" tts:fontStyle="italic" tts:fontWeight="normal"/>
+</styling>
+<layout>
+<region xml:id="region0" tts:displayAlign="after" tts:extent="80.000% 80.000%" tts:origin="10.000% 10.000%"/>
+<region xml:id="region1" tts:displayAlign="before" tts:extent="80.000% 80.000%" tts:origin="10.000% 10.000%"/>
+</layout>
+</head>
+<body>
+<div>
+<p xml:id="subtitle1" begin="376250000t" end="405416666t" region="region0" style="style0"><span style="style1">MOSAR, dari PGO negeri Sabah.</span></p>
+<p xml:id="subtitle2" begin="406250000t" end="433333333t" region="region0" style="style0"><span style="style1">PGO, MOSAR, teruskan berita.</span></p>
+<p xml:id="subtitle3" begin="437500000t" end="448750000t" region="region0" style="style0"><span style="style1">PGO Negeri.</span></p>
+<p xml:id="subtitle4" begin="449583333t" end="464166666t" region="region0" style="style0"><span style="style1">Terima panggilan kecemasan.</span></p>
+<p xml:id="subtitle5" begin="465000000t" end="492916666t" region="region0" style="style0"><span style="style1">Tiga pendaki hilang</span><br/><span style="style1">di kawasan pergunungan.</span></p>
+<p xml:id="subtitle6" begin="522916666t" end="541666666t" region="region0" style="style0"><span style="style1">Arahan menjalankan operasi mencari</span></p>
+<p xml:id="subtitle7" begin="542500000t" end="557500000t" region="region0" style="style0"><span style="style1">dan menyelamat dengan segera.</span></p>
+<p xml:id="subtitle8" begin="558333333t" end="571250000t" region="region0" style="style0"><span style="style1">Arahan diterima.</span></p>
+<p xml:id="subtitle9" begin="1016666666t" end="1033750000t" region="region0" style="style0"><span style="style1">PKB ini Alpha-1.</span></p>
+<p xml:id="subtitle10" begin="1034583333t" end="1058333333t" region="region0" style="style0"><span style="style1">Kami sudah jumpa</span><br/><span style="style1">beg pendaki-pendaki yang hilang</span></p>
+<p xml:id="subtitle11" begin="1059166666t" end="1069583333t" region="region0" style="style0"><span style="style1">dan kami percaya</span></p>
+<p xml:id="subtitle12" begin="1070416666t" end="1088333333t" region="region0" style="style0"><span style="style1">mereka terperangkap di atas gunung.</span></p>
+<p xml:id="subtitle13" begin="1089166666t" end="1119583333t" region="region0" style="style0"><span style="style1">Minta kebenaran untuk mendaki ke puncak.</span><br/><span style="style1">Tamat.</span></p>
+<p xml:id="subtitle14" begin="1120416666t" end="1140833333t" region="region0" style="style0"><span style="style1">Alpha-1 teruskan pencarian.</span></p>
+<p xml:id="subtitle15" begin="1141666666t" end="1166250000t" region="region0" style="style0"><span style="style1">Lapor situasi dari semasa ke semasa.</span></p>
+<p xml:id="subtitle16" begin="1167083333t" end="1192500000t" region="region0" style="style0"><span style="style1">Arahan diterima PKB. Tamat.</span></p>
+<p xml:id="subtitle17" begin="1236250000t" end="1246250000t" region="region0" style="style0">Ketua.</p>
+<p xml:id="subtitle18" begin="1282916666t" end="1292916666t" region="region0" style="style0">Jom.</p>
+<p xml:id="subtitle19" begin="1371250000t" end="1381250000t" region="region0" style="style0">Tarik nafas, okey?</p>
+<p xml:id="subtitle20" begin="1391250000t" end="1411666666t" region="region0" style="style0"><span style="style1">Unit udara dijangka tiba dalam seminit.</span></p>
+<p xml:id="subtitle21" begin="1412500000t" end="1436666666t" region="region0" style="style0">Alpha-1 terima. Tamat.</p>
+<p xml:id="subtitle22" begin="1437500000t" end="1450833333t" region="region0" style="style0">Amir, bersedia.</p>
+<p xml:id="subtitle23" begin="1604583333t" end="1620000000t" region="region0" style="style0">Alpha, naik sekarang.</p>
+<p xml:id="subtitle24" begin="1620833333t" end="1647500000t" region="region0" style="style0">Sudah sedia? Satu, dua, angkat!</p>
+<p xml:id="subtitle25" begin="1662916666t" end="1681666666t" region="region0" style="style0">Okey, pergi!</p>
+<p xml:id="subtitle26" begin="1908333333t" end="1927916666t" region="region0" style="style0">Seorang tertinggal, tuan!</p>
+<p xml:id="subtitle27" begin="1961666666t" end="1992916666t" region="region0" style="style0">Percubaan terakhir<br/>atau kita terpaksa undur diri.</p>
+<p xml:id="subtitle28" begin="2201666666t" end="2228750000t" region="region0" style="style0">Kru, pastikan keselamatan kabin<br/>dan penumpang.</p>
+<p xml:id="subtitle29" begin="2592916666t" end="2605833333t" region="region1" style="style0">Hei, tunggu sekejap.</p>
+<p xml:id="subtitle30" begin="2645416666t" end="2655833333t" region="region0" style="style0">Kenapa, Amir?</p>
+<p xml:id="subtitle31" begin="2677916666t" end="2688333333t" region="region0" style="style0">Berehat sekejap.</p>
+<p xml:id="subtitle32" begin="2749166666t" end="2762083333t" region="region0" style="style0">Penatlah.</p>
+<p xml:id="subtitle33" begin="2777916666t" end="2790833333t" region="region0" style="style0">Baru sikit.</p>
+<p xml:id="subtitle34" begin="2951250000t" end="2964166666t" region="region0" style="style0">Okey?</p>
+<p xml:id="subtitle35" begin="2965833333t" end="2995416666t" region="region0" style="style0">Dah? Jom.</p>
+<p xml:id="subtitle36" begin="3008750000t" end="3030000000t" region="region0" style="style0">Okey, jom.</p>
+<p xml:id="subtitle37" begin="3406666666t" end="3418333333t" region="region0" style="style0">Landak.</p>
+<p xml:id="subtitle38" begin="3430416666t" end="3440416666t" region="region0" style="style0">Landak.</p>
+<p xml:id="subtitle39" begin="3528750000t" end="3539166666t" region="region0" style="style0">Razak.</p>
+<p xml:id="subtitle40" begin="3550833333t" end="3568750000t" region="region0" style="style0">- Ini jadual bulan depan.<br/>- Ya.</p>
+<p xml:id="subtitle41" begin="3572916666t" end="3582916666t" region="region0" style="style0">Eddy.</p>
+<p xml:id="subtitle42" begin="3595833333t" end="3605416666t" region="region0" style="style0">- Razak.<br/>- Ya.</p>
+<p xml:id="subtitle43" begin="3606250000t" end="3630000000t" region="region0" style="style0">Saya nak awak uruskan kursus latihan bomba</p>
+<p xml:id="subtitle44" begin="3630833333t" end="3655000000t" region="region0" style="style0">- untuk orang awam pada bulan ini.<br/>- Baik, tuan.</p>
+<p xml:id="subtitle45" begin="3655833333t" end="3677500000t" region="region0" style="style0">Eddy awak uruskan demonstrasi</p>
+<p xml:id="subtitle46" begin="3678333333t" end="3700000000t" region="region0" style="style0">- untuk budak sekolah rendah.<br/>- Baik, tuan.</p>
+<p xml:id="subtitle47" begin="3705833333t" end="3714166666t" region="region0" style="style0">Eddy.</p>
+<p xml:id="subtitle48" begin="3715000000t" end="3740000000t" region="region0" style="style0">Ada anggota baru dipindahkan ke sini.</p>
+<p xml:id="subtitle49" begin="3746666666t" end="3770833333t" region="region0" style="style0">Dia akan sertai Unit Alpha.</p>
+<p xml:id="subtitle50" begin="3771666666t" end="3805416666t" region="region0" style="style0">Jadi perkenalkan dia<br/>kepada anggota-anggota lain.</p>
+<p xml:id="subtitle51" begin="3806250000t" end="3817083333t" region="region0" style="style0">Baik, tuan.</p>
+<p xml:id="subtitle52" begin="3817916666t" end="3844583333t" region="region0" style="style0">Bagaimana?<br/>Awak sudah buat keputusan atau belum?</p>
+<p xml:id="subtitle53" begin="3863750000t" end="3874166666t" region="region0" style="style0">Belum lagi, tuan.</p>
+<p xml:id="subtitle54" begin="3875000000t" end="3898333333t" region="region0" style="style0">Jangan tunggu terlalu lama, Eddy.</p>
+<p xml:id="subtitle55" begin="3899166666t" end="3930000000t" region="region0" style="style0">Mereka memang perlukan awak<br/>di bahagian selatan.</p>
+<p xml:id="subtitle56" begin="3930833333t" end="3944166666t" region="region0" style="style0">Lagipun, awak memang layak</p>
+<p xml:id="subtitle57" begin="3945000000t" end="3955833333t" region="region0" style="style0">dinaikkan pangkat.</p>
+<p xml:id="subtitle58" begin="3957500000t" end="3973750000t" region="region0" style="style0">Susah sangat mahu buat keputusan?</p>
+<p xml:id="subtitle59" begin="3982500000t" end="3991250000t" region="region0" style="style0">Ya.</p>
+<p xml:id="subtitle60" begin="4000000000t" end="4018750000t" region="region0" style="style0">Aku tahu, Eddy. Aku faham.</p>
+<p xml:id="subtitle61" begin="4019583333t" end="4031250000t" region="region0" style="style0">Kau susah nak pergi.</p>
+<p xml:id="subtitle62" begin="4032083333t" end="4047916666t" region="region0" style="style0">Kau sudah mesra dengan kami.</p>
+<p xml:id="subtitle63" begin="4048750000t" end="4078333333t" region="region0" style="style0">Sebab itu susah<br/>aku mahu tinggalkan kamu semua.</p>
+<p xml:id="subtitle64" begin="4093333333t" end="4112083333t" region="region0" style="style0">Jadi, siapa akan ganti tempat kau?</p>
+<p xml:id="subtitle65" begin="4112916666t" end="4130416666t" region="region0" style="style0">- Amir.<br/>- Amir?</p>
+<p xml:id="subtitle66" begin="4141250000t" end="4151666666t" region="region0" style="style0">Dia sudah tahu?</p>
+<p xml:id="subtitle67" begin="4164583333t" end="4173750000t" region="region0" style="style0">Belum lagi.</p>
+<p xml:id="subtitle68" begin="4190000000t" end="4205416666t" region="region0" style="style0">Kenapa kau tersengih-sengih?</p>
+<p xml:id="subtitle69" begin="4206250000t" end="4218333333t" region="region0" style="style0">Kau mahu cakap sesuatu?</p>
+<p xml:id="subtitle70" begin="4227083333t" end="4274583333t" region="region0" style="style0">Daripada pemerhatian aku,<br/>Amir ada potensi.</p>
+<p xml:id="subtitle71" begin="4275416666t" end="4296666666t" region="region0" style="style0">Tapi dia belum matang lagi, bukan?</p>
+<p xml:id="subtitle72" begin="4304583333t" end="4316250000t" region="region0" style="style0">Eddy, tolonglah.</p>
+<p xml:id="subtitle73" begin="4317083333t" end="4347916666t" region="region0" style="style0">Matang? Kita pun lambat matang.</p>
+<p xml:id="subtitle74" begin="4352083333t" end="4379166666t" region="region0" style="style0">Kau sudah lupa bagaimana<br/>keadaan kita berdua dulu?</p>
+<p xml:id="subtitle75" begin="4384583333t" end="4407083333t" region="region0" style="style0">Tapi kita belajar daripada pengalaman.</p>
+<p xml:id="subtitle76" begin="4407916666t" end="4420000000t" region="region0" style="style0">Jadi beri dia peluang.</p>
+<p xml:id="subtitle77" begin="4420833333t" end="4437500000t" region="region0" style="style0">Biar dia pikul tanggungjawab ini.</p>
+<p xml:id="subtitle78" begin="4444583333t" end="4460416666t" region="region0" style="style0">Kita akan lihat hasilnya nanti.</p>
+<p xml:id="subtitle79" begin="4461250000t" end="4476250000t" region="region0" style="style0">Okey? Baiklah.</p>
+<p xml:id="subtitle80" begin="4528750000t" end="4540833333t" region="region0" style="style0">Alpha!</p>
+<p xml:id="subtitle81" begin="4552083333t" end="4585833333t" region="region0" style="style0">Ada orang baru<br/>yang mahu sertai pasukan kita.</p>
+<p xml:id="subtitle82" begin="4598750000t" end="4615833333t" region="region0" style="style0">Sila kenalkan diri awak.</p>
+<p xml:id="subtitle83" begin="4621250000t" end="4631250000t" region="region0" style="style0">Baik, encik.</p>
+<p xml:id="subtitle84" begin="4640416666t" end="4652500000t" region="region0" style="style0">Apa khabar, semua?</p>
+<p xml:id="subtitle85" begin="4653333333t" end="4662916666t" region="region0" style="style0">Saya Jordan Chan.</p>
+<p xml:id="subtitle86" begin="4663750000t" end="4676666666t" region="region0" style="style0">Berumur 34 tahun.</p>
+<p xml:id="subtitle87" begin="4677500000t" end="4695000000t" region="region0" style="style0">Berasal dari Tuaran, Sabah.</p>
+<p xml:id="subtitle88" begin="4695833333t" end="4720416666t" region="region0" style="style0">Nombor badan 20262.</p>
+<p xml:id="subtitle89" begin="4721250000t" end="4738750000t" region="region0" style="style0">Saya berkhidmat selama lima tahun.</p>
+<p xml:id="subtitle90" begin="4739583333t" end="4755833333t" region="region0" style="style0">Dalam banyak-banyak unit</p>
+<p xml:id="subtitle91" begin="4763750000t" end="4779166666t" region="region0" style="style0">kenapa awak pilih Storm?</p>
+<p xml:id="subtitle92" begin="4780000000t" end="4796250000t" region="region0" style="style0">Saya pernah dengar Unit Storm</p>
+<p xml:id="subtitle93" begin="4797083333t" end="4812083333t" region="region0" style="style0">adalah yang terbaik</p>
+<p xml:id="subtitle94" begin="4812916666t" end="4833333333t" region="region0" style="style0">dan bukan semua orang layak masuk.</p>
+<p xml:id="subtitle95" begin="4834166666t" end="4852916666t" region="region0" style="style0">Kenapa kau rasa kau layak?</p>
+<p xml:id="subtitle96" begin="4853750000t" end="4869583333t" region="region0" style="style0">Kalau saya tak layak</p>
+<p xml:id="subtitle97" begin="4870416666t" end="4889583333t" region="region0" style="style0">bagaimana saya boleh berdiri di sini?</p>
+<p xml:id="subtitle98" begin="4923333333t" end="4934583333t" region="region0" style="style0">Tapi Jordan,</p>
+<p xml:id="subtitle99" begin="4941250000t" end="4959583333t" region="region0" style="style0">untuk masuk Alpha</p>
+<p xml:id="subtitle100" begin="4979166666t" end="5001250000t" region="region0" style="style0">- awak perlu diuji.<br/>- Baik, encik.</p>
+<p xml:id="subtitle101" begin="5002083333t" end="5023750000t" region="region0" style="style0">Awak akan berlumba dengan Amir.</p>
+<p xml:id="subtitle102" begin="5403750000t" end="5422916666t" region="region0" style="style0">Ayuh!</p>
+<p xml:id="subtitle103" begin="5805000000t" end="5815000000t" region="region0" style="style0">Amir.</p>
+<p xml:id="subtitle104" begin="5832500000t" end="5843750000t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle105" begin="5874166666t" end="5887500000t" region="region0" style="style0">Bawa turun hos.</p>
+<p xml:id="subtitle106" begin="5890833333t" end="5902916666t" region="region0" style="style0">Saya?</p>
+<p xml:id="subtitle107" begin="5910000000t" end="5922083333t" region="region0" style="style0">Ahmad Syafiq bin Zubir.</p>
+<p xml:id="subtitle108" begin="5922916666t" end="5943333333t" region="region0" style="style0">- Syafiq.<br/>- Berasal dari Terengganu.</p>
+<p xml:id="subtitle109" begin="5944166666t" end="5954583333t" region="region0" style="style0">- Sanjay.<br/>- Sanjay.</p>
+<p xml:id="subtitle110" begin="5955416666t" end="5967083333t" region="region0" style="style0">- Saya Hisham.<br/>- Hisham.</p>
+<p xml:id="subtitle111" begin="5967916666t" end="5979583333t" region="region0" style="style0">Saya kumpulan Charlie.</p>
+<p xml:id="subtitle112" begin="5980416666t" end="5988750000t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle113" begin="6009166666t" end="6031666666t" region="region0" style="style0">- Eddy.<br/>- Kita panggil Eddy, Ketua.</p>
+<p xml:id="subtitle114" begin="6036250000t" end="6049166666t" region="region0" style="style0">Ketua.</p>
+<p xml:id="subtitle115" begin="6060416666t" end="6075000000t" region="region0" style="style0">Apa awak buat hujung minggu?</p>
+<p xml:id="subtitle116" begin="6082500000t" end="6093750000t" region="region0" style="style0">Kenapa, Ketua?</p>
+<p xml:id="subtitle117" begin="6525416666t" end="6538750000t" region="region0" style="style0">- Mantap!<br/>- Bagus!</p>
+<p xml:id="subtitle118" begin="6539583333t" end="6552916666t" region="region0" style="style0">Syabas!</p>
+<p xml:id="subtitle119" begin="6556666666t" end="6568333333t" region="region0" style="style0">Hebatlah, Ketua.</p>
+<p xml:id="subtitle120" begin="6582916666t" end="6611250000t" region="region0" style="style0">Kakak dapat jumpa Abang Eddy<br/>seminggu sekali.</p>
+<p xml:id="subtitle121" begin="6612083333t" end="6626666666t" region="region0" style="style0">Tapi kakak tak kisah?</p>
+<p xml:id="subtitle122" begin="6627500000t" end="6650000000t" region="region0" style="style0">Tak rindu?</p>
+<p xml:id="subtitle123" begin="6650833333t" end="6662083333t" region="region0" style="style0">Okeylah.</p>
+<p xml:id="subtitle124" begin="6662916666t" end="6678750000t" region="region0" style="style0">Ini memang kerjaya dia.</p>
+<p xml:id="subtitle125" begin="6679583333t" end="6711250000t" region="region0" style="style0">Tapi apabila jadi isteri penjawat awam</p>
+<p xml:id="subtitle126" begin="6712083333t" end="6731666666t" region="region0" style="style0">kita perlu terima apa saja yang terjadi.</p>
+<p xml:id="subtitle127" begin="6732500000t" end="6750416666t" region="region0" style="style0">Mental pun perlu kuat.</p>
+<p xml:id="subtitle128" begin="6760833333t" end="6784166666t" region="region0" style="style0">Tiba-tiba rasa takut,<br/>tapi itu memang betul.</p>
+<p xml:id="subtitle129" begin="6785000000t" end="6800833333t" region="region0" style="style0">Kenapa tak pindah ke KL?</p>
+<p xml:id="subtitle130" begin="6801666666t" end="6811250000t" region="region0" style="style0">Ya.</p>
+<p xml:id="subtitle131" begin="6815000000t" end="6826250000t" region="region0" style="style0">Itulah.</p>
+<p xml:id="subtitle132" begin="6827083333t" end="6875000000t" region="region0" style="style0">Kakak sangat berharap<br/>Abang Eddy dipindahkan.</p>
+<p xml:id="subtitle133" begin="6875833333t" end="6890416666t" region="region0" style="style0">Baru dia dekat dengan kakak.</p>
+<p xml:id="subtitle134" begin="6892916666t" end="6907500000t" region="region0" style="style0">- Betul.<br/>- Betul.</p>
+<p xml:id="subtitle135" begin="6942500000t" end="6957083333t" region="region0" style="style0">Okey.</p>
+<p xml:id="subtitle136" begin="6992916666t" end="7015833333t" region="region0" style="style0">Selepas tukar kepada set alur seramik</p>
+<p xml:id="subtitle137" begin="7016666666t" end="7032916666t" region="region0" style="style0">kita boleh berlumba sekali lagi.</p>
+<p xml:id="subtitle138" begin="7040416666t" end="7080833333t" region="region0" style="style0">Kadang-kadang<br/>set alur seramik itu tak penting</p>
+<p xml:id="subtitle139" begin="7087916666t" end="7109583333t" region="region0" style="style0">Tapi kemahiran yang penting.</p>
+<p xml:id="subtitle140" begin="7120416666t" end="7138750000t" region="region0" style="style0">Kau puji diri sendiri?</p>
+<p xml:id="subtitle141" begin="7163750000t" end="7177083333t" region="region0" style="style0">- Amir.<br/>- Ya.</p>
+<p xml:id="subtitle142" begin="7180416666t" end="7192916666t" region="region0" style="style0">Aku dinaikkan pangkat.</p>
+<p xml:id="subtitle143" begin="7213750000t" end="7228750000t" region="region0" style="style0">Alhamdulillah.</p>
+<p xml:id="subtitle144" begin="7229583333t" end="7241250000t" region="region0" style="style0">Tahniah, Eddy.</p>
+<p xml:id="subtitle145" begin="7266666666t" end="7278333333t" region="region0" style="style0">Pangkat apa?</p>
+<p xml:id="subtitle146" begin="7279166666t" end="7307916666t" region="region0" style="style0">Pegawai Tinggi Bomba Bahagian Selatan.</p>
+<p xml:id="subtitle147" begin="7325000000t" end="7338750000t" region="region0" style="style0">Bahagian Selatan?</p>
+<p xml:id="subtitle148" begin="7343333333t" end="7360000000t" region="region0" style="style0">Mereka nak aku pimpin pasukan.</p>
+<p xml:id="subtitle149" begin="7360833333t" end="7375416666t" region="region0" style="style0">Bagaimana dengan balai kita?</p>
+<p xml:id="subtitle150" begin="7376250000t" end="7402083333t" region="region0" style="style0">Kau akan pimpin balai kita.</p>
+<p xml:id="subtitle151" begin="7420833333t" end="7432916666t" region="region0" style="style0">Mana boleh.</p>
+<p xml:id="subtitle152" begin="7437083333t" end="7448333333t" region="region0" style="style0">Aku akan ikut kau.</p>
+<p xml:id="subtitle153" begin="7457500000t" end="7476666666t" region="region0" style="style0">Sampai bila nak bekerja di bawah aku?</p>
+<p xml:id="subtitle154" begin="7477500000t" end="7493750000t" region="region0" style="style0">Kau boleh, Amir.</p>
+<p xml:id="subtitle155" begin="7503750000t" end="7517916666t" region="region0" style="style0">Cuba kau lihat mereka.</p>
+<p xml:id="subtitle156" begin="7557500000t" end="7583750000t" region="region0" style="style0">Mereka perlukan seorang ketua.</p>
+<p xml:id="subtitle157" begin="7594583333t" end="7610000000t" region="region0" style="style0">Kau buktikan kepada mereka</p>
+<p xml:id="subtitle158" begin="7610833333t" end="7637083333t" region="region0" style="style0">yang kau bukan anggota bomba<br/>yang calang-calang.</p>
+<p xml:id="subtitle159" begin="7656250000t" end="7682916666t" region="region0" style="style0">Kau buktikan kepada arwah ayah kau.</p>
+<p xml:id="subtitle160" begin="7725000000t" end="7758333333t" region="region0" style="style0">Kau buktikan kepada diri sendiri.</p>
+<p xml:id="subtitle161" begin="7998750000t" end="8020000000t" region="region0" style="style0">- Hai!<br/>- Hai!</p>
+<p xml:id="subtitle162" begin="8036666666t" end="8057916666t" region="region0" style="style0">Jordan, pakai penuh baju kalis api.</p>
+<p xml:id="subtitle163" begin="8065833333t" end="8077083333t" region="region0" style="style0">Saya?</p>
+<p xml:id="subtitle164" begin="8089583333t" end="8098750000t" region="region0" style="style0">Baiklah, adik-adik.</p>
+<p xml:id="subtitle165" begin="8099583333t" end="8120833333t" region="region0" style="style0">Ini pakaian penuh anggota bomba</p>
+<p xml:id="subtitle166" begin="8121666666t" end="8133750000t" region="region0" style="style0">apabila nak padamkan api.</p>
+<p xml:id="subtitle167" begin="8134583333t" end="8159166666t" region="region0" style="style0">Ini dipanggil PPE.</p>
+<p xml:id="subtitle168" begin="8160000000t" end="8183333333t" region="region0" style="style0">Kelengkapan perlindungan diri.</p>
+<p xml:id="subtitle169" begin="8184166666t" end="8198333333t" region="region0" style="style0">Berapa berat semua itu?</p>
+<p xml:id="subtitle170" begin="8199166666t" end="8216666666t" region="region0" style="style0">Lebih kurang 25 kilogram.</p>
+<p xml:id="subtitle171" begin="8217500000t" end="8239583333t" region="region0" style="style0">Tapi tak termasuk dengan alatan lain.</p>
+<p xml:id="subtitle172" begin="8247916666t" end="8282500000t" region="region0" style="style0">Jadi pegawai bomba perlulah kuat, bukan?</p>
+<p xml:id="subtitle173" begin="8283333333t" end="8295000000t" region="region0" style="style0">Betul.</p>
+<p xml:id="subtitle174" begin="8295833333t" end="8307500000t" region="region0" style="style0">Apabila bomba masuk</p>
+<p xml:id="subtitle175" begin="8308333333t" end="8323333333t" region="region0" style="style0">ke dalam bangunan yang terbakar</p>
+<p xml:id="subtitle176" begin="8324166666t" end="8344583333t" region="region0" style="style0">dengan pakaian ini serta topeng muka</p>
+<p xml:id="subtitle177" begin="8345416666t" end="8365000000t" region="region0" style="style0">penglihatan kami memang sangat terhad.</p>
+<p xml:id="subtitle178" begin="8372916666t" end="8387083333t" region="region0" style="style0">Ada soalan lagi?</p>
+<p xml:id="subtitle179" begin="8391250000t" end="8403333333t" region="region0" style="style0">Tiada.</p>
+<p xml:id="subtitle180" begin="8430000000t" end="8438333333t" region="region0" style="style0">Hati-hati.</p>
+<p xml:id="subtitle181" begin="8460000000t" end="8475000000t" region="region0" style="style0">Atas ini ada alat pemotong.</p>
+<p xml:id="subtitle182" begin="8475833333t" end="8491666666t" region="region0" style="style0">Untuk pengetahuan adik-adik,</p>
+<p xml:id="subtitle183" begin="8492500000t" end="8507916666t" region="region0" style="style0">ini dipanggil kabin anggota.</p>
+<p xml:id="subtitle184" begin="8508750000t" end="8536666666t" region="region0" style="style0">Saya perlu pastikan<br/>tekanan semua pam okey.</p>
+<p xml:id="subtitle185" begin="8542500000t" end="8567916666t" region="region0" style="style0">Bila letak kena kuat macam begini.</p>
+<p xml:id="subtitle186" begin="8593750000t" end="8606666666t" region="region0" style="style0">Senyum, nak ambil gambar.</p>
+<p xml:id="subtitle187" begin="8607500000t" end="8616666666t" region="region0" style="style0">Senyum.</p>
+<p xml:id="subtitle188" begin="8617500000t" end="8640416666t" region="region0" style="style0">Sekarang mari lihat cara padamkan api</p>
+<p xml:id="subtitle189" begin="8641250000t" end="8662500000t" region="region0" style="style0">menggunakan hos dan penyembur.</p>
+<p xml:id="subtitle190" begin="8676666666t" end="8694583333t" region="region0" style="style0">Penyembur ini ada mod perisai air.</p>
+<p xml:id="subtitle191" begin="8696666666t" end="8726250000t" region="region0" style="style0">Mod perisai air ini<br/>yang boleh lindungi kita</p>
+<p xml:id="subtitle192" begin="8727083333t" end="8740416666t" region="region0" style="style0">daripada api.</p>
+<p xml:id="subtitle193" begin="8741250000t" end="8765833333t" region="region0" style="style0">Jadi kita semua selamat.</p>
+<p xml:id="subtitle194" begin="8766666666t" end="8781250000t" region="region0" style="style0">- Wah.<br/>- Wah.</p>
+<p xml:id="subtitle195" begin="8873333333t" end="8885833333t" region="region0" style="style0">Dua langkah ke depan.</p>
+<p xml:id="subtitle196" begin="8886666666t" end="8897500000t" region="region0" style="style0">Satu, dua.</p>
+<p xml:id="subtitle197" begin="8898333333t" end="8908750000t" region="region0" style="style0">- Di sini?<br/>- Ke depan.</p>
+<p xml:id="subtitle198" begin="8909583333t" end="8918333333t" region="region0" style="style0">Okey.</p>
+<p xml:id="subtitle199" begin="8919166666t" end="8929583333t" region="region0" style="style0">Sedia?</p>
+<p xml:id="subtitle200" begin="8933750000t" end="8944166666t" region="region0" style="style0">- Ya.<br/>- Okey.</p>
+<p xml:id="subtitle201" begin="8984583333t" end="9013750000t" region="region0" style="style0">- Ke dalam lagi.<br/>- Baik.</p>
+<p xml:id="subtitle202" begin="9041666666t" end="9050833333t" region="region0" style="style0">Okey?</p>
+<p xml:id="subtitle203" begin="9085833333t" end="9104583333t" region="region0" style="style0">Kita bergerak dalam lima minit.</p>
+<p xml:id="subtitle204" begin="9105416666t" end="9115833333t" region="region0" style="style0">Okey, bos.</p>
+<p xml:id="subtitle205" begin="9116666666t" end="9144166666t" region="region0" style="style0">- Assalamualaikum.<br/>- Waalaikumsalam.</p>
+<p xml:id="subtitle206" begin="9176250000t" end="9195000000t" region="region0" style="style0">- Hai, cikgu.<br/>- Mustika.</p>
+<p xml:id="subtitle207" begin="9199166666t" end="9210000000t" region="region0" style="style0">Amir.</p>
+<p xml:id="subtitle208" begin="9214166666t" end="9229166666t" region="region0" style="style0">Terima kasih kerana sudi datang</p>
+<p xml:id="subtitle209" begin="9230000000t" end="9247916666t" region="region0" style="style0">dan beri inspirasi kepada mereka.</p>
+<p xml:id="subtitle210" begin="9248750000t" end="9267916666t" region="region0" style="style0">Saya lihat mereka amat teruja hari ini.</p>
+<p xml:id="subtitle211" begin="9272500000t" end="9290833333t" region="region0" style="style0">Ya, saya pun teruja.</p>
+<p xml:id="subtitle212" begin="9312916666t" end="9325833333t" region="region0" style="style0">Tidak, maksud saya…</p>
+<p xml:id="subtitle213" begin="9326666666t" end="9346666666t" region="region0" style="style0">Saya juga teruja mahu ajar budak-budak ini</p>
+<p xml:id="subtitle214" begin="9347500000t" end="9364166666t" region="region0" style="style0">tentang kerja bomba…</p>
+<p xml:id="subtitle215" begin="9372500000t" end="9382916666t" region="region0" style="style0">Kerja amal.</p>
+<p xml:id="subtitle216" begin="9383750000t" end="9405416666t" region="region0" style="style0">- Ya.<br/>- Itu kerja yang murni.</p>
+<p xml:id="subtitle217" begin="9412916666t" end="9425833333t" region="region0" style="style0">Terima kasih.</p>
+<p xml:id="subtitle218" begin="9428750000t" end="9442083333t" region="region0" style="style0">Sama seperti cikgu juga.</p>
+<p xml:id="subtitle219" begin="9447916666t" end="9460416666t" region="region0" style="style0">Betul.</p>
+<p xml:id="subtitle220" begin="9472083333t" end="9523750000t" region="region0" style="style0">Jadi, boleh saya pandu jentera ini?</p>
+<p xml:id="subtitle221" begin="9543750000t" end="9562083333t" region="region0" style="style0">Orang awam tak boleh pandu.</p>
+<p xml:id="subtitle222" begin="9562916666t" end="9572916666t" region="region0" style="style0">Tapi kalau cikgu nak</p>
+<p xml:id="subtitle223" begin="9573750000t" end="9593750000t" region="region0" style="style0">saya pandu dan cikgu duduk di sebelah.</p>
+<p xml:id="subtitle224" begin="9594583333t" end="9605000000t" region="region0" style="style0">Bila-bila saja.</p>
+<p xml:id="subtitle225" begin="9605833333t" end="9621250000t" region="region0" style="style0">- Bila-bila saja?<br/>- Ya.</p>
+<p xml:id="subtitle226" begin="9625833333t" end="9637083333t" region="region0" style="style0">Sekarang boleh?</p>
+<p xml:id="subtitle227" begin="9643750000t" end="9655000000t" region="region0" style="style0">Sekarang?</p>
+<p xml:id="subtitle228" begin="9693333333t" end="9705000000t" region="region0" style="style0">- Cikgu Mustika.<br/>- Ya.</p>
+<p xml:id="subtitle229" begin="9705833333t" end="9722083333t" region="region0" style="style0">Boleh saya ambil gambar kamu?</p>
+<p xml:id="subtitle230" begin="9727083333t" end="9749583333t" region="region0" style="style0">- Kami berdua?<br/>- Yalah, untuk kenangan.</p>
+<p xml:id="subtitle231" begin="9757500000t" end="9768333333t" region="region0" style="style0">Boleh?</p>
+<p xml:id="subtitle232" begin="9771250000t" end="9781250000t" region="region0" style="style0">Boleh.</p>
+<p xml:id="subtitle233" begin="9782083333t" end="9800833333t" region="region0" style="style0">Baiklah, bukan selalu.</p>
+<p xml:id="subtitle234" begin="9801666666t" end="9815000000t" region="region0" style="style0">Takkanlah mereka saja?</p>
+<p xml:id="subtitle235" begin="9815833333t" end="9830416666t" region="region0" style="style0">Kami pun nak.</p>
+<p xml:id="subtitle236" begin="9837083333t" end="9850833333t" region="region0" style="style0">Boleh, Cikgu Mustika?</p>
+<p xml:id="subtitle237" begin="9851666666t" end="9861666666t" region="region0" style="style0">Boleh.</p>
+<p xml:id="subtitle238" begin="9862500000t" end="9873333333t" region="region0" style="style0">Kamu pun nak juga?</p>
+<p xml:id="subtitle239" begin="9874166666t" end="9887500000t" region="region0" style="style0">- Ya.<br/>- Tentulah.</p>
+<p xml:id="subtitle240" begin="9888333333t" end="9917083333t" region="region0" style="style0">Okey, satu, dua, tiga.</p>
+<p xml:id="subtitle241" begin="9928333333t" end="9947916666t" region="region0" style="style0">Selamat jalan.</p>
+<p xml:id="subtitle242" begin="9948750000t" end="9980000000t" region="region0" style="style0">- Terima kasih, abang bomba.<br/>- Terima kasih.</p>
+<p xml:id="subtitle243" begin="10018750000t" end="10031250000t" region="region0" style="style0">Mari pulang.</p>
+<p xml:id="subtitle244" begin="10171666666t" end="10199166666t" region="region0" style="style0">Memandangkan ramai pemain industri</p>
+<p xml:id="subtitle245" begin="10200000000t" end="10227500000t" region="region0" style="style0">telah menggunakan gas nitrogen</p>
+<p xml:id="subtitle246" begin="10228333333t" end="10250000000t" region="region0" style="style0">kes kemalangan berkenaan dengan gas ini</p>
+<p xml:id="subtitle247" begin="10250833333t" end="10264166666t" region="region0" style="style0">semakin meningkat.</p>
+<p xml:id="subtitle248" begin="10265416666t" end="10282916666t" region="region0" style="style0">Ada sesiapa boleh beritahu</p>
+<p xml:id="subtitle249" begin="10283750000t" end="10307500000t" region="region0" style="style0">dengan terperinci tentang gas nitrogen?</p>
+<p xml:id="subtitle250" begin="10321250000t" end="10351666666t" region="region0" style="style0">Disebabkan nitrogen juga<br/>gas yang tak berbau</p>
+<p xml:id="subtitle251" begin="10352500000t" end="10362916666t" region="region0" style="style0">dan tak berasa</p>
+<p xml:id="subtitle252" begin="10363750000t" end="10385000000t" region="region0" style="style0">jadi jika berlaku kebocoran</p>
+<p xml:id="subtitle253" begin="10385833333t" end="10403750000t" region="region0" style="style0">terutamanya dalam ruang terkurung</p>
+<p xml:id="subtitle254" begin="10404583333t" end="10422916666t" region="region0" style="style0">nitrogen boleh jadi sangat berbahaya</p>
+<p xml:id="subtitle255" begin="10423750000t" end="10450000000t" region="region0" style="style0">kerana gas itu boleh<br/>menggantikan oksigen di udara</p>
+<p xml:id="subtitle256" begin="10450833333t" end="10474583333t" region="region0" style="style0">dan menyebabkan sesak nafas.</p>
+<p xml:id="subtitle257" begin="10482500000t" end="10495000000t" region="region0" style="style0">Mengagumkan.</p>
+<p xml:id="subtitle258" begin="10500000000t" end="10549166666t" region="region0" style="style0">Okey, kita teruskan<br/>dengan video seterusnya.</p>
+<p xml:id="subtitle259" begin="10582916666t" end="10595000000t" region="region0" style="style0">Buat tinjauan.</p>
+<p xml:id="subtitle260" begin="10612500000t" end="10623750000t" region="region0" style="style0">Stabilkannya.</p>
+<p xml:id="subtitle261" begin="10645833333t" end="10654166666t" region="region0" style="style0">Angkat.</p>
+<p xml:id="subtitle262" begin="10735416666t" end="10747500000t" region="region0" style="style0">Pecahkan cermin.</p>
+<p xml:id="subtitle263" begin="10758333333t" end="10766666666t" region="region0" style="style0">Selamat.</p>
+<p xml:id="subtitle264" begin="10767500000t" end="10783333333t" region="region0" style="style0">Cik, bernafas seperti biasa.</p>
+<p xml:id="subtitle265" begin="10786666666t" end="10798333333t" region="region0" style="style0">Siap perubatan.</p>
+<p xml:id="subtitle266" begin="10799166666t" end="10809583333t" region="region0" style="style0">Pecahkan cermin.</p>
+<p xml:id="subtitle267" begin="10883750000t" end="10898750000t" region="region0" style="style0">Mantap!</p>
+<p xml:id="subtitle268" begin="10928333333t" end="10944166666t" region="region0" style="style0">Pemotong masuk.</p>
+<p xml:id="subtitle269" begin="10982500000t" end="11001250000t" region="region0" style="style0">Jordan potong atas dulu.</p>
+<p xml:id="subtitle270" begin="11002083333t" end="11011666666t" region="region0" style="style0">Aku dah mulakan.</p>
+<p xml:id="subtitle271" begin="11012500000t" end="11020833333t" region="region0" style="style0">Ini lagi cepat.</p>
+<p xml:id="subtitle272" begin="11021666666t" end="11033333333t" region="region0" style="style0">Dengar arahan, Jordan.</p>
+<p xml:id="subtitle273" begin="11112916666t" end="11122500000t" region="region0" style="style0">Sepak!</p>
+<p xml:id="subtitle274" begin="11126250000t" end="11137083333t" region="region0" style="style0">Gol!</p>
+<p xml:id="subtitle275" begin="11189166666t" end="11207500000t" region="region0" style="style0">Kenapa kau tak dengar arahan?</p>
+<p xml:id="subtitle276" begin="11208333333t" end="11221250000t" region="region0" style="style0">Sebab dari dulu lagi</p>
+<p xml:id="subtitle277" begin="11222083333t" end="11247083333t" region="region0" style="style0">saya sudah biasa potong dari bawah.</p>
+<p xml:id="subtitle278" begin="11247916666t" end="11264583333t" region="region0" style="style0">Potong dari atas ataupun bawah.</p>
+<p xml:id="subtitle279" begin="11265416666t" end="11275000000t" region="region0" style="style0">Bukankah sama saja?</p>
+<p xml:id="subtitle280" begin="11275833333t" end="11296666666t" region="region0" style="style0">Prosedur di sini mula dari atas.</p>
+<p xml:id="subtitle281" begin="11312083333t" end="11328333333t" region="region0" style="style0">Kamu tahu apa yang ada di tengah?</p>
+<p xml:id="subtitle282" begin="11353750000t" end="11363750000t" region="region0" style="style0">Ego.</p>
+<p xml:id="subtitle283" begin="11373750000t" end="11397916666t" region="region0" style="style0">Kamu berdua sendiri<br/>perlu selesaikan hal itu.</p>
+<p xml:id="subtitle284" begin="11516666666t" end="11527916666t" region="region0" style="style0">Dengar sini, semua.</p>
+<p xml:id="subtitle285" begin="11532500000t" end="11557083333t" region="region0" style="style0">Saya mahu buat satu pengumuman di sini.</p>
+<p xml:id="subtitle286" begin="11563750000t" end="11573750000t" region="region0" style="style0">Yang pertama,</p>
+<p xml:id="subtitle287" begin="11588750000t" end="11607500000t" region="region0" style="style0">saya telah dinaikkan pangkat.</p>
+<p xml:id="subtitle288" begin="11665000000t" end="11694583333t" region="region0" style="style0">Saya akan dipindahkan ke bahagian selatan.</p>
+<p xml:id="subtitle289" begin="11719166666t" end="11728750000t" region="region0" style="style0">Tak apa, Ketua.</p>
+<p xml:id="subtitle290" begin="11729583333t" end="11765416666t" region="region0" style="style0">Apa-apa pun, semoga maju dan jaya.</p>
+<p xml:id="subtitle291" begin="11766250000t" end="11776250000t" region="region0" style="style0">Terima kasih.</p>
+<p xml:id="subtitle292" begin="11785000000t" end="11809166666t" region="region0" style="style0">Bila Ketua akan dipindahkan ke sana?</p>
+<p xml:id="subtitle293" begin="11812916666t" end="11825833333t" region="region0" style="style0">Sebulan lagi.</p>
+<p xml:id="subtitle294" begin="11841666666t" end="11850000000t" region="region0" style="style0">Bertenanglah.</p>
+<p xml:id="subtitle295" begin="11858333333t" end="11871666666t" region="region0" style="style0">Kita sempat berbasikal.</p>
+<p xml:id="subtitle296" begin="11872500000t" end="11885833333t" region="region0" style="style0">Okey.</p>
+<p xml:id="subtitle297" begin="11891666666t" end="11904166666t" region="region0" style="style0">Bagus.</p>
+<p xml:id="subtitle298" begin="11912083333t" end="11928750000t" region="region1" style="style0">Siapa kita?</p>
+<p xml:id="subtitle299" begin="11929583333t" end="11966666666t" region="region0" style="style0">Wira Merah!</p>
+<p xml:id="subtitle300" begin="11981250000t" end="11993750000t" region="region0" style="style0">Tahniah, Ketua.</p>
+<p xml:id="subtitle301" begin="12002083333t" end="12010416666t" region="region0" style="style0">Belanjalah kami.</p>
+<p xml:id="subtitle302" begin="12011250000t" end="12022916666t" region="region0" style="style0">Belanjalah kami.</p>
+<p xml:id="subtitle303" begin="12023750000t" end="12050000000t" region="region0" style="style0">- Tahniah.<br/>- Terima kasih.</p>
+<p xml:id="subtitle304" begin="12068333333t" end="12087500000t" region="region0" style="style0">Tahniah dan semoga berjaya, Ketua.</p>
+<p xml:id="subtitle305" begin="12088333333t" end="12096666666t" region="region0" style="style0">Terima kasih.</p>
+<p xml:id="subtitle306" begin="12097500000t" end="12110416666t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle307" begin="12118333333t" end="12133333333t" region="region0" style="style0">Awak tahu prosedur standard</p>
+<p xml:id="subtitle308" begin="12134166666t" end="12150416666t" region="region0" style="style0">memotong dari atas, bukan?</p>
+<p xml:id="subtitle309" begin="12165416666t" end="12184583333t" region="region0" style="style0">Ya. Saya tahu. Ketua.</p>
+<p xml:id="subtitle310" begin="12197083333t" end="12217916666t" region="region0" style="style0">Awak tak perlu buktikan apa-apa pun</p>
+<p xml:id="subtitle311" begin="12220416666t" end="12244166666t" region="region0" style="style0">sebab awak sudah berada dalam Alpha.</p>
+<p xml:id="subtitle312" begin="12276250000t" end="12293750000t" region="region0" style="style0">Terima kasih, Ketua.</p>
+<p xml:id="subtitle313" begin="12398750000t" end="12412916666t" region="region0" style="style0">Bagaimana dengan Landak?</p>
+<p xml:id="subtitle314" begin="12413750000t" end="12425000000t" region="region0" style="style0">Landak akan ikut kau?</p>
+<p xml:id="subtitle315" begin="12425833333t" end="12441250000t" region="region0" style="style0">Mestilah Landak akan ikut aku.</p>
+<p xml:id="subtitle316" begin="12450000000t" end="12470000000t" region="region0" style="style0">Kau carilah maskot baru.</p>
+<p xml:id="subtitle317" begin="12470833333t" end="12489166666t" region="region0" style="style0">Kau boleh namakan maskot baru itu</p>
+<p xml:id="subtitle318" begin="12490000000t" end="12512083333t" region="region0" style="style0">sempena nama kekasih kau.</p>
+<p xml:id="subtitle319" begin="12512916666t" end="12528750000t" region="region0" style="style0">Kekasih?</p>
+<p xml:id="subtitle320" begin="12529583333t" end="12556666666t" region="region0" style="style0">Aku tiada kekasih,<br/>aku masih belum berpunya.</p>
+<p xml:id="subtitle321" begin="12557500000t" end="12571250000t" region="region0" style="style0">- Yakah?<br/>- Ya.</p>
+<p xml:id="subtitle322" begin="12572083333t" end="12597083333t" region="region0" style="style0">Syafiq cakap cikgu wanita itu cantik.</p>
+<p xml:id="subtitle323" begin="12597916666t" end="12616250000t" region="region0" style="style0">Takkanlah kau tak minta nombornya?</p>
+<p xml:id="subtitle324" begin="12632083333t" end="12643750000t" region="region0" style="style0">Tidak.</p>
+<p xml:id="subtitle325" begin="12650000000t" end="12672083333t" region="region0" style="style0">Tidak sempat tempoh hari. Aku sibuk.</p>
+<p xml:id="subtitle326" begin="12687500000t" end="12717916666t" region="region0" style="style0">Tidak sempat atau kau pengecut?</p>
+<p xml:id="subtitle327" begin="12718750000t" end="12752500000t" region="region0" style="style0">Tolonglah, aku Amir. Aku bukan pengecut.</p>
+<p xml:id="subtitle328" begin="12764166666t" end="12780000000t" region="region0" style="style0">Tapi kau perlu beringat.</p>
+<p xml:id="subtitle329" begin="12791666666t" end="12806250000t" region="region1" style="style0">Apabila kita pakai baju ini</p>
+<p xml:id="subtitle330" begin="12807083333t" end="12832500000t" region="region1" style="style0">kita semua sudah seperti satu keluarga.</p>
+<p xml:id="subtitle331" begin="12846250000t" end="12882500000t" region="region1" style="style0">Orang yang dihormati, sebab dia layak,<br/>bukan dia minta.</p>
+<p xml:id="subtitle332" begin="12905416666t" end="12916250000t" region="region0" style="style0">Aku faham.</p>
+<p xml:id="subtitle333" begin="12943333333t" end="12954583333t" region="region0" style="style0">Pertama masuk.</p>
+<p xml:id="subtitle334" begin="12992500000t" end="13003750000t" region="region0" style="style0">Terakhir keluar.</p>
+<p xml:id="subtitle335" begin="13851250000t" end="13872500000t" region="region0" style="style0">Eddy, ada kecemasan tahap empat.</p>
+<p xml:id="subtitle336" begin="13873333333t" end="13889166666t" region="region0" style="style0">Perlu segera pergi ke sana.</p>
+<p xml:id="subtitle337" begin="13890000000t" end="13905416666t" region="region0" style="style0">- Di mana, tuan?<br/>- Kuantan.</p>
+<p xml:id="subtitle338" begin="14086666666t" end="14113333333t" region="region0" style="style0">Kami ada visual destinasi.</p>
+<p xml:id="subtitle339" begin="14248333333t" end="14275000000t" region="region0" style="style0">Kita akan mendarat<br/>di Pangkalan Operasi Hadapan.</p>
+<p xml:id="subtitle340" begin="14559583333t" end="14570416666t" region="region0" style="style0">Peralatan dah siap?</p>
+<p xml:id="subtitle341" begin="14571250000t" end="14596250000t" region="region0" style="style0">Semua dah kemas, Ketua.<br/>Barang pun dah siap.</p>
+<p xml:id="subtitle342" begin="14597083333t" end="14607083333t" region="region0" style="style0">Tunggu masa sahaja.</p>
+<p xml:id="subtitle343" begin="14607916666t" end="14617083333t" region="region0" style="style0">Faham.</p>
+<p xml:id="subtitle344" begin="14620416666t" end="14633750000t" region="region0" style="style0">Amir bawa mereka bersedia.</p>
+<p xml:id="subtitle345" begin="14636666666t" end="14652500000t" region="region0" style="style0">Ya, tuan!</p>
+<p xml:id="subtitle346" begin="14659583333t" end="14676250000t" region="region0" style="style0">Bertindak sekarang!</p>
+<p xml:id="subtitle347" begin="14723750000t" end="14741666666t" region="region0" style="style0">Eddy, Tuan Anuar tunggu.</p>
+<p xml:id="subtitle348" begin="14748750000t" end="14760416666t" region="region0" style="style0">Aku lihat dari atas.</p>
+<p xml:id="subtitle349" begin="14761250000t" end="14774583333t" region="region0" style="style0">Keadaan Stesen Satu teruk.</p>
+<p xml:id="subtitle350" begin="14775416666t" end="14786666666t" region="region0" style="style0">Ada perkembangan?</p>
+<p xml:id="subtitle351" begin="14787500000t" end="14800833333t" region="region0" style="style0">Saya rasa ada tiga stesen.</p>
+<p xml:id="subtitle352" begin="14801666666t" end="14817083333t" region="region0" style="style0">Stesen hampir dengan penduduk.</p>
+<p xml:id="subtitle353" begin="14817916666t" end="14831666666t" region="region0" style="style0">Unit-unit negeri lain</p>
+<p xml:id="subtitle354" begin="14832500000t" end="14840833333t" region="region0" style="style0">dalam perjalanan.</p>
+<p xml:id="subtitle355" begin="14970833333t" end="14995000000t" region="region0" style="style0">Tuan, apa yang berlaku?</p>
+<p xml:id="subtitle356" begin="14995833333t" end="15025000000t" region="region0" style="style0">Ada satu letupan berlaku<br/>di loji utama Texvin.</p>
+<p xml:id="subtitle357" begin="15025833333t" end="15045000000t" region="region0" style="style0">Semua unit tempatan berada di situ</p>
+<p xml:id="subtitle358" begin="15045833333t" end="15057500000t" region="region0" style="style0">dan sedang mengawal api.</p>
+<p xml:id="subtitle359" begin="15058333333t" end="15079166666t" region="region0" style="style0">Pasukan Alpha dan Charlie</p>
+<p xml:id="subtitle360" begin="15080000000t" end="15095416666t" region="region0" style="style0">saya mahu awak ke Stesen Dua.</p>
+<p xml:id="subtitle361" begin="15096250000t" end="15115833333t" region="region0" style="style0">Pasukan Bravo masih dalam perjalanan</p>
+<p xml:id="subtitle362" begin="15116666666t" end="15130000000t" region="region0" style="style0">dan akan dihantar ke sana</p>
+<p xml:id="subtitle363" begin="15130833333t" end="15145833333t" region="region0" style="style0">untuk bantu awak di Stesen Dua.</p>
+<p xml:id="subtitle364" begin="15146666666t" end="15168333333t" region="region0" style="style0">Kemungkinan kebakaran di Stesen Satu</p>
+<p xml:id="subtitle365" begin="15169166666t" end="15187500000t" region="region0" style="style0">boleh merebak ke Stesen Dua.</p>
+<p xml:id="subtitle366" begin="15192083333t" end="15212500000t" region="region0" style="style0">Jadi saya mahu awak bersiap sedia di sana.</p>
+<p xml:id="subtitle367" begin="15213333333t" end="15221666666t" region="region0" style="style0">Tiada cara lain</p>
+<p xml:id="subtitle368" begin="15222500000t" end="15236250000t" region="region0" style="style0">untuk elak daripada meletup?</p>
+<p xml:id="subtitle369" begin="15237083333t" end="15258333333t" region="region0" style="style0">Kita masih lagi menunggu orang<br/>dari Texvin.</p>
+<p xml:id="subtitle370" begin="15259166666t" end="15281666666t" region="region1" style="style0">Stesen Empat di Pekan Kincang pula, tuan?</p>
+<p xml:id="subtitle371" begin="15282500000t" end="15296666666t" region="region1" style="style0">Unit lain pindahkan penduduk</p>
+<p xml:id="subtitle372" begin="15297500000t" end="15306250000t" region="region0" style="style0">di Pekan Kincang.</p>
+<p xml:id="subtitle373" begin="15307083333t" end="15326250000t" region="region0" style="style0">Kita beri masa untuk mereka beredar.</p>
+<p xml:id="subtitle374" begin="15327083333t" end="15350833333t" region="region0" style="style0">Itu saja kita mampu lakukan<br/>buat masa sekarang.</p>
+<p xml:id="subtitle375" begin="15373333333t" end="15382916666t" region="region0" style="style0">Hei.</p>
+<p xml:id="subtitle376" begin="15389166666t" end="15397916666t" region="region0" style="style0">Fokus.</p>
+<p xml:id="subtitle377" begin="15404583333t" end="15415833333t" region="region0" style="style0">Dengar arahan.</p>
+<p xml:id="subtitle378" begin="15422500000t" end="15430833333t" region="region0" style="style0">Baik, encik.</p>
+<p xml:id="subtitle379" begin="15431666666t" end="15441666666t" region="region0" style="style0">Dengar sini, semua.</p>
+<p xml:id="subtitle380" begin="15442500000t" end="15468750000t" region="region0" style="style0">Ada kemungkinan Stesen Dua akan terjejas.</p>
+<p xml:id="subtitle381" begin="15469583333t" end="15490000000t" region="region0" style="style0">Kawal api jika stesen itu meletup.</p>
+<p xml:id="subtitle382" begin="15507083333t" end="15532916666t" region="region0" style="style0">Kita perlu pastikan kita beri cukup masa</p>
+<p xml:id="subtitle383" begin="15533750000t" end="15552500000t" region="region0" style="style0">untuk penduduk keluar dengan selamat.</p>
+<p xml:id="subtitle384" begin="15553333333t" end="15567500000t" region="region0" style="style0">- Faham?<br/>- Faham, Ketua.</p>
+<p xml:id="subtitle385" begin="15568333333t" end="15593750000t" region="region0" style="style0">- Mari pergi!<br/>- Cepat.</p>
+<p xml:id="subtitle386" begin="15600000000t" end="15615000000t" region="region0" style="style0">Cepat!</p>
+<p xml:id="subtitle387" begin="15758333333t" end="15780833333t" region="region0" style="style0"><span style="style1">Ini satu kecemasan.</span></p>
+<p xml:id="subtitle388" begin="15781666666t" end="15800833333t" region="region0" style="style0"><span style="style1">Sila beredar dari kawasan ini</span></p>
+<p xml:id="subtitle389" begin="15806666666t" end="15834166666t" region="region0" style="style0"><span style="style1">dan ikut kami ke pusat keselamatan.</span></p>
+<p xml:id="subtitle390" begin="15960416666t" end="15972500000t" region="region0" style="style0">Turun.</p>
+<p xml:id="subtitle391" begin="16004166666t" end="16019166666t" region="region0" style="style0">PKB, ini Alpha-1.</p>
+<p xml:id="subtitle392" begin="16020000000t" end="16037916666t" region="region0" style="style0">Kami sampai di Stesen Dua. Selesai.</p>
+<p xml:id="subtitle393" begin="16038750000t" end="16060833333t" region="region0" style="style0">Baik, Alpha.</p>
+<p xml:id="subtitle394" begin="16061666666t" end="16080416666t" region="region0" style="style0">Sediakan perimeter dan bersiap sedia.</p>
+<p xml:id="subtitle395" begin="16081250000t" end="16095416666t" region="region0" style="style0"><span style="style1">Terima.</span></p>
+<p xml:id="subtitle396" begin="16096250000t" end="16127500000t" region="region0" style="style0">Tuan, ini CEO dari Texvin.</p>
+<p xml:id="subtitle397" begin="16143333333t" end="16160833333t" region="region0" style="style0">Timbalan Penguasa Bomba Dua Anuar.</p>
+<p xml:id="subtitle398" begin="16161666666t" end="16176666666t" region="region0" style="style0">Komander Insiden.</p>
+<p xml:id="subtitle399" begin="16177500000t" end="16192916666t" region="region0" style="style0">Saya Mariana.</p>
+<p xml:id="subtitle400" begin="16193750000t" end="16216666666t" region="region0" style="style0">Ini pula ketua penyelia jurutera kita.</p>
+<p xml:id="subtitle401" begin="16217500000t" end="16229166666t" region="region0" style="style0">Encik Faizal.</p>
+<p xml:id="subtitle402" begin="16230000000t" end="16239166666t" region="region0" style="style0">Tuan.</p>
+<p xml:id="subtitle403" begin="16240000000t" end="16270416666t" region="region0" style="style0">Bagaimana dengan situasi loji utama?</p>
+<p xml:id="subtitle404" begin="16271250000t" end="16310416666t" region="region0" style="style0">Api di situ sudah dikawal dan dibendung.</p>
+<p xml:id="subtitle405" begin="16311250000t" end="16334583333t" region="region0" style="style0">Mungkin ambil masa satu atau dua hari</p>
+<p xml:id="subtitle406" begin="16335416666t" end="16348750000t" region="region0" style="style0">untuk padam sepenuhnya.</p>
+<p xml:id="subtitle407" begin="16349583333t" end="16359583333t" region="region0" style="style0">Yang penting</p>
+<p xml:id="subtitle408" begin="16360416666t" end="16373750000t" region="region0" style="style0">kami mahu tahu</p>
+<p xml:id="subtitle409" begin="16374583333t" end="16399166666t" region="region0" style="style0">integriti talian paip di Stesen Dua.</p>
+<p xml:id="subtitle410" begin="16426250000t" end="16437500000t" region="region1" style="style0">Jadi,</p>
+<p xml:id="subtitle411" begin="16442500000t" end="16456666666t" region="region1" style="style0">apa risikonya?</p>
+<p xml:id="subtitle412" begin="16457500000t" end="16478750000t" region="region0" style="style0">Kami masih belum berjaya membuka injap</p>
+<p xml:id="subtitle413" begin="16479583333t" end="16497916666t" region="region0" style="style0">untuk menstabilkan tekanan.</p>
+<p xml:id="subtitle414" begin="16498750000t" end="16511666666t" region="region0" style="style0">Apabila tekanan naik</p>
+<p xml:id="subtitle415" begin="16512500000t" end="16526250000t" region="region0" style="style0">stesen boleh meletup.</p>
+<p xml:id="subtitle416" begin="16536666666t" end="16558750000t" region="region0" style="style0">Tindak balas rantai akan berlaku, tuan.</p>
+<p xml:id="subtitle417" begin="16580000000t" end="16603333333t" region="region0" style="style0">Hisham, aku mahu kau dan pasukan kau</p>
+<p xml:id="subtitle418" begin="16604166666t" end="16621666666t" region="region0" style="style0">kawal situasi di sebelah sana.</p>
+<p xml:id="subtitle419" begin="16624166666t" end="16634166666t" region="region0" style="style0">Baik, Ketua.</p>
+<p xml:id="subtitle420" begin="16671250000t" end="16685416666t" region="region0" style="style0">Besar tempat ini.</p>
+<p xml:id="subtitle421" begin="16686250000t" end="16698750000t" region="region0" style="style0">Adakah kita cukup orang?</p>
+<p xml:id="subtitle422" begin="16703750000t" end="16717916666t" region="region0" style="style0">Tak apa, sediakan perimeter.</p>
+<p xml:id="subtitle423" begin="16718750000t" end="16731250000t" region="region0" style="style0">Bravo dalam perjalanan.</p>
+<p xml:id="subtitle424" begin="16822916666t" end="16832916666t" region="region0" style="style0">Hos!</p>
+<p xml:id="subtitle425" begin="16833750000t" end="16845833333t" region="region0" style="style0">Okey, siap!</p>
+<p xml:id="subtitle426" begin="17035416666t" end="17060000000t" region="region0" style="style0">Siaran langsung dron<br/>dari Stesen Dua dah sampai.</p>
+<p xml:id="subtitle427" begin="17060833333t" end="17069583333t" region="region0" style="style0">Baik.</p>
+<p xml:id="subtitle428" begin="17186250000t" end="17211250000t" region="region0" style="style0">Tuan, suruh pasukan tuan keluar sekarang.</p>
+<p xml:id="subtitle429" begin="17335416666t" end="17359583333t" region="region0" style="style0">Tuan, ada letupan kedua!</p>
+<p xml:id="subtitle430" begin="17367916666t" end="17399166666t" region="region0" style="style0"><span style="style1">Tekanan telah meningkat di Stesen Tiga!</span></p>
+<p xml:id="subtitle431" begin="17427916666t" end="17443333333t" region="region0" style="style0">Ada cara untuk hentikan tekanan?</p>
+<p xml:id="subtitle432" begin="17444166666t" end="17452500000t" region="region0" style="style0">Ada.</p>
+<p xml:id="subtitle433" begin="17453333333t" end="17484583333t" region="region0" style="style0">Alpha, ini Encik Faizal daripada Texvin.</p>
+<p xml:id="subtitle434" begin="17490000000t" end="17509583333t" region="region1" style="style0">Perlu buka injap secara manual.</p>
+<p xml:id="subtitle435" begin="17510416666t" end="17523750000t" region="region0" style="style0">- Pasti?<br/>- Pasti.</p>
+<p xml:id="subtitle436" begin="17552083333t" end="17580416666t" region="region1" style="style0">Bilik kebuk bilik pemampat 168<br/>Stesen Tiga.</p>
+<p xml:id="subtitle437" begin="17581250000t" end="17591666666t" region="region0" style="style0">Terima, PKB.</p>
+<p xml:id="subtitle438" begin="17592500000t" end="17617916666t" region="region0" style="style0">Alpha, pergi ke Stesen Tiga sekarang!</p>
+<p xml:id="subtitle439" begin="17618750000t" end="17630000000t" region="region0" style="style0">- Tamat.<br/>- Okey.</p>
+<p xml:id="subtitle440" begin="17630833333t" end="17655416666t" region="region0" style="style0">Kamu bertiga tunggu di sini<br/>dan bantu Charlie.</p>
+<p xml:id="subtitle441" begin="17656250000t" end="17672083333t" region="region0" style="style0">Yang lain ikut aku.</p>
+<p xml:id="subtitle442" begin="17672916666t" end="17684166666t" region="region0" style="style0">- Baik!<br/>- Baik!</p>
+<p xml:id="subtitle443" begin="17709583333t" end="17720833333t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle444" begin="17739166666t" end="17758750000t" region="region0" style="style0">Walau apa pun yang terjadi</p>
+<p xml:id="subtitle445" begin="17772500000t" end="17787916666t" region="region0" style="style0">utamakan pasukan.</p>
+<p xml:id="subtitle446" begin="17823333333t" end="17837083333t" region="region0" style="style0">Baik, Ketua.</p>
+<p xml:id="subtitle447" begin="17868750000t" end="17880416666t" region="region0" style="style0">Cepat!</p>
+<p xml:id="subtitle448" begin="17887083333t" end="17924166666t" region="region0" style="style0">Bergerak ke depan!</p>
+<p xml:id="subtitle449" begin="17955416666t" end="17973750000t" region="region0" style="style0">Stesen Tiga tekanan semakin naik.</p>
+<p xml:id="subtitle450" begin="17974583333t" end="17992083333t" region="region0" style="style0">Tapi suhu masih stabil.</p>
+<p xml:id="subtitle451" begin="18121666666t" end="18140000000t" region="region0" style="style0">Maaf, encik. Lori saya rosak.</p>
+<p xml:id="subtitle452" begin="18140833333t" end="18154166666t" region="region0" style="style0">Tak boleh gerak langsung.</p>
+<p xml:id="subtitle453" begin="18155000000t" end="18175000000t" region="region0" style="style0">Ketua, jalan terlalu sempit.</p>
+<p xml:id="subtitle454" begin="18175833333t" end="18188750000t" region="region0" style="style0">Jentera tak boleh lalu.</p>
+<p xml:id="subtitle455" begin="18189583333t" end="18206250000t" region="region0" style="style0">Okey, encik boleh masuk ke dalam.</p>
+<p xml:id="subtitle456" begin="18207083333t" end="18227083333t" region="region0" style="style0">Pusing stereng ke sebelah kiri.</p>
+<p xml:id="subtitle457" begin="18227916666t" end="18241666666t" region="region0" style="style0">- Baik.<br/>- Okey?</p>
+<p xml:id="subtitle458" begin="18242500000t" end="18261250000t" region="region0" style="style0">- Kita tolak.<br/>- Baik, Ketua.</p>
+<p xml:id="subtitle459" begin="18282500000t" end="18296666666t" region="region0" style="style0">Satu, dua.</p>
+<p xml:id="subtitle460" begin="18420833333t" end="18440416666t" region="region0" style="style0">Satu, dua, tiga.</p>
+<p xml:id="subtitle461" begin="18447916666t" end="18468750000t" region="region0" style="style0">Zarul, mari.</p>
+<p xml:id="subtitle462" begin="18505416666t" end="18526250000t" region="region0" style="style0">Tolak!</p>
+<p xml:id="subtitle463" begin="18531250000t" end="18550416666t" region="region0" style="style0">Tolak!</p>
+<p xml:id="subtitle464" begin="18570000000t" end="18581250000t" region="region0" style="style0">Tolak lagi!</p>
+<p xml:id="subtitle465" begin="18633750000t" end="18655416666t" region="region0" style="style0">Sanjay, bawa jentera.</p>
+<p xml:id="subtitle466" begin="18687083333t" end="18700000000t" region="region0" style="style0">Terima kasih, semua.</p>
+<p xml:id="subtitle467" begin="18703750000t" end="18712083333t" region="region0" style="style0">Gerak!</p>
+<p xml:id="subtitle468" begin="18849166666t" end="18865833333t" region="region1" style="style0">Cepat!</p>
+<p xml:id="subtitle469" begin="18866666666t" end="18877916666t" region="region0" style="style0"><span style="style1">Alpha, status?</span></p>
+<p xml:id="subtitle470" begin="18878750000t" end="18891250000t" region="region0" style="style0">PKB, ini Alpha-1.</p>
+<p xml:id="subtitle471" begin="18892083333t" end="18905000000t" region="region0" style="style0">Kami di Stesen Tiga.</p>
+<p xml:id="subtitle472" begin="18905833333t" end="18923333333t" region="region0" style="style0">Bersedia masuk ke bangunan pemampat.</p>
+<p xml:id="subtitle473" begin="18924166666t" end="18932500000t" region="region0" style="style0">Selesai.</p>
+<p xml:id="subtitle474" begin="18933333333t" end="18972083333t" region="region0" style="style0">Alpha, buka empat injap<br/>warna merah di tingkat dua</p>
+<p xml:id="subtitle475" begin="18972916666t" end="18988750000t" region="region1" style="style0"><span style="style1">berhampiran dengan platform luar.</span></p>
+<p xml:id="subtitle476" begin="18989583333t" end="19004166666t" region="region1" style="style0">Terima, PKB.</p>
+<p xml:id="subtitle477" begin="19027916666t" end="19038333333t" region="region1" style="style0">Pencungkil besi.</p>
+<p xml:id="subtitle478" begin="19054166666t" end="19063333333t" region="region0" style="style0">Berapa lama lagi?</p>
+<p xml:id="subtitle479" begin="19064166666t" end="19083333333t" region="region0" style="style0">Mungkin dalam lima atau sepuluh minit</p>
+<p xml:id="subtitle480" begin="19084166666t" end="19099583333t" region="region0" style="style0">kalau tiada apa-apa terjadi.</p>
+<p xml:id="subtitle481" begin="19225833333t" end="19244166666t" region="region0" style="style0">Syafiq, Jordan. Pergi ke sebelah sana.</p>
+<p xml:id="subtitle482" begin="19245000000t" end="19253333333t" region="region0" style="style0">Injap merah.</p>
+<p xml:id="subtitle483" begin="19254166666t" end="19273333333t" region="region0" style="style0">Selepas buka, kita semua berkumpul</p>
+<p xml:id="subtitle484" begin="19274166666t" end="19286666666t" region="region0" style="style0">- di jentera. Faham?<br/>- Ya.</p>
+<p xml:id="subtitle485" begin="19287500000t" end="19305833333t" region="region0" style="style0">- Amir ikut aku!<br/>- Ya.</p>
+<p xml:id="subtitle486" begin="19354166666t" end="19364583333t" region="region0" style="style0">Ketatnya.</p>
+<p xml:id="subtitle487" begin="19426666666t" end="19464166666t" region="region0" style="style0">Bergerak ke depan!</p>
+<p xml:id="subtitle488" begin="19475000000t" end="19495416666t" region="region0" style="style0">Bravo, bergerak ke depan!</p>
+<p xml:id="subtitle489" begin="19496250000t" end="19517916666t" region="region0" style="style0">Bergerak ke depan!</p>
+<p xml:id="subtitle490" begin="19518750000t" end="19540416666t" region="region0" style="style0">Bravo kekal di sini!</p>
+<p xml:id="subtitle491" begin="19713333333t" end="19726250000t" region="region0" style="style0">Tepi sikit.</p>
+<p xml:id="subtitle492" begin="19767500000t" end="19779583333t" region="region0" style="style0"><span style="style1">Kecemasan meningkat.</span></p>
+<p xml:id="subtitle493" begin="19780416666t" end="19796250000t" region="region0" style="style0"><span style="style1">Disebabkan letupan Stesen Dua.</span></p>
+<p xml:id="subtitle494" begin="19797083333t" end="19812083333t" region="region0" style="style0"><span style="style1">Situasi semakin sengit.</span></p>
+<p xml:id="subtitle495" begin="19812916666t" end="19841250000t" region="region0" style="style0"><span style="style1">Tapi proses evakuasi sedang dijalankan.</span></p>
+<p xml:id="subtitle496" begin="19842083333t" end="19860000000t" region="region0" style="style0"><span style="style1">Jika Stesen Tiga turut meletup</span></p>
+<p xml:id="subtitle497" begin="19860833333t" end="19883333333t" region="region0" style="style0"><span style="style1">Kampung Ujong Pasir akan terjejas.</span></p>
+<p xml:id="subtitle498" begin="19932083333t" end="19944166666t" region="region0" style="style0">Siap!</p>
+<p xml:id="subtitle499" begin="19946666666t" end="19960833333t" region="region0" style="style0">Injap satu dah buka!</p>
+<p xml:id="subtitle500" begin="19961666666t" end="19986666666t" region="region0" style="style0">Tekanan dah turun!</p>
+<p xml:id="subtitle501" begin="20013333333t" end="20026250000t" region="region0" style="style0">PKB, ini Bravo.</p>
+<p xml:id="subtitle502" begin="20027083333t" end="20046666666t" region="region0" style="style0">Api di Stesen Dua dapat dikawal.</p>
+<p xml:id="subtitle503" begin="20058333333t" end="20071666666t" region="region0" style="style0">Bergerak ke depan!</p>
+<p xml:id="subtitle504" begin="20072500000t" end="20092083333t" region="region0" style="style0">Bergerak ke depan!</p>
+<p xml:id="subtitle505" begin="20114166666t" end="20133750000t" region="region0" style="style0">Satu, dua.</p>
+<p xml:id="subtitle506" begin="20202500000t" end="20214583333t" region="region0" style="style0">Okey, siap!</p>
+<p xml:id="subtitle507" begin="20236666666t" end="20257916666t" region="region0" style="style0">Kenapa tekanan naik begitu cepat?</p>
+<p xml:id="subtitle508" begin="20259583333t" end="20283750000t" region="region0" style="style0">Kebakaran yang berlaku di Stesen Dua</p>
+<p xml:id="subtitle509" begin="20284583333t" end="20317916666t" region="region0" style="style0">menyebabkan tekanan ditolak<br/>ke Stesen Tiga.</p>
+<p xml:id="subtitle510" begin="20323750000t" end="20352916666t" region="region0" style="style0">Stesen Tiga mungkin meletup.</p>
+<p xml:id="subtitle511" begin="20367500000t" end="20385000000t" region="region0" style="style0">Alpha, status.</p>
+<p xml:id="subtitle512" begin="20385833333t" end="20407916666t" region="region0" style="style0">Ada satu lagi injap yang belum dibuka.</p>
+<p xml:id="subtitle513" begin="20408750000t" end="20433750000t" region="region0" style="style0">Alpha, unit awak perlu keluar<br/>dari situ sekarang!</p>
+<p xml:id="subtitle514" begin="20434583333t" end="20452916666t" region="region0" style="style0"><span style="style1">Atau injap akan meletup nanti!</span></p>
+<p xml:id="subtitle515" begin="20453750000t" end="20464583333t" region="region0" style="style0"><span style="style1">Orang kampung?</span></p>
+<p xml:id="subtitle516" begin="20465416666t" end="20480000000t" region="region0" style="style0">Yang terakhir, tuan!</p>
+<p xml:id="subtitle517" begin="20531666666t" end="20542083333t" region="region0" style="style0">Siap!</p>
+<p xml:id="subtitle518" begin="20547916666t" end="20562916666t" region="region0" style="style0">Jangan datang dekat!</p>
+<p xml:id="subtitle519" begin="20688333333t" end="20698333333t" region="region0" style="style0">Ketua!</p>
+<p xml:id="subtitle520" begin="20809166666t" end="20825416666t" region="region0" style="style0">Alpha, awak dengar tadi?</p>
+<p xml:id="subtitle521" begin="20955416666t" end="20965833333t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle522" begin="21014583333t" end="21023750000t" region="region0" style="style0">Ketua!</p>
+<p xml:id="subtitle523" begin="21024583333t" end="21034583333t" region="region0" style="style0">Ketua!</p>
+<p xml:id="subtitle524" begin="21075000000t" end="21084166666t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle525" begin="21085000000t" end="21102500000t" region="region0" style="style0">Bawa mereka keluar!</p>
+<p xml:id="subtitle526" begin="21103333333t" end="21115833333t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle527" begin="21116666666t" end="21127500000t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle528" begin="21128333333t" end="21162916666t" region="region0" style="style0">Allahu Akbar!</p>
+<p xml:id="subtitle529" begin="21169583333t" end="21183750000t" region="region0" style="style0">Kita kena tolong dia!</p>
+<p xml:id="subtitle530" begin="21187500000t" end="21205833333t" region="region0" style="style0">Itu Eddy!</p>
+<p xml:id="subtitle531" begin="21216666666t" end="21243750000t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle532" begin="21247083333t" end="21280833333t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle533" begin="21281666666t" end="21303750000t" region="region0" style="style0">Selamatkan Eddy!</p>
+<p xml:id="subtitle534" begin="21466666666t" end="21489166666t" region="region0" style="style0">Stesen Tiga dah stabil.</p>
+<p xml:id="subtitle535" begin="21509583333t" end="21525833333t" region="region0" style="style0"><span style="style1">Alpha kepada PKB.</span></p>
+<p xml:id="subtitle536" begin="21552083333t" end="21570833333t" region="region0" style="style0"><span style="style1">Seorang anggota terkorban.</span></p>
+<p xml:id="subtitle537" begin="21592916666t" end="21605416666t" region="region0" style="style0"><span style="style1">Tuan.</span></p>
+<p xml:id="subtitle538" begin="21631250000t" end="21647083333t" region="region0" style="style0"><span style="style1">Kita kehilangan Eddy.</span></p>
+<p xml:id="subtitle539" begin="21663750000t" end="21682500000t" region="region0" style="style0"><span style="style1">Pihak bomba akan menjalankan siasatan</span></p>
+<p xml:id="subtitle540" begin="21683333333t" end="21711250000t" region="region0" style="style0"><span style="style1">berhubung insiden letupan</span><br/><span style="style1">di loji minyak dan gas</span></p>
+<p xml:id="subtitle541" begin="21712083333t" end="21739166666t" region="region0" style="style0"><span style="style1">milik syarikat Texvin di Kuantan.</span></p>
+<p xml:id="subtitle542" begin="21740000000t" end="21772500000t" region="region0" style="style0"><span style="style1">Beberapa anggota bomba cedera</span><br/><span style="style1">dalam operasi menyelamat.</span></p>
+<p xml:id="subtitle543" begin="21773333333t" end="21811666666t" region="region0" style="style0"><span style="style1">Manakala seorang pegawai,</span><br/><span style="style1">Ahmad Rozaidi, terkorban.</span></p>
+<p xml:id="subtitle544" begin="21812500000t" end="21835416666t" region="region0" style="style0"><span style="style1">Beliau telah berkhidmat selama 15 tahun</span></p>
+<p xml:id="subtitle545" begin="21836250000t" end="21851666666t" region="region0" style="style0"><span style="style1">dan meninggalkan seorang balu.</span></p>
+<p xml:id="subtitle546" begin="21852500000t" end="21869583333t" region="region0" style="style0"><span style="style1">Pihak bomba sedang mengenal pasti</span></p>
+<p xml:id="subtitle547" begin="21870416666t" end="21905416666t" region="region0" style="style0"><span style="style1">punca kejadian</span><br/><span style="style1">dan mengambil langkah keselamatan lanjut.</span></p>
+<p xml:id="subtitle548" begin="22076250000t" end="22094583333t" region="region0" style="style0">Kami nak sampaikan salam takziah</p>
+<p xml:id="subtitle549" begin="22095416666t" end="22122916666t" region="region0" style="style0">kepada kakak dan keluarga</p>
+<p xml:id="subtitle550" begin="22164166666t" end="22184583333t" region="region0" style="style0">dan pulangkan barang-barang ini.</p>
+<p xml:id="subtitle551" begin="22187500000t" end="22202500000t" region="region0" style="style0">Semua ini</p>
+<p xml:id="subtitle552" begin="22220416666t" end="22235416666t" region="region0" style="style0">barang kepunyaan arwah.</p>
+<p xml:id="subtitle553" begin="22378750000t" end="22396666666t" region="region0" style="style0">Disebabkan Eddy</p>
+<p xml:id="subtitle554" begin="22407916666t" end="22425833333t" region="region0" style="style0">orang kampung semua selamat.</p>
+<p xml:id="subtitle555" begin="22605416666t" end="22620416666t" region="region0" style="style0">Kamu semua tahu…</p>
+<p xml:id="subtitle556" begin="22627500000t" end="22652916666t" region="region0" style="style0">Dia sayang kamu semua.</p>
+<p xml:id="subtitle557" begin="22653750000t" end="22675000000t" region="region0" style="style0">Dia dah anggap</p>
+<p xml:id="subtitle558" begin="22676666666t" end="22700000000t" region="region0" style="style0">jabatan ini sebagai rumah kedua dia</p>
+<p xml:id="subtitle559" begin="22718750000t" end="22734166666t" region="region0" style="style0">dan anggap kamu semua</p>
+<p xml:id="subtitle560" begin="22742083333t" end="22760416666t" region="region0" style="style0">seperti keluarga dia sendiri.</p>
+<p xml:id="subtitle561" begin="22805833333t" end="22826250000t" region="region0" style="style0">Dia selalu cakap kepada kakak</p>
+<p xml:id="subtitle562" begin="22858750000t" end="22878750000t" region="region0" style="style0">selain daripada kami</p>
+<p xml:id="subtitle563" begin="22892916666t" end="22921250000t" region="region0" style="style0">dua perkara penting inilah yang sentiasa</p>
+<p xml:id="subtitle564" begin="22922083333t" end="22942916666t" region="region0" style="style0">terpikul di bahu dia.</p>
+<p xml:id="subtitle565" begin="22950833333t" end="22970000000t" region="region0" style="style0">Eddy tunggak utama kami</p>
+<p xml:id="subtitle566" begin="22986666666t" end="23008333333t" region="region0" style="style0">dan kami semua terhutang budi dengan dia.</p>
+<p xml:id="subtitle567" begin="23039583333t" end="23056250000t" region="region0" style="style0">Kakak, selagi kami ada</p>
+<p xml:id="subtitle568" begin="23072500000t" end="23088750000t" region="region0" style="style0">kami takkan kecewakan dia.</p>
+<p xml:id="subtitle569" begin="23116250000t" end="23137916666t" region="region0" style="style0">Arahan kakak adalah arahan arwah.</p>
+<p xml:id="subtitle570" begin="23158333333t" end="23175833333t" region="region0" style="style0">Kalau kakak perlukan bantuan</p>
+<p xml:id="subtitle571" begin="23192916666t" end="23207500000t" region="region0" style="style0">kami semua akan datang.</p>
+<p xml:id="subtitle572" begin="23311666666t" end="23324166666t" region="region0" style="style0">Jordan!</p>
+<p xml:id="subtitle573" begin="23333750000t" end="23353750000t" region="region0" style="style0">- Encik Amir.<br/>- Jordan.</p>
+<p xml:id="subtitle574" begin="23354583333t" end="23365000000t" region="region0" style="style0">Jangan buat begini.</p>
+<p xml:id="subtitle575" begin="23365833333t" end="23380833333t" region="region0" style="style0">Tak baik.</p>
+<p xml:id="subtitle576" begin="23396666666t" end="23413333333t" region="region0" style="style0">Kenapa kau halang aku?</p>
+<p xml:id="subtitle577" begin="23425833333t" end="23442083333t" region="region0" style="style0">Sebab Eddy yang suruh.</p>
+<p xml:id="subtitle578" begin="23442916666t" end="23460416666t" region="region0" style="style0">Kalau kau tak mahu tolong Eddy</p>
+<p xml:id="subtitle579" begin="23465833333t" end="23476250000t" region="region0" style="style0">jangan halang aku.</p>
+<p xml:id="subtitle580" begin="23477083333t" end="23490833333t" region="region0" style="style0">Itu arahan Eddy.</p>
+<p xml:id="subtitle581" begin="23498333333t" end="23511250000t" region="region0" style="style0">Kau</p>
+<p xml:id="subtitle582" begin="23512083333t" end="23523750000t" region="region0" style="style0">penakut.</p>
+<p xml:id="subtitle583" begin="23542083333t" end="23559166666t" region="region0" style="style0">Disebabkan kau Eddy mati!</p>
+<p xml:id="subtitle584" begin="23560000000t" end="23569166666t" region="region0" style="style0">Encik Amir!</p>
+<p xml:id="subtitle585" begin="23570000000t" end="23589166666t" region="region0" style="style0">- Kau memang penakut!<br/>- Encik Amir!</p>
+<p xml:id="subtitle586" begin="23590000000t" end="23604583333t" region="region0" style="style0">Amir, itu arahan En. Eddy!</p>
+<p xml:id="subtitle587" begin="23605416666t" end="23620833333t" region="region0" style="style0">Diamlah!</p>
+<p xml:id="subtitle588" begin="23648750000t" end="23665833333t" region="region0" style="style0">Kalau kau tiada di sini</p>
+<p xml:id="subtitle589" begin="23666666666t" end="23681250000t" region="region0" style="style0">Eddy pasti masih hidup lagi.</p>
+<p xml:id="subtitle590" begin="23682083333t" end="23699583333t" region="region0" style="style0">Aku cuma ikut arahan.</p>
+<p xml:id="subtitle591" begin="23700416666t" end="23716250000t" region="region0" style="style0">- Dengar arahan?<br/>- Hei!</p>
+<p xml:id="subtitle592" begin="23717083333t" end="23727083333t" region="region0" style="style0">Amir.</p>
+<p xml:id="subtitle593" begin="23727916666t" end="23744583333t" region="region0" style="style0">Tuan!</p>
+<p xml:id="subtitle594" begin="23759166666t" end="23769166666t" region="region0" style="style0">Tuan!</p>
+<p xml:id="subtitle595" begin="23790000000t" end="23807083333t" region="region0" style="style0">Kenapa dengan kamu semua!</p>
+<p xml:id="subtitle596" begin="23811250000t" end="23829166666t" region="region0" style="style0">Eddy baru saja meninggal dunia.</p>
+<p xml:id="subtitle597" begin="23832916666t" end="23855000000t" region="region0" style="style0">Begini cara kamu menghormati dia?</p>
+<p xml:id="subtitle598" begin="23859583333t" end="23873750000t" region="region0" style="style0">Bersurai, semua!</p>
+<p xml:id="subtitle599" begin="23878333333t" end="23887916666t" region="region0" style="style0">- Baik!<br/>- Baik!</p>
+<p xml:id="subtitle600" begin="23888750000t" end="23900000000t" region="region0" style="style0">Tuan.</p>
+<p xml:id="subtitle601" begin="23927500000t" end="23938750000t" region="region0" style="style0">Amir!</p>
+<p xml:id="subtitle602" begin="23958750000t" end="23974166666t" region="region0" style="style0">Jumpa saya esok.</p>
+<p xml:id="subtitle603" begin="24128333333t" end="24173750000t" region="region0" style="style0">Kematian Eddy tiada kena-mengena<br/>dengan sesiapa.</p>
+<p xml:id="subtitle604" begin="24180416666t" end="24203750000t" region="region0" style="style0">Itulah risiko yang dia ambil.</p>
+<p xml:id="subtitle605" begin="24204583333t" end="24226250000t" region="region0" style="style0">Dia yang buat keputusan itu.</p>
+<p xml:id="subtitle606" begin="24227083333t" end="24265416666t" region="region0" style="style0"><span style="style1">Jordan hanya mengikut arahan Eddy.</span></p>
+<p xml:id="subtitle607" begin="24266250000t" end="24290833333t" region="region0" style="style0"><span style="style1">Ini bukan cara kita</span></p>
+<p xml:id="subtitle608" begin="24291666666t" end="24308333333t" region="region0" style="style0"><span style="style1">menyalahkan ahli kumpulan sendiri.</span></p>
+<p xml:id="subtitle609" begin="24312916666t" end="24333750000t" region="region0" style="style0">Saya mahu awak ambil cuti sementara.</p>
+<p xml:id="subtitle610" begin="24343750000t" end="24365416666t" region="region0" style="style0">Saya mahu awak berehat.</p>
+<p xml:id="subtitle611" begin="24366250000t" end="24385416666t" region="region0" style="style0">Berfikir dengan tenang.</p>
+<p xml:id="subtitle612" begin="24386250000t" end="24402500000t" region="region0" style="style0">Kalau selepas cuti</p>
+<p xml:id="subtitle613" begin="24405000000t" end="24429583333t" region="region0" style="style0">awak masih tak boleh terima realiti,</p>
+<p xml:id="subtitle614" begin="24435833333t" end="24452916666t" region="region0" style="style0">awak boleh letak jawatan.</p>
+<p xml:id="subtitle615" begin="24482916666t" end="24492916666t" region="region0" style="style0">Amir.</p>
+<p xml:id="subtitle616" begin="24503750000t" end="24524166666t" region="region0" style="style0">Eddy berharap kepada awak</p>
+<p xml:id="subtitle617" begin="24525833333t" end="24541666666t" region="region0" style="style0">untuk pimpin unit dia.</p>
+<p xml:id="subtitle618" begin="24545833333t" end="24563750000t" region="region0" style="style0">Jangan kecewakan impian dia.</p>
+<p xml:id="subtitle619" begin="24586250000t" end="24604166666t" region="region0" style="style0">Ini kucing kesayangan Eddy.</p>
+<p xml:id="subtitle620" begin="24657916666t" end="24675833333t" region="region0" style="style0">Amir perlu janji dengan kakak.</p>
+<p xml:id="subtitle621" begin="24706250000t" end="24724166666t" region="region0" style="style0">Amir jaga ia dengan baik, boleh?</p>
+<p xml:id="subtitle622" begin="25073333333t" end="25086666666t" region="region0" style="style0">Assalamualaikum.</p>
+<p xml:id="subtitle623" begin="25089583333t" end="25102500000t" region="region0" style="style0">Waalaikumsalam.</p>
+<p xml:id="subtitle624" begin="25142500000t" end="25155833333t" region="region0" style="style0">- Datuk.<br/>- Ya.</p>
+<p xml:id="subtitle625" begin="25168750000t" end="25190833333t" region="region0" style="style0">Sudah lama cucu datuk tak balik.</p>
+<p xml:id="subtitle626" begin="25201666666t" end="25219583333t" region="region0" style="style0">- Datuk sihat?<br/>- Alhamdulillah.</p>
+<p xml:id="subtitle627" begin="25225000000t" end="25237083333t" region="region0" style="style0">Jom, naik ke rumah dulu.</p>
+<p xml:id="subtitle628" begin="25564166666t" end="25578750000t" region="region0" style="style0">Kenapa, mak?</p>
+<p xml:id="subtitle629" begin="25727083333t" end="25744166666t" region="region0" style="style0">Walaupun aku ke sana,</p>
+<p xml:id="subtitle630" begin="25745000000t" end="25755833333t" region="region0" style="style0">kita tetap sahabat</p>
+<p xml:id="subtitle631" begin="25756666666t" end="25772083333t" region="region0" style="style0">sampai bila-bila.</p>
+<p xml:id="subtitle632" begin="25830000000t" end="25850833333t" region="region0" style="style0">Eddy!</p>
+<p xml:id="subtitle633" begin="25914583333t" end="25935416666t" region="region0" style="style0">Astaghfirullah hal'azim.</p>
+<p xml:id="subtitle634" begin="26578333333t" end="26590416666t" region="region0" style="style0">Kenapa, Amir?</p>
+<p xml:id="subtitle635" begin="26591250000t" end="26602500000t" region="region0" style="style0">Dah. Jom.</p>
+<p xml:id="subtitle636" begin="26603333333t" end="26611666666t" region="region0" style="style0">Eddy.</p>
+<p xml:id="subtitle637" begin="26685000000t" end="26693333333t" region="region0" style="style0">Eddy.</p>
+<p xml:id="subtitle638" begin="27040416666t" end="27071250000t" region="region0" style="style0">- Tam, kamu ada di sini?<br/>- Hussein.</p>
+<p xml:id="subtitle639" begin="27072083333t" end="27097916666t" region="region0" style="style0">Awalnya kau sampai, Hussein.</p>
+<p xml:id="subtitle640" begin="27098750000t" end="27127500000t" region="region0" style="style0">- Cakap banyak kerja.<br/>- Aduhai.</p>
+<p xml:id="subtitle641" begin="27430416666t" end="27446250000t" region="region0" style="style0">Jauh mengelamun.</p>
+<p xml:id="subtitle642" begin="27455000000t" end="27470416666t" region="region0" style="style0">Apa yang kamu fikirkan, Amir?</p>
+<p xml:id="subtitle643" begin="27491250000t" end="27509583333t" region="region0" style="style0">Rasanya saya nak berhenti kerja datuk.</p>
+<p xml:id="subtitle644" begin="27551250000t" end="27574166666t" region="region0" style="style0">Susah jadi ahli bomba, bukan?</p>
+<p xml:id="subtitle645" begin="27580000000t" end="27597083333t" region="region0" style="style0">Kerja yang paling susah</p>
+<p xml:id="subtitle646" begin="27597916666t" end="27626250000t" region="region0" style="style0">apabila kita memikul amanah.</p>
+<p xml:id="subtitle647" begin="27642083333t" end="27663750000t" region="region0" style="style0">Besar tanggungjawabnya.</p>
+<p xml:id="subtitle648" begin="27670416666t" end="27709166666t" region="region0" style="style0">Umpama nyawa orang lain</p>
+<p xml:id="subtitle649" begin="27712916666t" end="27727916666t" region="region0" style="style0">berada di tangan kita.</p>
+<p xml:id="subtitle650" begin="27732500000t" end="27760833333t" region="region0" style="style0">Tapi bukankah itu yang kamu mahu</p>
+<p xml:id="subtitle651" begin="27761666666t" end="27780416666t" region="region0" style="style0">semasa kamu ambil keputusan</p>
+<p xml:id="subtitle652" begin="27781250000t" end="27796666666t" region="region0" style="style0">untuk jadi ahli bomba dulu?</p>
+<p xml:id="subtitle653" begin="27808333333t" end="27847500000t" region="region0" style="style0">Kamu nak ikut jejak langkah<br/>arwah ayah kamu.</p>
+<p xml:id="subtitle654" begin="27873750000t" end="27912916666t" region="region0" style="style0">Tapi bezanya dia tahu risikonya.</p>
+<p xml:id="subtitle655" begin="27924166666t" end="27954166666t" region="region0" style="style0">Semangat dia tak pernah goyah.</p>
+<p xml:id="subtitle656" begin="27958750000t" end="28004583333t" region="region0" style="style0">Dia sanggup terima<br/>apa saja tugasan yang datang.</p>
+<p xml:id="subtitle657" begin="28016666666t" end="28032083333t" region="region0" style="style0">Itu tak sama, datuk.</p>
+<p xml:id="subtitle658" begin="28039583333t" end="28054583333t" region="region0" style="style0">Datuk tak faham.</p>
+<p xml:id="subtitle659" begin="28055833333t" end="28074583333t" region="region0" style="style0">Apa yang datuk tak faham?</p>
+<p xml:id="subtitle660" begin="28085416666t" end="28101666666t" region="region0" style="style0">Tentang kematian?</p>
+<p xml:id="subtitle661" begin="28147083333t" end="28164583333t" region="region0" style="style0">Semasa arwah nenek kamu</p>
+<p xml:id="subtitle662" begin="28172500000t" end="28191250000t" region="region0" style="style0">meninggal dunia dulu</p>
+<p xml:id="subtitle663" begin="28208333333t" end="28239583333t" region="region0" style="style0">kamu fikir datuk tak faham lagi<br/>tentang kematian?</p>
+<p xml:id="subtitle664" begin="28272083333t" end="28286666666t" region="region0" style="style0">Tidak, maksud Amir…</p>
+<p xml:id="subtitle665" begin="28287500000t" end="28319583333t" region="region0" style="style0">Ajal dan maut di tangan Allah.</p>
+<p xml:id="subtitle666" begin="28320416666t" end="28346250000t" region="region0" style="style0">Betul, bukan?</p>
+<p xml:id="subtitle667" begin="28352083333t" end="28378750000t" region="region0" style="style0">Ahli bomba itu meletakkan nyawa orang lain</p>
+<p xml:id="subtitle668" begin="28379583333t" end="28406250000t" region="region0" style="style0">lebih penting<br/>daripada nyawa mereka sendiri.</p>
+<p xml:id="subtitle669" begin="28416250000t" end="28450000000t" region="region0" style="style0">Bukankah itu prinsip sebagai ahli bomba?</p>
+<p xml:id="subtitle670" begin="28471250000t" end="28484166666t" region="region0" style="style0">Tapi</p>
+<p xml:id="subtitle671" begin="28492083333t" end="28507500000t" region="region0" style="style0">cuba kamu renung.</p>
+<p xml:id="subtitle672" begin="28518750000t" end="28542916666t" region="region0" style="style0">Apa legasi yang kamu mahu tinggalkan</p>
+<p xml:id="subtitle673" begin="28543750000t" end="28560416666t" region="region0" style="style0">di atas dunia ini</p>
+<p xml:id="subtitle674" begin="28565000000t" end="28586250000t" region="region0" style="style0">apabila kamu sudah tiada nanti?</p>
+<p xml:id="subtitle675" begin="28666250000t" end="28697500000t" region="region0" style="style0">Tak sangka dia anak arwah.</p>
+<p xml:id="subtitle676" begin="28698333333t" end="28712916666t" region="region0" style="style0">Betul.</p>
+<p xml:id="subtitle677" begin="28729583333t" end="28748750000t" region="region0" style="style0">Hussein, mereka dah sampai.</p>
+<p xml:id="subtitle678" begin="28754583333t" end="28782083333t" region="region0" style="style0">- Mereka tetamu itu?<br/>- Ya, rombongan itu.</p>
+<p xml:id="subtitle679" begin="28782916666t" end="28800416666t" region="region0" style="style0">Ramai juga.</p>
+<p xml:id="subtitle680" begin="28805416666t" end="28838750000t" region="region0" style="style0">Hussein, ini sedikit upah.</p>
+<p xml:id="subtitle681" begin="28848750000t" end="28862916666t" region="region0" style="style0">Terima kasih.</p>
+<p xml:id="subtitle682" begin="29124166666t" end="29150416666t" region="region0" style="style0">- Hantar ke rumah anak yatim?<br/>- Ya.</p>
+<p xml:id="subtitle683" begin="29153333333t" end="29166666666t" region="region0" style="style0">Tidak jauh pun dari sini.</p>
+<p xml:id="subtitle684" begin="29167500000t" end="29185833333t" region="region0" style="style0">Kami datang kerana mahu beri bekalan.</p>
+<p xml:id="subtitle685" begin="29207916666t" end="29222916666t" region="region0" style="style0">Awak selalu datang ke sini?</p>
+<p xml:id="subtitle686" begin="29225416666t" end="29233750000t" region="region0" style="style0">Tidak juga.</p>
+<p xml:id="subtitle687" begin="29234583333t" end="29257500000t" region="region0" style="style0">Ini pun baru kali kedua.</p>
+<p xml:id="subtitle688" begin="29262500000t" end="29281250000t" region="region0" style="style0">Kami akan ke mana-mana komuniti</p>
+<p xml:id="subtitle689" begin="29282083333t" end="29300000000t" region="region0" style="style0">yang perlukan bantuan.</p>
+<p xml:id="subtitle690" begin="29321250000t" end="29331250000t" region="region0" style="style0">Letak di sini.</p>
+<p xml:id="subtitle691" begin="29335416666t" end="29345416666t" region="region0" style="style0">Hai.</p>
+<p xml:id="subtitle692" begin="29349166666t" end="29367500000t" region="region0" style="style0">- Letak di sini?<br/>- Ya, di sini.</p>
+<p xml:id="subtitle693" begin="29370000000t" end="29388750000t" region="region0" style="style0">- Terima kasih.<br/>- Terima kasih.</p>
+<p xml:id="subtitle694" begin="29397916666t" end="29410833333t" region="region0" style="style0">Ini Doktor Liza.</p>
+<p xml:id="subtitle695" begin="29415833333t" end="29430416666t" region="region0" style="style0">Hai, selamat berkenalan.</p>
+<p xml:id="subtitle696" begin="29431250000t" end="29454166666t" region="region0" style="style0">- Hai, saya Amir.<br/>- Amir.</p>
+<p xml:id="subtitle697" begin="29455000000t" end="29487916666t" region="region0" style="style0">Mustika, periksa bekalan ubat selepas ini.</p>
+<p xml:id="subtitle698" begin="29488750000t" end="29499583333t" region="region0" style="style0">Apabila sudah periksa</p>
+<p xml:id="subtitle699" begin="29500416666t" end="29520000000t" region="region0" style="style0">mari buat mesyuarat pendek di sini.</p>
+<p xml:id="subtitle700" begin="29520833333t" end="29534166666t" region="region0" style="style0">- Okey.<br/>- Okey?</p>
+<p xml:id="subtitle701" begin="29535000000t" end="29547500000t" region="region0" style="style0">- Saya nak ke atas.<br/>- Okey.</p>
+<p xml:id="subtitle702" begin="29548333333t" end="29559166666t" region="region0" style="style0">Okey.</p>
+<p xml:id="subtitle703" begin="29590000000t" end="29602083333t" region="region0" style="style0">Dia doktor?</p>
+<p xml:id="subtitle704" begin="29608750000t" end="29619166666t" region="region0" style="style0">Ya.</p>
+<p xml:id="subtitle705" begin="29620000000t" end="29654166666t" region="region0" style="style0">Ada doktor, jurutera, pensyarah.</p>
+<p xml:id="subtitle706" begin="29655000000t" end="29676250000t" region="region0" style="style0">Kami semua daripada bidang yang berbeza.</p>
+<p xml:id="subtitle707" begin="29723333333t" end="29735416666t" region="region0" style="style0">Ikutlah kami esok.</p>
+<p xml:id="subtitle708" begin="29756666666t" end="29773333333t" region="region0" style="style0">- Ikut kamu semua?<br/>- Ya.</p>
+<p xml:id="subtitle709" begin="29774166666t" end="29790833333t" region="region0" style="style0">Kami nak hantar semua ini esok.</p>
+<p xml:id="subtitle710" begin="29795416666t" end="29806250000t" region="region0" style="style0">Jomlah.</p>
+<p xml:id="subtitle711" begin="29876666666t" end="29889583333t" region="region0" style="style0">Siapa itu?</p>
+<p xml:id="subtitle712" begin="29908333333t" end="29927500000t" region="region0" style="style0">Kawan dari Kuala Lumpur.</p>
+<p xml:id="subtitle713" begin="29943333333t" end="29965833333t" region="region0" style="style0">Datuk, esok Amir mahu…</p>
+<p xml:id="subtitle714" begin="29975000000t" end="29990416666t" region="region0" style="style0">Pergi sajalah.</p>
+<p xml:id="subtitle715" begin="29991250000t" end="30016250000t" region="region0" style="style0">Datuk boleh memancing seorang diri.</p>
+<p xml:id="subtitle716" begin="30677083333t" end="30690416666t" region="region0" style="style0">Amir, awak kerja apa?</p>
+<p xml:id="subtitle717" begin="30749166666t" end="30760833333t" region="region0" style="style0">Dia anggota bomba.</p>
+<p xml:id="subtitle718" begin="30761666666t" end="30775000000t" region="region0" style="style0">Hebatnya.</p>
+<p xml:id="subtitle719" begin="30775833333t" end="30798750000t" region="region0" style="style0">Kalau ada masa terluang dan berminat</p>
+<p xml:id="subtitle720" begin="30799583333t" end="30821250000t" region="region0" style="style0">bolehlah sertai program kami.</p>
+<p xml:id="subtitle721" begin="30822083333t" end="30841666666t" region="region0" style="style0">Kami perlukan orang hebat seperti awak.</p>
+<p xml:id="subtitle722" begin="30852500000t" end="30861250000t" region="region0" style="style0">Betul.</p>
+<p xml:id="subtitle723" begin="30868333333t" end="30882083333t" region="region0" style="style0">Insya-Allah.</p>
+<p xml:id="subtitle724" begin="30912500000t" end="30950416666t" region="region0" style="style0">Tempoh hari ada insiden di loji minyak.</p>
+<p xml:id="subtitle725" begin="30951250000t" end="30971250000t" region="region0" style="style0">Ada anggota terkorban.</p>
+<p xml:id="subtitle726" begin="30972083333t" end="30986250000t" region="region0" style="style0">Amir kenal dia?</p>
+<p xml:id="subtitle727" begin="31030416666t" end="31045833333t" region="region0" style="style0">Itu kawan baik saya.</p>
+<p xml:id="subtitle728" begin="31076666666t" end="31107916666t" region="region0" style="style0">Yakah? Maaf kerana tanya.</p>
+<p xml:id="subtitle729" begin="31127916666t" end="31140000000t" region="region0" style="style0">Makanlah.</p>
+<p xml:id="subtitle730" begin="31140833333t" end="31155416666t" region="region0" style="style0">Mahu apa-apa lagi?</p>
+<p xml:id="subtitle731" begin="31277083333t" end="31287083333t" region="region0" style="style0">Kopi?</p>
+<p xml:id="subtitle732" begin="31338333333t" end="31349166666t" region="region0" style="style0">Terima kasih.</p>
+<p xml:id="subtitle733" begin="31473750000t" end="31497083333t" region="region0" style="style0">Awak memang nak jadi bomba dari kecil?</p>
+<p xml:id="subtitle734" begin="31536250000t" end="31548333333t" region="region0" style="style0">Ya.</p>
+<p xml:id="subtitle735" begin="31567500000t" end="31587083333t" region="region0" style="style0">Semuanya disebabkan ayah saya.</p>
+<p xml:id="subtitle736" begin="31606666666t" end="31630416666t" region="region0" style="style0">Dia pun anggota bomba dulu.</p>
+<p xml:id="subtitle737" begin="31652500000t" end="31671666666t" region="region0" style="style0">Dia meninggal semasa selamatkan budak.</p>
+<p xml:id="subtitle738" begin="31684583333t" end="31700416666t" region="region0" style="style0">Ketika itu saya masih kecil.</p>
+<p xml:id="subtitle739" begin="31745833333t" end="31764583333t" region="region0" style="style0">Saya masih ingat</p>
+<p xml:id="subtitle740" begin="31783750000t" end="31803333333t" region="region0" style="style0">ayah saya terima pingat.</p>
+<p xml:id="subtitle741" begin="31804166666t" end="31822083333t" region="region0" style="style0">Mak saya yang ambilkan.</p>
+<p xml:id="subtitle742" begin="31842083333t" end="31862500000t" region="region0" style="style0">Selepas itu ramai orang jumpa mak saya.</p>
+<p xml:id="subtitle743" begin="31863333333t" end="31882083333t" region="region0" style="style0">Ucap terima kasih kerana</p>
+<p xml:id="subtitle744" begin="31889583333t" end="31909166666t" region="region0" style="style0">dulu ayah saya selalu tolong orang.</p>
+<p xml:id="subtitle745" begin="31910000000t" end="31934583333t" region="region0" style="style0">Bagi mereka ayah saya ibarat seorang wira.</p>
+<p xml:id="subtitle746" begin="31962500000t" end="31982500000t" region="region0" style="style0">Sebab itu saya nak jadi seperti ayah saya.</p>
+<p xml:id="subtitle747" begin="32045416666t" end="32066250000t" region="region0" style="style0">Ramai orang di luar sana</p>
+<p xml:id="subtitle748" begin="32067083333t" end="32084583333t" region="region0" style="style0">perlukan orang seperti kita.</p>
+<p xml:id="subtitle749" begin="32096666666t" end="32131250000t" region="region0" style="style0">Buat kebaikan kemudian<br/>buang semua kebaikan itu</p>
+<p xml:id="subtitle750" begin="32132083333t" end="32142916666t" region="region0" style="style0">ke dalam laut.</p>
+<p xml:id="subtitle751" begin="32149583333t" end="32171666666t" region="region0" style="style0">Buat baik dan campaknya ke dalam laut.</p>
+<p xml:id="subtitle752" begin="32207500000t" end="32223750000t" region="region1" style="style0">Apa yang buat awak gembira?</p>
+<p xml:id="subtitle753" begin="32228333333t" end="32240416666t" region="region0" style="style0">Saya?</p>
+<p xml:id="subtitle754" begin="32256666666t" end="32281250000t" region="region0" style="style0">Sama seperti awak. Tolong orang.</p>
+<p xml:id="subtitle755" begin="32286666666t" end="32303750000t" region="region0" style="style0">Tapi tolong semampu saya.</p>
+<p xml:id="subtitle756" begin="32380416666t" end="32395416666t" region="region0" style="style0">Selain mengajar,</p>
+<p xml:id="subtitle757" begin="32396250000t" end="32415000000t" region="region0" style="style0">saya buat kerja amal macam inilah.</p>
+<p xml:id="subtitle758" begin="32432500000t" end="32452500000t" region="region0" style="style0">Setiap kali saya dan kawan-kawan saya</p>
+<p xml:id="subtitle759" begin="32453333333t" end="32472500000t" region="region0" style="style0">tolong orang seperti ini</p>
+<p xml:id="subtitle760" begin="32473333333t" end="32505416666t" region="region0" style="style0">itulah yang menjadi kepuasan buat saya.</p>
+<p xml:id="subtitle761" begin="32513333333t" end="32529166666t" region="region0" style="style0">Itu yang buat saya gembira.</p>
+<p xml:id="subtitle762" begin="32888333333t" end="32905000000t" region="region0" style="style0">Jadi, jumpa awak di Kuala Lumpur?</p>
+<p xml:id="subtitle763" begin="32905833333t" end="32916666666t" region="region0" style="style0">Boleh.</p>
+<p xml:id="subtitle764" begin="32926666666t" end="32948333333t" region="region0" style="style0">- Hati-hati.<br/>- Terima kasih.</p>
+<p xml:id="subtitle765" begin="32990833333t" end="33015416666t" region="region0" style="style0">- Betul?<br/>- Bila-bila saja?</p>
+<p xml:id="subtitle766" begin="33026250000t" end="33039166666t" region="region0" style="style0">Jentera awak.</p>
+<p xml:id="subtitle767" begin="33062083333t" end="33074166666t" region="region0" style="style0">Bila-bila saja.</p>
+<p xml:id="subtitle768" begin="33090833333t" end="33107916666t" region="region0" style="style0">Sudah sedia, semua?</p>
+<p xml:id="subtitle769" begin="33108750000t" end="33122916666t" region="region0" style="style0">Kita ikut laluan biasa.</p>
+<p xml:id="subtitle770" begin="33123750000t" end="33135833333t" region="region0" style="style0">- Okey.<br/>- Jom.</p>
+<p xml:id="subtitle771" begin="33240000000t" end="33252083333t" region="region0" style="style0"><span style="style1">Awak pula?</span></p>
+<p xml:id="subtitle772" begin="33255416666t" end="33270833333t" region="region0" style="style0"><span style="style1">Apa buat awak gembira?</span></p>
+<p xml:id="subtitle773" begin="33287916666t" end="33312500000t" region="region0" style="style0">Apabila saya dapat<br/>selamatkan nyawa seseorang.</p>
+<p xml:id="subtitle774" begin="33328750000t" end="33344166666t" region="region0" style="style0"><span style="style1">Saya rasa berjasa.</span></p>
+<p xml:id="subtitle775" begin="33352500000t" end="33381250000t" region="region0" style="style0">Dapat tolong masyarakat<br/>dengan kebolehan saya.</p>
+<p xml:id="subtitle776" begin="33382083333t" end="33394583333t" region="region0" style="style0">Walaupun</p>
+<p xml:id="subtitle777" begin="33425000000t" end="33446250000t" region="region0" style="style0">kita tak boleh melawan takdir.</p>
+<p xml:id="subtitle778" begin="33473333333t" end="33484166666t" region="region0" style="style0">Faham.</p>
+<p xml:id="subtitle779" begin="33511250000t" end="33545416666t" region="region0" style="style0">Betul, kita memang tak boleh lawan takdir.</p>
+<p xml:id="subtitle780" begin="33563750000t" end="33585833333t" region="region0" style="style0">Tapi apa yang penting</p>
+<p xml:id="subtitle781" begin="33586666666t" end="33609583333t" region="region0" style="style0">apa yang kita buat selepas itu.</p>
+<p xml:id="subtitle782" begin="33658333333t" end="33671666666t" region="region0" style="style0">Jangan mengalah.</p>
+<p xml:id="subtitle783" begin="33837500000t" end="33858333333t" region="region0" style="style0">- Okey, datuk. Saya balik dulu.<br/>- Baiklah.</p>
+<p xml:id="subtitle784" begin="34236666666t" end="34246250000t" region="region0" style="style0">Tuan.</p>
+<p xml:id="subtitle785" begin="34282083333t" end="34293750000t" region="region0" style="style0">Amir.</p>
+<p xml:id="subtitle786" begin="34299583333t" end="34317083333t" region="region0" style="style0">Sudah bersedia untuk bertugas?</p>
+<p xml:id="subtitle787" begin="34327500000t" end="34337916666t" region="region0" style="style0">Sedia, tuan.</p>
+<p xml:id="subtitle788" begin="34375000000t" end="34387916666t" region="region0" style="style0">Pasukan.</p>
+<p xml:id="subtitle789" begin="34409166666t" end="34422916666t" region="region0" style="style0">Aku mahu minta maaf.</p>
+<p xml:id="subtitle790" begin="34430416666t" end="34446666666t" region="region0" style="style0">Aku tak patut buat begitu.</p>
+<p xml:id="subtitle791" begin="34452083333t" end="34472083333t" region="region0" style="style0">Aku harap kamu semua boleh maafkan aku.</p>
+<p xml:id="subtitle792" begin="34561250000t" end="34572500000t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle793" begin="34590000000t" end="34601666666t" region="region0" style="style0">Aku minta maaf.</p>
+<p xml:id="subtitle794" begin="34642916666t" end="34660000000t" region="region0" style="style0">Kalau kau, boleh saja.</p>
+<p xml:id="subtitle795" begin="34667500000t" end="34690416666t" region="region0" style="style0">Kalau boleh,<br/>aku mahu berlumba dengan kau lagi.</p>
+<p xml:id="subtitle796" begin="34691250000t" end="34705000000t" region="region0" style="style0">Bila-bila saja, kawan.</p>
+<p xml:id="subtitle797" begin="34738333333t" end="34751666666t" region="region0" style="style0">Mulai hari ini</p>
+<p xml:id="subtitle798" begin="34756250000t" end="34773750000t" region="region0" style="style0">Amir akan pimpin Unit Alpha.</p>
+<p xml:id="subtitle799" begin="34900000000t" end="34909166666t" region="region0" style="style0">Tuan.</p>
+<p xml:id="subtitle800" begin="34910000000t" end="34924583333t" region="region0" style="style0">- Helo.<br/>- Selamat datang.</p>
+<p xml:id="subtitle801" begin="34925416666t" end="34937916666t" region="region0" style="style0">CEO sudah tunggu di atas.</p>
+<p xml:id="subtitle802" begin="34938750000t" end="34956250000t" region="region0" style="style0">- Silakan.<br/>- Terima kasih.</p>
+<p xml:id="subtitle803" begin="34957083333t" end="35003750000t" region="region0" style="style0">Pegawai kami menjumpai sebuah bangkai van</p>
+<p xml:id="subtitle804" begin="35004583333t" end="35036250000t" region="region0" style="style0">berhampiran kawasan letupan<br/>di loji utama Texvin.</p>
+<p xml:id="subtitle805" begin="35052916666t" end="35078750000t" region="region1" style="style0">Kami percaya van itu yang awak jumpa.</p>
+<p xml:id="subtitle806" begin="35079583333t" end="35093333333t" region="region0" style="style0">Mereka letak van itu di situ</p>
+<p xml:id="subtitle807" begin="35094166666t" end="35107916666t" region="region0" style="style0">dan keluar dengan staf lain</p>
+<p xml:id="subtitle808" begin="35108750000t" end="35120000000t" region="region0" style="style0">semasa pertukaran syif.</p>
+<p xml:id="subtitle809" begin="35160000000t" end="35181666666t" region="region0" style="style0">Tapi mengikut pengurusan loji</p>
+<p xml:id="subtitle810" begin="35182500000t" end="35207916666t" region="region0" style="style0"><span style="style1">tempat itu berada</span><br/><span style="style1">di dalam kawasan kawalan ketat.</span></p>
+<p xml:id="subtitle811" begin="35208750000t" end="35225000000t" region="region0" style="style0"><span style="style1">Kenderaan biasa tak boleh masuk.</span></p>
+<p xml:id="subtitle812" begin="35225833333t" end="35252916666t" region="region0" style="style0">Kami sudah periksa<br/>dengan pihak keselamatan.</p>
+<p xml:id="subtitle813" begin="35253750000t" end="35280833333t" region="region0" style="style0"><span style="style1">Ada dua orang</span><br/><span style="style1">di dalam van itu termasuk pemandu.</span></p>
+<p xml:id="subtitle814" begin="35281666666t" end="35295416666t" region="region0" style="style0"><span style="style1">Tapi lepas semakan</span></p>
+<p xml:id="subtitle815" begin="35296250000t" end="35317500000t" region="region0" style="style0">semua maklumat itu palsu.</p>
+<p xml:id="subtitle816" begin="35325000000t" end="35338750000t" region="region0" style="style0">LOBI UTAMA</p>
+<p xml:id="subtitle817" begin="35431250000t" end="35456250000t" region="region0" style="style0"><span style="style1">Kami perlukan bantuan!</span></p>
+<p xml:id="subtitle818" begin="35466250000t" end="35483750000t" region="region0" style="style0">Ada kecemasan di bangunan Texvin.</p>
+<p xml:id="subtitle819" begin="35484583333t" end="35503750000t" region="region0" style="style0">Mari ikut aku.</p>
+<p xml:id="subtitle820" begin="35523750000t" end="35532916666t" region="region0" style="style0">Kenapa ini?</p>
+<p xml:id="subtitle821" begin="35533750000t" end="35549166666t" region="region0" style="style0">Ada kes di bangunan Texvin.</p>
+<p xml:id="subtitle822" begin="35550000000t" end="35575833333t" region="region0" style="style0"><span style="style1">Pasukan Anti pengganas daripada PDRM</span></p>
+<p xml:id="subtitle823" begin="35576666666t" end="35595416666t" region="region0" style="style0"><span style="style1">telah sampai di bangunan Texvin</span></p>
+<p xml:id="subtitle824" begin="35596250000t" end="35614166666t" region="region0" style="style0"><span style="style1">lebih kurang satu jam yang lalu</span></p>
+<p xml:id="subtitle825" begin="35615000000t" end="35632500000t" region="region0" style="style0"><span style="style1">setelah menerima panggilan kecemasan</span></p>
+<p xml:id="subtitle826" begin="35633333333t" end="35654166666t" region="region0" style="style0"><span style="style1">daripada pengawal keselamatan bangunan.</span></p>
+<p xml:id="subtitle827" begin="35655000000t" end="35672083333t" region="region0" style="style0"><span style="style1">Tapi baru sebentar tadi</span></p>
+<p xml:id="subtitle828" begin="35672916666t" end="35688333333t" region="region0" style="style0"><span style="style1">kami sendiri telah terdengar</span></p>
+<p xml:id="subtitle829" begin="35689166666t" end="35709166666t" region="region0" style="style0"><span style="style1">bunyi tembakan dari dalam bangunan.</span></p>
+<p xml:id="subtitle830" begin="35710000000t" end="35722500000t" region="region0" style="style0">Tuan dan Hisham di sana?</p>
+<p xml:id="subtitle831" begin="35723333333t" end="35740000000t" region="region0" style="style0">Kami telefon tadi, tapi tak jawab.</p>
+<p xml:id="subtitle832" begin="35740833333t" end="35749166666t" region="region0" style="style0">Bomba dah sampai?</p>
+<p xml:id="subtitle833" begin="35750000000t" end="35767916666t" region="region0" style="style0">Ada, satu dari Balai Pudu</p>
+<p xml:id="subtitle834" begin="35768750000t" end="35786666666t" region="region0" style="style0">yang sudah bersedia di lokasi.</p>
+<p xml:id="subtitle835" begin="35787500000t" end="35802500000t" region="region0" style="style0">Kita perlu bersiap sedia.</p>
+<p xml:id="subtitle836" begin="35806250000t" end="35823333333t" region="region0" style="style0">Jordan, hubungi Unit Udara.</p>
+<p xml:id="subtitle837" begin="35824166666t" end="35836250000t" region="region0" style="style0">Pasukan, bersiap sedia.</p>
+<p xml:id="subtitle838" begin="35837083333t" end="35860416666t" region="region0" style="style0">Bersiap sedia, semua. Pergi!</p>
+<p xml:id="subtitle839" begin="35905833333t" end="35927083333t" region="region0" style="style0">Kami tidak pasti apa yang berlaku</p>
+<p xml:id="subtitle840" begin="35927916666t" end="35958333333t" region="region0" style="style0">tapi boleh dilihat polis<br/>sedang membawa satu mayat</p>
+<p xml:id="subtitle841" begin="35959166666t" end="35981666666t" region="region0" style="style0">dan juga seorang individu telah ditahan.</p>
+<p xml:id="subtitle842" begin="36050416666t" end="36061666666t" region="region0" style="style0">Lari!</p>
+<p xml:id="subtitle843" begin="36127916666t" end="36162083333t" region="region0" style="style0"><span style="style1">Perhatian! Ini pengumuman kecemasan.</span></p>
+<p xml:id="subtitle844" begin="36162916666t" end="36184583333t" region="region0" style="style0"><span style="style1">Semua pekerja dan pelawat</span></p>
+<p xml:id="subtitle845" begin="36185416666t" end="36225416666t" region="region0" style="style0"><span style="style1">diminta keluar dengan tenang dan teratur.</span></p>
+<p xml:id="subtitle846" begin="36226250000t" end="36248750000t" region="region0" style="style0"><span style="style1">Sila ikut laluan kecemasan.</span></p>
+<p xml:id="subtitle847" begin="36249583333t" end="36267916666t" region="region0" style="style0">Minta perhatian.</p>
+<p xml:id="subtitle848" begin="36268750000t" end="36293750000t" region="region1" style="style0">Panggilan kecemasan.</p>
+<p xml:id="subtitle849" begin="36294583333t" end="36310833333t" region="region1" style="style0"><span style="style1">Kebakaran bangunan.</span></p>
+<p xml:id="subtitle850" begin="36319583333t" end="36346250000t" region="region0" style="style0">Pasukan. Bergerak!</p>
+<p xml:id="subtitle851" begin="36347083333t" end="36395416666t" region="region0" style="style0"><span style="style1">Kebakaran bangunan di Menara Texvin.</span></p>
+<p xml:id="subtitle852" begin="36400000000t" end="36417916666t" region="region0" style="style0"><span style="style1">Jalan Sultan Ismail.</span></p>
+<p xml:id="subtitle853" begin="36427500000t" end="36463333333t" region="region1" style="style0"><span style="style1">Bomba 05, berlepas sekarang</span><br/><span style="style1">untuk operasi menyelamat.</span></p>
+<p xml:id="subtitle854" begin="37258750000t" end="37291250000t" region="region0" style="style0"><span style="style1">Cik, boleh tolong ceritakan</span><br/><span style="style1">apa yang terjadi di sini?</span></p>
+<p xml:id="subtitle855" begin="37292083333t" end="37307500000t" region="region0" style="style0"><span style="style1">Saya pun tak pasti apa berlaku.</span></p>
+<p xml:id="subtitle856" begin="37308333333t" end="37336666666t" region="region0" style="style0"><span style="style1">Kita semua turun dari tingkat 30</span><br/><span style="style1">tanpa bawa apa-apa.</span></p>
+<p xml:id="subtitle857" begin="37337500000t" end="37355000000t" region="region0" style="style0"><span style="style1">Rasa nak mati!</span></p>
+<p xml:id="subtitle858" begin="37454166666t" end="37464166666t" region="region0" style="style0">Selamat!</p>
+<p xml:id="subtitle859" begin="37551250000t" end="37568750000t" region="region0" style="style0">Amir, kita baru terima berita</p>
+<p xml:id="subtitle860" begin="37569583333t" end="37582083333t" region="region0" style="style0">ada mangsa di helipad</p>
+<p xml:id="subtitle861" begin="37582916666t" end="37597500000t" region="region1" style="style0">termasuk Tn. Anuar dan Hisham.</p>
+<p xml:id="subtitle862" begin="37598333333t" end="37606666666t" region="region0" style="style0">Faham, tuan.</p>
+<p xml:id="subtitle863" begin="37645000000t" end="37665833333t" region="region0" style="style0"><span style="style1">Saya ada visual mereka.</span></p>
+<p xml:id="subtitle864" begin="37787500000t" end="37797500000t" region="region0" style="style0">- Tuan!<br/>- Amir!</p>
+<p xml:id="subtitle865" begin="37798333333t" end="37810000000t" region="region0" style="style0">Apa yang berlaku, tuan?</p>
+<p xml:id="subtitle866" begin="37818750000t" end="37841250000t" region="region0" style="style0">Pengganas. Ada dua letupan bom berlaku,</p>
+<p xml:id="subtitle867" begin="37842083333t" end="37859166666t" region="region0" style="style0">tapi tak pasti berapa bom dipasang.</p>
+<p xml:id="subtitle868" begin="37860000000t" end="37873750000t" region="region0" style="style0">Semua sistem rosak.</p>
+<p xml:id="subtitle869" begin="37874583333t" end="37889583333t" region="region0" style="style0">Ada orang lagi di tingkat 85?</p>
+<p xml:id="subtitle870" begin="37890416666t" end="37904166666t" region="region0" style="style0">Entah, menurut orang Texvin</p>
+<p xml:id="subtitle871" begin="37905000000t" end="37930416666t" region="region0" style="style0">tiada orang bekerja di tingkat 85<br/>dan ke atas.</p>
+<p xml:id="subtitle872" begin="37931250000t" end="37946250000t" region="region0" style="style0">Tapi ramai dapat diselamatkan</p>
+<p xml:id="subtitle873" begin="37947083333t" end="37959583333t" region="region0" style="style0">semasa insiden tebusan.</p>
+<p xml:id="subtitle874" begin="37960416666t" end="37975000000t" region="region0" style="style0">Okey, kami akan masuk</p>
+<p xml:id="subtitle875" begin="37975833333t" end="37984166666t" region="region0" style="style0">dan selamatkan.</p>
+<p xml:id="subtitle876" begin="37985000000t" end="37998750000t" region="region0" style="style0">Saya ke PKB dan hubungi.</p>
+<p xml:id="subtitle877" begin="37999583333t" end="38017500000t" region="region0" style="style0">- Baik, tuan!<br/>- Okey.</p>
+<p xml:id="subtitle878" begin="38081666666t" end="38100000000t" region="region0" style="style0">Saya mahu kamu naik ke tingkat atas</p>
+<p xml:id="subtitle879" begin="38100833333t" end="38115833333t" region="region0" style="style0">dan bawa mangsa turun</p>
+<p xml:id="subtitle880" begin="38116666666t" end="38125000000t" region="region0" style="style0">dengan selamat.</p>
+<p xml:id="subtitle881" begin="38125833333t" end="38134583333t" region="region0" style="style0">- Faham?<br/>- Faham!</p>
+<p xml:id="subtitle882" begin="38135416666t" end="38143750000t" region="region0" style="style0">Tuan.</p>
+<p xml:id="subtitle883" begin="38144583333t" end="38162083333t" region="region0" style="style0">Sekarang ini apa situasinya?</p>
+<p xml:id="subtitle884" begin="38162916666t" end="38172916666t" region="region0" style="style0">Unit kami</p>
+<p xml:id="subtitle885" begin="38173750000t" end="38195000000t" region="region0" style="style0">sedang kosongkan tingkat 79 dan ke bawah</p>
+<p xml:id="subtitle886" begin="38195833333t" end="38208333333t" region="region0" style="style0">untuk cari mangsa.</p>
+<p xml:id="subtitle887" begin="38209166666t" end="38230416666t" region="region0" style="style0">Jadi kita perlu berkumpul di tingkat 77.</p>
+<p xml:id="subtitle888" begin="38231250000t" end="38239583333t" region="region0" style="style0">Lif bomba?</p>
+<p xml:id="subtitle889" begin="38240416666t" end="38256250000t" region="region0" style="style0">Lif bomba tak boleh digunakan</p>
+<p xml:id="subtitle890" begin="38257083333t" end="38275416666t" region="region0" style="style0">kerana ada insiden di bilik motor lif.</p>
+<p xml:id="subtitle891" begin="38276250000t" end="38284583333t" region="region0" style="style0">Okey, encik.</p>
+<p xml:id="subtitle892" begin="38285416666t" end="38301250000t" region="region0" style="style0">Unit kami akan pergi</p>
+<p xml:id="subtitle893" begin="38302083333t" end="38318333333t" region="region0" style="style0">- ke tempat persediaan.<br/>- Baik.</p>
+<p xml:id="subtitle894" begin="38319166666t" end="38335416666t" region="region0" style="style0">Fahmi, bersedia.</p>
+<p xml:id="subtitle895" begin="38336250000t" end="38347916666t" region="region0" style="style0">Ambil beg bangunan.</p>
+<p xml:id="subtitle896" begin="38348750000t" end="38361666666t" region="region0" style="style0">- Okey, mari!<br/>- Baiklah.</p>
+<p xml:id="subtitle897" begin="38362500000t" end="38387500000t" region="region0" style="style0">Kami terima berita<br/>dalam perjalanan ke sini.</p>
+<p xml:id="subtitle898" begin="38388333333t" end="38410416666t" region="region0" style="style0">- Gerak!<br/>- Gerak!</p>
+<p xml:id="subtitle899" begin="38430833333t" end="38456250000t" region="region0" style="style0">Pintu kecemasan sudah roboh sepenuhnya.</p>
+<p xml:id="subtitle900" begin="38465416666t" end="38475000000t" region="region0" style="style0">Okey, tak apa.</p>
+<p xml:id="subtitle901" begin="38475833333t" end="38485833333t" region="region0" style="style0">Kita cuba ini.</p>
+<p xml:id="subtitle902" begin="38535833333t" end="38562916666t" region="region0" style="style0">Kami masih lagi berada di tempat kejadian.</p>
+<p xml:id="subtitle903" begin="38563750000t" end="38572083333t" region="region0" style="style0"><span style="style1">Sebentar tadi</span></p>
+<p xml:id="subtitle904" begin="38572916666t" end="38594583333t" region="region0" style="style0"><span style="style1">berlakunya letupan yang kedua.</span></p>
+<p xml:id="subtitle905" begin="38595416666t" end="38615833333t" region="region0" style="style0"><span style="style1">Ramai anggota bomba masuk</span><br/><span style="style1">ke dalam bangunan</span></p>
+<p xml:id="subtitle906" begin="38616666666t" end="38640833333t" region="region0" style="style0"><span style="style1">untuk memadamkan kebakaran di tingkat 79</span></p>
+<p xml:id="subtitle907" begin="38641666666t" end="38660416666t" region="region0" style="style0"><span style="style1">dan mangsa-mangsa berjaya diselamatkan</span></p>
+<p xml:id="subtitle908" begin="38661250000t" end="38693333333t" region="region1" style="style0"><span style="style1">oleh Unit Udara Bomba</span><br/><span style="style1">di helipad sebentar tadi.</span></p>
+<p xml:id="subtitle909" begin="38784166666t" end="38799166666t" region="region1" style="style0">TEMPAT BERKUMPUL</p>
+<p xml:id="subtitle910" begin="39082500000t" end="39113750000t" region="region0" style="style0">- Beri laluan!<br/>- Ke tepi!</p>
+<p xml:id="subtitle911" begin="39114583333t" end="39140416666t" region="region0" style="style0">- Beri laluan!<br/>- Ikut kiri.</p>
+<p xml:id="subtitle912" begin="39141666666t" end="39157500000t" region="region0" style="style0">Jangan menghalang, ikut kiri!</p>
+<p xml:id="subtitle913" begin="39158333333t" end="39170833333t" region="region0" style="style0">Beri laluan lagi.</p>
+<p xml:id="subtitle914" begin="39171666666t" end="39180000000t" region="region0" style="style0">Encik,</p>
+<p xml:id="subtitle915" begin="39181250000t" end="39207083333t" region="region0" style="style0">ada berapa orang di dalam skuad?</p>
+<p xml:id="subtitle916" begin="39208333333t" end="39217083333t" region="region0" style="style0">Ada 20 anggota</p>
+<p xml:id="subtitle917" begin="39217916666t" end="39235000000t" region="region0" style="style0">- yang sedang bersedia.<br/>- Baik!</p>
+<p xml:id="subtitle918" begin="39235833333t" end="39245416666t" region="region0" style="style0">- Alpha, mari!<br/>- Ya!</p>
+<p xml:id="subtitle919" begin="39246250000t" end="39262083333t" region="region0" style="style0">- Ke tepi!<br/>- Minta ke tepi!</p>
+<p xml:id="subtitle920" begin="39262916666t" end="39277500000t" region="region0" style="style0">Ke tepi!</p>
+<p xml:id="subtitle921" begin="39278333333t" end="39290000000t" region="region0" style="style0">Beri laluan.</p>
+<p xml:id="subtitle922" begin="39309583333t" end="39339166666t" region="region0" style="style0">Syahmi, Amirul, Zarul, ikut saya.</p>
+<p xml:id="subtitle923" begin="39340000000t" end="39355416666t" region="region0" style="style0">Yang lain tunggu arahan.</p>
+<p xml:id="subtitle924" begin="39356250000t" end="39365000000t" region="region0" style="style0">Baik, encik!</p>
+<p xml:id="subtitle925" begin="39365833333t" end="39374166666t" region="region0" style="style0">Jom.</p>
+<p xml:id="subtitle926" begin="39440416666t" end="39451666666t" region="region0" style="style0">CECAIR NITROGEN</p>
+<p xml:id="subtitle927" begin="39724583333t" end="39746666666t" region="region0" style="style0">- Sambungkan kepada semua unit.<br/>- Baik, tuan!</p>
+<p xml:id="subtitle928" begin="39763750000t" end="39779166666t" region="region0" style="style0">Tuan, saluran sudah sedia!</p>
+<p xml:id="subtitle929" begin="39792916666t" end="39806250000t" region="region0" style="style0">Unit dalam bangunan.</p>
+<p xml:id="subtitle930" begin="39807083333t" end="39817916666t" region="region0" style="style0">Apabila sampai</p>
+<p xml:id="subtitle931" begin="39818750000t" end="39829166666t" region="region0" style="style0">nilai tahap kebakaran</p>
+<p xml:id="subtitle932" begin="39830000000t" end="39847500000t" region="region0" style="style0">sebelum masuk tingkat 79.</p>
+<p xml:id="subtitle933" begin="39869583333t" end="39880000000t" region="region0" style="style0">Alpha.</p>
+<p xml:id="subtitle934" begin="39880833333t" end="39899583333t" region="region0" style="style0">Ini PKB, status.</p>
+<p xml:id="subtitle935" begin="39900416666t" end="39917083333t" region="region0" style="style0"><span style="style1">PKB, ini Alpha.</span></p>
+<p xml:id="subtitle936" begin="39917916666t" end="39936666666t" region="region0" style="style0"><span style="style1">Alpha berjaya masuk ke dalam bangunan.</span></p>
+<p xml:id="subtitle937" begin="39937500000t" end="39953750000t" region="region0" style="style0"><span style="style1">Kami sekarang di tingkat 100.</span></p>
+<p xml:id="subtitle938" begin="39959166666t" end="39974583333t" region="region0" style="style0">Alpha, untuk makluman</p>
+<p xml:id="subtitle939" begin="39975416666t" end="39987916666t" region="region0" style="style0">unit belum sampai</p>
+<p xml:id="subtitle940" begin="39988750000t" end="39997083333t" region="region0" style="style0">di sana.</p>
+<p xml:id="subtitle941" begin="39997916666t" end="40013333333t" region="region0" style="style0">Api belum dikawal.</p>
+<p xml:id="subtitle942" begin="40014166666t" end="40026666666t" region="region0" style="style0"><span style="style1">Alpha, terima.</span></p>
+<p xml:id="subtitle943" begin="40031666666t" end="40043333333t" region="region0" style="style0">Pelan bangunan.</p>
+<p xml:id="subtitle944" begin="40376250000t" end="40392083333t" region="region0" style="style0">Fauzi, Syahmi.</p>
+<p xml:id="subtitle945" begin="40392916666t" end="40407916666t" region="region0" style="style0">- Periksa bilik ini.<br/>- Baik.</p>
+<p xml:id="subtitle946" begin="40460000000t" end="40475416666t" region="region0" style="style0">Bagaimana dengan sistem pam air?</p>
+<p xml:id="subtitle947" begin="40489583333t" end="40505000000t" region="region0" style="style0">Bekalan elektrik diberhentikan</p>
+<p xml:id="subtitle948" begin="40505833333t" end="40516666666t" region="region0" style="style0">ke sistem pam air.</p>
+<p xml:id="subtitle949" begin="40525000000t" end="40542083333t" region="region0" style="style0">Sistem pam air tak boleh berfungsi.</p>
+<p xml:id="subtitle950" begin="40548750000t" end="40566666666t" region="region0" style="style0">PKB, ini Charlie.</p>
+<p xml:id="subtitle951" begin="40567500000t" end="40583333333t" region="region0" style="style0">Sistem pam air tak berfungsi.</p>
+<p xml:id="subtitle952" begin="40584166666t" end="40608750000t" region="region0" style="style0">Mungkin tak cukup air<br/>untuk padam kebakaran.</p>
+<p xml:id="subtitle953" begin="40609583333t" end="40617916666t" region="region0" style="style0"><span style="style1">Charlie,</span></p>
+<p xml:id="subtitle954" begin="40618750000t" end="40636666666t" region="region0" style="style0">lapor segera jika ada perkembangan.</p>
+<p xml:id="subtitle955" begin="40637500000t" end="40651666666t" region="region0" style="style0">Charlie terima. Tamat.</p>
+<p xml:id="subtitle956" begin="40652500000t" end="40669583333t" region="region0" style="style0">Sistem pam air tak berfungsi.</p>
+<p xml:id="subtitle957" begin="40691250000t" end="40699583333t" region="region0" style="style0">Apa maksud, tuan?</p>
+<p xml:id="subtitle958" begin="40700416666t" end="40712916666t" region="region0" style="style0">Sumber air untuk kawal api</p>
+<p xml:id="subtitle959" begin="40713750000t" end="40732500000t" region="region0" style="style0">di tingkat 79 tak cukup.</p>
+<p xml:id="subtitle960" begin="41195416666t" end="41206666666t" region="region0" style="style0">PKB, ini Alpha.</p>
+<p xml:id="subtitle961" begin="41214583333t" end="41230000000t" region="region0" style="style0">Dah periksa tangga kecemasan.</p>
+<p xml:id="subtitle962" begin="41236250000t" end="41249583333t" region="region0" style="style0">Atas tak dapat masuk.</p>
+<p xml:id="subtitle963" begin="41250416666t" end="41265416666t" region="region0" style="style0">Asap mula masuk tingkat bawah.</p>
+<p xml:id="subtitle964" begin="41266250000t" end="41282500000t" region="region0" style="style0"><span style="style1">Pintu rintangan api mungkin rosak.</span></p>
+<p xml:id="subtitle965" begin="41283333333t" end="41295000000t" region="region0" style="style0">Syaf lif?</p>
+<p xml:id="subtitle966" begin="41295833333t" end="41307083333t" region="region0" style="style0"><span style="style1">Ia nampak jelas.</span></p>
+<p xml:id="subtitle967" begin="41307916666t" end="41326250000t" region="region0" style="style0">Tiada kesan asap ataupun api.</p>
+<p xml:id="subtitle968" begin="41327083333t" end="41353750000t" region="region0" style="style0">Cuma bilik motor lif tak nampak kukuh.</p>
+<p xml:id="subtitle969" begin="41354583333t" end="41368750000t" region="region0" style="style0">Ada kemungkinan akan runtuh.</p>
+<p xml:id="subtitle970" begin="41369583333t" end="41391250000t" region="region0" style="style0">Teruskan operasi mencari dan menyelamat.</p>
+<p xml:id="subtitle971" begin="41392083333t" end="41400416666t" region="region0" style="style0"><span style="style1">Tamat.</span></p>
+<p xml:id="subtitle972" begin="41466666666t" end="41499583333t" region="region0" style="style0"><span style="style1">Evakuasi penuh telah berjaya dilakukan</span><br/><span style="style1">di bangunan Texvin.</span></p>
+<p xml:id="subtitle973" begin="41500416666t" end="41519583333t" region="region1" style="style0"><span style="style1">Pihak bomba sedang menuju</span></p>
+<p xml:id="subtitle974" begin="41520416666t" end="41546666666t" region="region1" style="style0"><span style="style1">ke tingkat 77 untuk memadamkan api.</span></p>
+<p xml:id="subtitle975" begin="41568333333t" end="41587500000t" region="region0" style="style0">- Jangan berhenti!<br/>- Tingkat 40.</p>
+<p xml:id="subtitle976" begin="41588333333t" end="41598750000t" region="region0" style="style0">Cepat!</p>
+<p xml:id="subtitle977" begin="41606666666t" end="41618750000t" region="region0" style="style0">Kau okey?</p>
+<p xml:id="subtitle978" begin="41625000000t" end="41641250000t" region="region0" style="style0">- Okey.<br/>- Cepat.</p>
+<p xml:id="subtitle979" begin="41654583333t" end="41667083333t" region="region0" style="style0">Encik, lihat itu.</p>
+<p xml:id="subtitle980" begin="41672500000t" end="41682083333t" region="region0" style="style0">Itu tingkat berapa?</p>
+<p xml:id="subtitle981" begin="41682916666t" end="41695416666t" region="region1" style="style0">Lif di sayap timur.</p>
+<p xml:id="subtitle982" begin="41696250000t" end="41722916666t" region="region0" style="style0">Tersangkut di antara tingkat 80 dan 81.</p>
+<p xml:id="subtitle983" begin="41731250000t" end="41747083333t" region="region0" style="style0">PKB, ini Charlie.</p>
+<p xml:id="subtitle984" begin="41747916666t" end="41770000000t" region="region0" style="style0">Ada mangsa terperangkap<br/>di lif sayap timur.</p>
+<p xml:id="subtitle985" begin="41770833333t" end="41789166666t" region="region0" style="style0"><span style="style1">Di antara tingkat 80 dan 81.</span></p>
+<p xml:id="subtitle986" begin="41791666666t" end="41807083333t" region="region0" style="style0">Ada berapa orang?</p>
+<p xml:id="subtitle987" begin="41807916666t" end="41834166666t" region="region0" style="style0">Dua. Satu wanita dan satu juruteknik</p>
+<p xml:id="subtitle988" begin="41835000000t" end="41847083333t" region="region0" style="style0">berkemungkinan pengganas.</p>
+<p xml:id="subtitle989" begin="41852083333t" end="41873333333t" region="region0" style="style0"><span style="style1">Alpha, terima maklumat daripada Charlie?</span></p>
+<p xml:id="subtitle990" begin="41874166666t" end="41892083333t" region="region0" style="style0">Terima. Teruskan ke lokasi.</p>
+<p xml:id="subtitle991" begin="41936666666t" end="41949166666t" region="region0" style="style0">Periksa lif ini.</p>
+<p xml:id="subtitle992" begin="41976250000t" end="41984583333t" region="region0" style="style0">Tolong!</p>
+<p xml:id="subtitle993" begin="41987500000t" end="41996250000t" region="region0" style="style0">Encik!</p>
+<p xml:id="subtitle994" begin="41997083333t" end="42012083333t" region="region0" style="style0">- Tolong!<br/>- Okey, jangan takut.</p>
+<p xml:id="subtitle995" begin="42012916666t" end="42031666666t" region="region0" style="style0">- Bertenang.<br/>- Cepat!</p>
+<p xml:id="subtitle996" begin="42072500000t" end="42107083333t" region="region0" style="style0">- Jauhkan diri dari pintu!<br/>- Ya, cepat sedikit!</p>
+<p xml:id="subtitle997" begin="42175416666t" end="42183750000t" region="region0" style="style0">Okey. Bertenang.</p>
+<p xml:id="subtitle998" begin="42184583333t" end="42200000000t" region="region0" style="style0">- Jangan gerak.<br/>- Keluarkan aku.</p>
+<p xml:id="subtitle999" begin="42200833333t" end="42222916666t" region="region0" style="style0">Jangan cemas. Biar mak cik dulu.</p>
+<p xml:id="subtitle1000" begin="42223750000t" end="42242500000t" region="region0" style="style0">Tidak, dia lambat. Biar aku keluar!</p>
+<p xml:id="subtitle1001" begin="42243333333t" end="42251666666t" region="region0" style="style0">Hei!</p>
+<p xml:id="subtitle1002" begin="42268750000t" end="42278333333t" region="region0" style="style0">Hei!</p>
+<p xml:id="subtitle1003" begin="42379166666t" end="42387500000t" region="region0" style="style0">Mak cik.</p>
+<p xml:id="subtitle1004" begin="42394166666t" end="42409583333t" region="region0" style="style0">Mak cik, pegang tangan saya.</p>
+<p xml:id="subtitle1005" begin="42410416666t" end="42432083333t" region="region0" style="style0">Jangan risau, saya ada.</p>
+<p xml:id="subtitle1006" begin="42443333333t" end="42457916666t" region="region0" style="style0">Sambut tangan saya.</p>
+<p xml:id="subtitle1007" begin="42485000000t" end="42508333333t" region="region0" style="style0">Bernafas, mak cik.</p>
+<p xml:id="subtitle1008" begin="42509166666t" end="42518333333t" region="region0" style="style0">Aku masuk ke dalam.</p>
+<p xml:id="subtitle1009" begin="42715000000t" end="42726666666t" region="region0" style="style0">Okey.</p>
+<p xml:id="subtitle1010" begin="42852916666t" end="42861250000t" region="region0" style="style0">Mak cik.</p>
+<p xml:id="subtitle1011" begin="42875000000t" end="42886666666t" region="region0" style="style0">Jangan risau.</p>
+<p xml:id="subtitle1012" begin="42898333333t" end="42912916666t" region="region0" style="style0">Sambut tangan saya.</p>
+<p xml:id="subtitle1013" begin="42942500000t" end="42960416666t" region="region1" style="style0">Jangan takut, saya ada.</p>
+<p xml:id="subtitle1014" begin="42967916666t" end="42985833333t" region="region1" style="style0">Jangan risau, saya ada.</p>
+<p xml:id="subtitle1015" begin="42995000000t" end="43008750000t" region="region1" style="style0">Perlahan-lahan.</p>
+<p xml:id="subtitle1016" begin="43021250000t" end="43035000000t" region="region0" style="style0">Perlahan-lahan.</p>
+<p xml:id="subtitle1017" begin="43050000000t" end="43063750000t" region="region0" style="style0">Perlahan-lahan.</p>
+<p xml:id="subtitle1018" begin="43072916666t" end="43087916666t" region="region0" style="style0">Jangan takut.</p>
+<p xml:id="subtitle1019" begin="43117916666t" end="43128333333t" region="region0" style="style0">Jordan.</p>
+<p xml:id="subtitle1020" begin="43135833333t" end="43150416666t" region="region0" style="style0">Okey, hulur tangan.</p>
+<p xml:id="subtitle1021" begin="43162916666t" end="43175000000t" region="region0" style="style0">Pijak kaki saya.</p>
+<p xml:id="subtitle1022" begin="43383750000t" end="43395833333t" region="region0" style="style0">Mak cik, tunggu di sini.</p>
+<p xml:id="subtitle1023" begin="43542500000t" end="43572500000t" region="region1" style="style0"><span style="style1">Saya difahamkan</span><br/><span style="style1">apabila api tidak dapat dikawal</span></p>
+<p xml:id="subtitle1024" begin="43573333333t" end="43595416666t" region="region1" style="style0"><span style="style1">dengan kerosakan struktur semakin teruk</span></p>
+<p xml:id="subtitle1025" begin="43596250000t" end="43616250000t" region="region0" style="style0"><span style="style1">teras bangunan ini berisiko runtuh.</span></p>
+<p xml:id="subtitle1026" begin="43617083333t" end="43645833333t" region="region0" style="style0"><span style="style1">Jika ini berlaku jalan raya pejabat</span><br/><span style="style1">dan kediaman</span></p>
+<p xml:id="subtitle1027" begin="43646666666t" end="43667083333t" region="region0" style="style0"><span style="style1">kawasan berhampiran akan terjejas.</span></p>
+<p xml:id="subtitle1028" begin="43719166666t" end="43745833333t" region="region0" style="style0">PKB, ini Alpha-2, kami baru sampai</p>
+<p xml:id="subtitle1029" begin="43746666666t" end="43777916666t" region="region0" style="style0">di tempat persediaan di tingkat 77.</p>
+<p xml:id="subtitle1030" begin="43839583333t" end="43857916666t" region="region0" style="style0">Bawa mak cik ke tingkat restoran.</p>
+<p xml:id="subtitle1031" begin="43858750000t" end="43878333333t" region="region0" style="style0">- Apa kau nak buat?<br/>- Kejar dia.</p>
+<p xml:id="subtitle1032" begin="43879166666t" end="43900833333t" region="region0" style="style0">Kita kena selamatkan dia. Ini tugas kita!</p>
+<p xml:id="subtitle1033" begin="43916666666t" end="43929583333t" region="region0" style="style0">Okey, mak cik. Ikut saya.</p>
+<p xml:id="subtitle1034" begin="43930833333t" end="43939166666t" region="region0" style="style0">Okey.</p>
+<p xml:id="subtitle1035" begin="44060833333t" end="44080833333t" region="region0" style="style0">- Masuk!<br/>- Pergi.</p>
+<p xml:id="subtitle1036" begin="44091250000t" end="44106250000t" region="region0" style="style0">Gerak!</p>
+<p xml:id="subtitle1037" begin="44125833333t" end="44135833333t" region="region0" style="style0">Gerak!</p>
+<p xml:id="subtitle1038" begin="44166250000t" end="44190000000t" region="region0" style="style0">Gerak!</p>
+<p xml:id="subtitle1039" begin="44231666666t" end="44240000000t" region="region0" style="style0">Hei!</p>
+<p xml:id="subtitle1040" begin="44260000000t" end="44278750000t" region="region0" style="style0">Bergerak ke depan!</p>
+<p xml:id="subtitle1041" begin="44320833333t" end="44332500000t" region="region0" style="style0">Jangan buka!</p>
+<p xml:id="subtitle1042" begin="44448333333t" end="44462500000t" region="region0" style="style0">Dengar sini.</p>
+<p xml:id="subtitle1043" begin="44463333333t" end="44479166666t" region="region0" style="style0">Api merebak di tingkat ini.</p>
+<p xml:id="subtitle1044" begin="44482083333t" end="44494166666t" region="region0" style="style0">Kalau kau mahu hidup,</p>
+<p xml:id="subtitle1045" begin="44505416666t" end="44516666666t" region="region0" style="style0">kau ikut aku.</p>
+<p xml:id="subtitle1046" begin="44545833333t" end="44580000000t" region="region1" style="style0">Di tingkat 79 kami letak habuk magnesium.</p>
+<p xml:id="subtitle1047" begin="44593333333t" end="44601666666t" region="region0" style="style0">Buka air!</p>
+<p xml:id="subtitle1048" begin="44615833333t" end="44627083333t" region="region0" style="style0">Berhenti!</p>
+<p xml:id="subtitle1049" begin="44627916666t" end="44646250000t" region="region0" style="style0">Ada habuk magnesium di tingkat 79!</p>
+<p xml:id="subtitle1050" begin="44947083333t" end="44955416666t" region="region0" style="style0">PKB.</p>
+<p xml:id="subtitle1051" begin="44956250000t" end="44969583333t" region="region0" style="style0">Ini Alpha-2.</p>
+<p xml:id="subtitle1052" begin="44970416666t" end="44985416666t" region="region0" style="style0">Api terlalu marak.</p>
+<p xml:id="subtitle1053" begin="44994166666t" end="45010833333t" region="region1" style="style0">Kami tak dapat mengawalnya.</p>
+<p xml:id="subtitle1054" begin="45011666666t" end="45022083333t" region="region1" style="style0"><span style="style1">Alpha-2.</span></p>
+<p xml:id="subtitle1055" begin="45022916666t" end="45044166666t" region="region0" style="style0"><span style="style1">Jangan masuk ke tingkat 79.</span></p>
+<p xml:id="subtitle1056" begin="45045000000t" end="45057916666t" region="region0" style="style0"><span style="style1">Bersedia.</span></p>
+<p xml:id="subtitle1057" begin="45065000000t" end="45077083333t" region="region0" style="style0">PKB, ini Bravo.</p>
+<p xml:id="subtitle1058" begin="45077916666t" end="45086666666t" region="region0" style="style0"><span style="style1">Kami sudah sampai.</span></p>
+<p xml:id="subtitle1059" begin="45087500000t" end="45104583333t" region="region0" style="style0">Terima, Bravo.</p>
+<p xml:id="subtitle1060" begin="45105416666t" end="45120000000t" region="region0" style="style0">Bersedia untuk arahan.</p>
+<p xml:id="subtitle1061" begin="45171666666t" end="45183333333t" region="region0" style="style0">Tunggu.</p>
+<p xml:id="subtitle1062" begin="45244583333t" end="45260000000t" region="region0" style="style0">Okey.</p>
+<p xml:id="subtitle1063" begin="45298333333t" end="45306666666t" region="region0" style="style0">Tuan.</p>
+<p xml:id="subtitle1064" begin="45307500000t" end="45324583333t" region="region0" style="style0">Kenapa tak arahkan anggota tuan</p>
+<p xml:id="subtitle1065" begin="45325416666t" end="45345000000t" region="region0" style="style0">untuk terus masuk dan padam api?</p>
+<p xml:id="subtitle1066" begin="45345833333t" end="45360416666t" region="region0" style="style0">Pengganas sudah sembur</p>
+<p xml:id="subtitle1067" begin="45361250000t" end="45388333333t" region="region0" style="style0">habuk magnesium di tingkat 79.</p>
+<p xml:id="subtitle1068" begin="45389166666t" end="45418750000t" region="region0" style="style0">Air akan membesarkan lagi kebakaran api</p>
+<p xml:id="subtitle1069" begin="45419583333t" end="45439583333t" region="region0" style="style0">dan tekanan air pun tak cukup.</p>
+<p xml:id="subtitle1070" begin="45450416666t" end="45482083333t" region="region0" style="style0">Kecuali kita boleh meredakan api<br/>buat sementara.</p>
+<p xml:id="subtitle1071" begin="45510000000t" end="45522083333t" region="region0" style="style0">Semua unit!</p>
+<p xml:id="subtitle1072" begin="45535000000t" end="45549166666t" region="region1" style="style0">Kita akan buat <span style="style1">Backdraft.</span></p>
+<p xml:id="subtitle1073" begin="45627500000t" end="45662083333t" region="region0" style="style0">Tuan, kami boleh cuba<br/>letupkan bilik motor lif.</p>
+<p xml:id="subtitle1074" begin="45670833333t" end="45688333333t" region="region0" style="style0">Mak cik, tolong beri telefon.</p>
+<p xml:id="subtitle1075" begin="45693750000t" end="45703750000t" region="region0" style="style0">Telefon?</p>
+<p xml:id="subtitle1076" begin="45722916666t" end="45735000000t" region="region0" style="style0">- Nah.<br/>- Okey.</p>
+<p xml:id="subtitle1077" begin="45836666666t" end="45856250000t" region="region0" style="style0">- Kamu berdua tunggu di sini.<br/>- Okey.</p>
+<p xml:id="subtitle1078" begin="45947916666t" end="45963750000t" region="region0" style="style0">Jadi, apa pelan kita?</p>
+<p xml:id="subtitle1079" begin="45986666666t" end="45997500000t" region="region0" style="style0">Ambil itu.</p>
+<p xml:id="subtitle1080" begin="46043333333t" end="46095833333t" region="region0" style="style0">Ini lif shaf, 118 tingkat,<br/>ruang kosong, kalis api.</p>
+<p xml:id="subtitle1081" begin="46149583333t" end="46177500000t" region="region0" style="style0">Ini bangunan dan ini bilik motor lif.</p>
+<p xml:id="subtitle1082" begin="46178333333t" end="46186666666t" region="region0" style="style0">Ini pula?</p>
+<p xml:id="subtitle1083" begin="46187500000t" end="46195833333t" region="region0" style="style0">Ini bumbung.</p>
+<p xml:id="subtitle1084" begin="46196666666t" end="46211250000t" region="region0" style="style0">Kita di sini.</p>
+<p xml:id="subtitle1085" begin="46212083333t" end="46232500000t" region="region0" style="style0">Kita lancarkan tangki nitrogen dari sini</p>
+<p xml:id="subtitle1086" begin="46233333333t" end="46250416666t" region="region0" style="style0">naik hingga ke bumbung.</p>
+<p xml:id="subtitle1087" begin="46251250000t" end="46269583333t" region="region0" style="style0">Bumbung akan meletup dan mencipta</p>
+<p xml:id="subtitle1088" begin="46270416666t" end="46302500000t" region="region0" style="style0">satu ruang vakum yang menyedut<br/>semua api keluar dari sini.</p>
+<p xml:id="subtitle1089" begin="46304583333t" end="46325416666t" region="region0" style="style0">Lepas itu, kita boleh masuk padamkan api.</p>
+<p xml:id="subtitle1090" begin="46337916666t" end="46349166666t" region="region0" style="style0"><span style="style1">Backdraft.</span></p>
+<p xml:id="subtitle1091" begin="46350000000t" end="46358333333t" region="region0" style="style0">Betul?</p>
+<p xml:id="subtitle1092" begin="46359166666t" end="46374583333t" region="region0" style="style0">Dengar sini, semua.</p>
+<p xml:id="subtitle1093" begin="46375416666t" end="46404583333t" region="region0" style="style0"><span style="style1">Apabila Amir berjaya</span><br/><span style="style1">letupkan bilik motor lif</span></p>
+<p xml:id="subtitle1094" begin="46405416666t" end="46417916666t" region="region0" style="style0"><span style="style1">dan cipta </span>backdraft</p>
+<p xml:id="subtitle1095" begin="46418750000t" end="46436666666t" region="region0" style="style0"><span style="style1">semua unit akan padamkan api</span></p>
+<p xml:id="subtitle1096" begin="46437500000t" end="46456250000t" region="region0" style="style0"><span style="style1">di tingkat masing-masing.</span></p>
+<p xml:id="subtitle1097" begin="46457916666t" end="46466250000t" region="region0" style="style0"><span style="style1">Amir.</span></p>
+<p xml:id="subtitle1098" begin="46467083333t" end="46498750000t" region="region0" style="style0">Apabila bilik motor lif diletupkan,<br/>beri isyarat.</p>
+<p xml:id="subtitle1099" begin="46499583333t" end="46512916666t" region="region0" style="style0"><span style="style1">Apa kod isyarat awak?</span></p>
+<p xml:id="subtitle1100" begin="46537500000t" end="46548750000t" region="region1" style="style0">Kod isyarat.</p>
+<p xml:id="subtitle1101" begin="46549583333t" end="46562916666t" region="region1" style="style0">Landak.</p>
+<p xml:id="subtitle1102" begin="46563750000t" end="46583333333t" region="region1" style="style0"><span style="style1">Baik, kod isyarat awak Landak.</span></p>
+<p xml:id="subtitle1103" begin="46584166666t" end="46596250000t" region="region0" style="style0"><span style="style1">Semua, sedia?</span></p>
+<p xml:id="subtitle1104" begin="46597083333t" end="46611250000t" region="region0" style="style0"><span style="style1">Sedia!</span></p>
+<p xml:id="subtitle1105" begin="46626666666t" end="46655000000t" region="region0" style="style0">Encik, kalau rancangan ini tak menjadi.</p>
+<p xml:id="subtitle1106" begin="46710416666t" end="46727083333t" region="region0" style="style0">Bangunan ini akan runtuh</p>
+<p xml:id="subtitle1107" begin="46727916666t" end="46745416666t" region="region0" style="style0">kalau kita tak buat apa-apa.</p>
+<p xml:id="subtitle1108" begin="46952916666t" end="46968750000t" region="region0" style="style0">Bravo, dengar sini!</p>
+<p xml:id="subtitle1109" begin="46969583333t" end="46995833333t" region="region0" style="style0">Kita akan hantar buih ke tingkat 77!</p>
+<p xml:id="subtitle1110" begin="46996666666t" end="47019166666t" region="region0" style="style0">Kamu berdua pergi ke tingkat 40 dan 60</p>
+<p xml:id="subtitle1111" begin="47020000000t" end="47029166666t" region="region0" style="style0">tutup injap!</p>
+<p xml:id="subtitle1112" begin="47030000000t" end="47047500000t" region="region0" style="style0">- Sekarang!<br/>- Baik, Ketua!</p>
+<p xml:id="subtitle1113" begin="47064583333t" end="47080000000t" region="region0" style="style0">Fitri, sediakan hos.</p>
+<p xml:id="subtitle1114" begin="47080833333t" end="47089166666t" region="region0" style="style0">Tamat.</p>
+<p xml:id="subtitle1115" begin="47090000000t" end="47105416666t" region="region0" style="style0">Yang lain ikut saya.</p>
+<p xml:id="subtitle1116" begin="47212500000t" end="47234583333t" region="region0" style="style0">Tutup injap kecuali tingkat 79<br/>dan ke atas!</p>
+<p xml:id="subtitle1117" begin="47235416666t" end="47251250000t" region="region0" style="style0">- Baik!<br/>- Baik!</p>
+<p xml:id="subtitle1118" begin="47337916666t" end="47352500000t" region="region0" style="style0">Api semakin marak.</p>
+<p xml:id="subtitle1119" begin="47369583333t" end="47392916666t" region="region0" style="style0">Macam mana nak pasang tangki nitrogen ini?</p>
+<p xml:id="subtitle1120" begin="47397083333t" end="47421250000t" region="region0" style="style0">Jordan, dengar sini.</p>
+<p xml:id="subtitle1121" begin="47422083333t" end="47438333333t" region="region0" style="style0">Aku akan siapkan semua ini</p>
+<p xml:id="subtitle1122" begin="47439166666t" end="47453333333t" region="region0" style="style0">dan kau jaga mereka.</p>
+<p xml:id="subtitle1123" begin="47454166666t" end="47466250000t" region="region0" style="style0">Faham?</p>
+<p xml:id="subtitle1124" begin="47481666666t" end="47502500000t" region="region0" style="style0">Tapi saya nak tolong.</p>
+<p xml:id="subtitle1125" begin="47517083333t" end="47537916666t" region="region0" style="style0">Ini arahan aku!</p>
+<p xml:id="subtitle1126" begin="47542083333t" end="47575000000t" region="region0" style="style0">Tapi saya tak boleh<br/>tinggalkan awak di sini.</p>
+<p xml:id="subtitle1127" begin="47575833333t" end="47587500000t" region="region0" style="style0">- Lepas itu…<br/>- Jordan!</p>
+<p xml:id="subtitle1128" begin="47590416666t" end="47612500000t" region="region0" style="style0">Kita dah tak ada masa,<br/>ini arahan aku. Dengar!</p>
+<p xml:id="subtitle1129" begin="47652916666t" end="47666250000t" region="region0" style="style0">Tapi…</p>
+<p xml:id="subtitle1130" begin="47674583333t" end="47700416666t" region="region0" style="style0">Kita tak boleh ulangi insiden Ketua Eddy.</p>
+<p xml:id="subtitle1131" begin="47713750000t" end="47730833333t" region="region0" style="style0">Nak hidup dengan rasa bersalah itu?</p>
+<p xml:id="subtitle1132" begin="47731666666t" end="47749583333t" region="region0" style="style0">Saya tak boleh!</p>
+<p xml:id="subtitle1133" begin="47780000000t" end="47803333333t" region="region0" style="style0">Kami tak mampu kehilangan ketua lagi.</p>
+<p xml:id="subtitle1134" begin="47821666666t" end="47835000000t" region="region0" style="style0">Tolonglah, Ketua.</p>
+<p xml:id="subtitle1135" begin="47842500000t" end="47868750000t" region="region0" style="style0">Tarik balik arahan itu.</p>
+<p xml:id="subtitle1136" begin="47985000000t" end="48019583333t" region="region0" style="style0">Bolehkah kau menang<br/>jika kita berlumba lagi?</p>
+<p xml:id="subtitle1137" begin="48040833333t" end="48052083333t" region="region0" style="style0">Boleh!</p>
+<p xml:id="subtitle1138" begin="48055000000t" end="48077916666t" region="region0" style="style0">Kalau kita berlumba lagi,<br/>aku pasti menang!</p>
+<p xml:id="subtitle1139" begin="48095833333t" end="48107083333t" region="region0" style="style0">Pertama masuk.</p>
+<p xml:id="subtitle1140" begin="48120833333t" end="48130833333t" region="region0" style="style0">Terakhir keluar.</p>
+<p xml:id="subtitle1141" begin="48308333333t" end="48337916666t" region="region0" style="style0">Injap takungan<br/>di tingkat 40 sudah ditutup.</p>
+<p xml:id="subtitle1142" begin="48375833333t" end="48392916666t" region="region0" style="style0">Kalau <span style="style1">backdraft</span> berlaku nanti</p>
+<p xml:id="subtitle1143" begin="48393750000t" end="48410416666t" region="region0" style="style0">sempatkah kita lari?</p>
+<p xml:id="subtitle1144" begin="48506666666t" end="48521250000t" region="region0" style="style0">Kita akan berjaya?</p>
+<p xml:id="subtitle1145" begin="48527916666t" end="48536666666t" region="region0" style="style0">Insya-Allah.</p>
+<p xml:id="subtitle1146" begin="48544583333t" end="48572500000t" region="region0" style="style0"><span style="style1">Situasi makin genting</span><br/><span style="style1">apabila kami dikhabarkan</span></p>
+<p xml:id="subtitle1147" begin="48573333333t" end="48604166666t" region="region0" style="style0"><span style="style1">bahawa kebakaran ini sukar dikawal</span><br/><span style="style1">kerana bahan magnesium</span></p>
+<p xml:id="subtitle1148" begin="48605000000t" end="48626666666t" region="region0" style="style0"><span style="style1">telah ditempatkan di lokasi kebakaran.</span></p>
+<p xml:id="subtitle1149" begin="48627500000t" end="48665416666t" region="region0" style="style0"><span style="style1">Pihak Bomba dengan sedaya upaya cuba</span><br/><span style="style1">untuk memadamkan api.</span></p>
+<p xml:id="subtitle1150" begin="48672083333t" end="48706250000t" region="region0" style="style0"><span style="style1">Langkah terakhir</span><br/><span style="style1">adalah menggunakan teknik </span>backdraft.</p>
+<p xml:id="subtitle1151" begin="48707083333t" end="48735416666t" region="region0" style="style0"><span style="style1">Satu kaedah yang berisiko dan mencabar.</span></p>
+<p xml:id="subtitle1152" begin="48736250000t" end="48746666666t" region="region0" style="style0"><span style="style1">Orang ramai diminta</span></p>
+<p xml:id="subtitle1153" begin="48747500000t" end="48771250000t" region="region0" style="style0"><span style="style1">untuk mendoakan keselamatan anggota Bomba</span></p>
+<p xml:id="subtitle1154" begin="48772083333t" end="48807083333t" region="region0" style="style0"><span style="style1">yang sedang mempertaruhkan</span><br/><span style="style1">nyawa mereka demi kita.</span></p>
+<p xml:id="subtitle1155" begin="48843750000t" end="48857916666t" region="region0" style="style0">PKB, ini Charlie.</p>
+<p xml:id="subtitle1156" begin="48858750000t" end="48870000000t" region="region0" style="style0">Hos sudah disambungkan.</p>
+<p xml:id="subtitle1157" begin="48870833333t" end="48880833333t" region="region0" style="style0">Selesai.</p>
+<p xml:id="subtitle1158" begin="48959166666t" end="48987500000t" region="region0" style="style0">Injap takungan di tingkat 60<br/>sudah ditutup.</p>
+<p xml:id="subtitle1159" begin="48988333333t" end="49008750000t" region="region0" style="style0">Fitri, bersedia untuk buka air.</p>
+<p xml:id="subtitle1160" begin="49009583333t" end="49032916666t" region="region0" style="style0">Charlie yang lain pergi ke tingkat 77</p>
+<p xml:id="subtitle1161" begin="49033750000t" end="49046666666t" region="region0" style="style0">dan bantu Alpha.</p>
+<p xml:id="subtitle1162" begin="49079583333t" end="49087916666t" region="region0" style="style0">Encik Razak.</p>
+<p xml:id="subtitle1163" begin="49088750000t" end="49101666666t" region="region0" style="style0">Peralatan kamu dah sampai.</p>
+<p xml:id="subtitle1164" begin="49102500000t" end="49116250000t" region="region0" style="style0">Kita jumpa sekejap lagi.</p>
+<p xml:id="subtitle1165" begin="49142500000t" end="49152500000t" region="region0" style="style0">Baik.</p>
+<p xml:id="subtitle1166" begin="49246250000t" end="49257083333t" region="region0" style="style0">Tali siap!</p>
+<p xml:id="subtitle1167" begin="49264583333t" end="49296250000t" region="region0" style="style0">Selepas aku pasang pada tali lif</p>
+<p xml:id="subtitle1168" begin="49297083333t" end="49321250000t" region="region0" style="style0">aku akan potong dan lepaskan kabin.</p>
+<p xml:id="subtitle1169" begin="49326666666t" end="49349166666t" region="region0" style="style0">Pengimbang akan bawa naik tangki ini.</p>
+<p xml:id="subtitle1170" begin="49358333333t" end="49372916666t" region="region0" style="style0">Bagaimana dengan kau?</p>
+<p xml:id="subtitle1171" begin="49408750000t" end="49421250000t" region="region0" style="style0">Aku perlukan bantuan kau.</p>
+<p xml:id="subtitle1172" begin="49444166666t" end="49455416666t" region="region0" style="style0">Okey.</p>
+<p xml:id="subtitle1173" begin="49585000000t" end="49610416666t" region="region0" style="style0">Charlie sudah sampai.</p>
+<p xml:id="subtitle1174" begin="49611250000t" end="49632083333t" region="region0" style="style0">Laju! Ayuh!</p>
+<p xml:id="subtitle1175" begin="49779583333t" end="49794583333t" region="region0" style="style0">Tangki nitrogen sudah sedia!</p>
+<p xml:id="subtitle1176" begin="49855000000t" end="49868333333t" region="region0" style="style0">Okey, siap.</p>
+<p xml:id="subtitle1177" begin="49970833333t" end="49980416666t" region="region0" style="style0">Sedia?</p>
+<p xml:id="subtitle1178" begin="50865833333t" end="50880416666t" region="region0" style="style0">Landak!</p>
+<p xml:id="subtitle1179" begin="50881250000t" end="50903750000t" region="region0" style="style0">Fitri! Buka air sekarang!</p>
+<p xml:id="subtitle1180" begin="51311250000t" end="51343333333t" region="region0" style="style0">Air sudah naik!</p>
+<p xml:id="subtitle1181" begin="51361666666t" end="51380416666t" region="region0" style="style0">Pasukan, serang!</p>
+<p xml:id="subtitle1182" begin="51381250000t" end="51391250000t" region="region0" style="style0">Pergi!</p>
+<p xml:id="subtitle1183" begin="51395416666t" end="51421666666t" region="region0" style="style0">Bravo, pergi!</p>
+<p xml:id="subtitle1184" begin="51701250000t" end="51716666666t" region="region0" style="style0">Angkat!</p>
+<p xml:id="subtitle1185" begin="51757083333t" end="51774583333t" region="region0" style="style0">Bergerak ke depan!</p>
+<p xml:id="subtitle1186" begin="51925000000t" end="51944583333t" region="region0" style="style0">Bergerak ke depan!</p>
+<p xml:id="subtitle1187" begin="52134166666t" end="52152916666t" region="region0" style="style0">PKB, ini Bravo.</p>
+<p xml:id="subtitle1188" begin="52156250000t" end="52177916666t" region="region0" style="style0">Api di tingkat 80 sudah dipadamkan.</p>
+<p xml:id="subtitle1189" begin="52207500000t" end="52230000000t" region="region0" style="style0">PKB, ini Alpha-2.</p>
+<p xml:id="subtitle1190" begin="52230833333t" end="52262500000t" region="region0" style="style0">Api berjaya dipadamkan di tingkat 79.</p>
+<p xml:id="subtitle1191" begin="52271666666t" end="52282083333t" region="region0" style="style0">Tamat.</p>
+<p xml:id="subtitle1192" begin="52310000000t" end="52332083333t" region="region0" style="style0">Alpha, ini PKB. Masuk.</p>
+<p xml:id="subtitle1193" begin="52613750000t" end="52630000000t" region="region0" style="style0"><span style="style1">Amir, Jordan?</span></p>
+<p xml:id="subtitle1194" begin="52637500000t" end="52647500000t" region="region0" style="style0"><span style="style1">Masuk.</span></p>
+<p xml:id="subtitle1195" begin="52690833333t" end="52702083333t" region="region0" style="style0">PKB,</p>
+<p xml:id="subtitle1196" begin="52709583333t" end="52719583333t" region="region0" style="style0">ini Alpha.</p>
+<p xml:id="subtitle1197" begin="52753333333t" end="52765833333t" region="region0" style="style0">Kami semua selamat.</p>
+<p xml:id="subtitle1198" begin="52819583333t" end="52832500000t" region="region0" style="style0">Pertama masuk.</p>
+<p xml:id="subtitle1199" begin="52852916666t" end="52866250000t" region="region0" style="style0">Terakhir keluar.</p>
+<p xml:id="subtitle1200" begin="53947916666t" end="53992500000t" region="region0" style="style0">Hari ini kita berdiri di sini</p>
+<p xml:id="subtitle1201" begin="53993333333t" end="54011666666t" region="region0" style="style0">bukan untuk pingat,</p>
+<p xml:id="subtitle1202" begin="54017500000t" end="54032916666t" region="region0" style="style0">tetapi</p>
+<p xml:id="subtitle1203" begin="54033750000t" end="54059166666t" region="region0" style="style0">demi maruah Malaysia.</p>
+<p xml:id="subtitle1204" begin="54063333333t" end="54100416666t" region="region0" style="style0">Anda berlari kepada bahaya.</p>
+<p xml:id="subtitle1205" begin="54101250000t" end="54118750000t" region="region0" style="style0">Tanpa gentar</p>
+<p xml:id="subtitle1206" begin="54121250000t" end="54149583333t" region="region0" style="style0">demi menyelamatkan nyawa</p>
+<p xml:id="subtitle1207" begin="54153333333t" end="54179166666t" region="region0" style="style0">dan juga memberi harapan</p>
+<p xml:id="subtitle1208" begin="54180000000t" end="54193333333t" region="region0" style="style0">kepada rakyat.</p>
+<p xml:id="subtitle1209" begin="54198333333t" end="54227500000t" region="region0" style="style0">Anda adalah nyala keberanian</p>
+<p xml:id="subtitle1210" begin="54232083333t" end="54261250000t" region="region0" style="style0">nadi kehidupan Malaysia.</p>
+<p xml:id="subtitle1211" begin="54264166666t" end="54284166666t" region="region0" style="style0">Dari lubuk hati kami,</p>
+<p xml:id="subtitle1212" begin="54285000000t" end="54314583333t" region="region0" style="style0">kami mengucapkan terima kasih.</p>
+<p xml:id="subtitle1213" begin="54315416666t" end="54326666666t" region="region0" style="style0">Terima kasih, tuan!</p>
+<p xml:id="subtitle1214" begin="54327500000t" end="54336666666t" region="region0" style="style0">Tahniah.</p>
+<p xml:id="subtitle1215" begin="54337500000t" end="54362083333t" region="region0" style="style0">Kamu kebanggaan Malaysia.</p>
+<p xml:id="subtitle1216" begin="54385833333t" end="54395000000t" region="region0" style="style0">Apa ini, tuan?</p>
+<p xml:id="subtitle1217" begin="54395833333t" end="54407500000t" region="region0" style="style0">Amir,</p>
+<p xml:id="subtitle1218" begin="54412083333t" end="54428333333t" region="region0" style="style0">wira seperti kamu</p>
+<p xml:id="subtitle1219" begin="54429166666t" end="54454583333t" region="region0" style="style0">layak menerima anugerah paling tinggi.</p>
+<p xml:id="subtitle1220" begin="54455416666t" end="54466250000t" region="region0" style="style0">Terima kasih</p>
+<p xml:id="subtitle1221" begin="54469166666t" end="54490833333t" region="region0" style="style0">kerana menjadi lambang keberanian</p>
+<p xml:id="subtitle1222" begin="54491666666t" end="54500000000t" region="region0" style="style0">dan</p>
+<p xml:id="subtitle1223" begin="54500833333t" end="54512500000t" region="region0" style="style0">maruah Malaysia.</p>
+<p xml:id="subtitle1224" begin="54531250000t" end="54542916666t" region="region0" style="style0">Pertama masuk.</p>
+<p xml:id="subtitle1225" begin="54558750000t" end="54570416666t" region="region0" style="style0">Terakhir keluar.</p>
+<p xml:id="subtitle1226" begin="54671250000t" end="54682083333t" region="region0" style="style0">Okey, jom!</p>
+<p xml:id="subtitle1227" begin="54683333333t" end="54701250000t" region="region0" style="style0">Semangat sikit!</p>
+<p xml:id="subtitle1228" begin="54702500000t" end="54725833333t" region="region0" style="style0">Laju!</p>
+<p xml:id="subtitle1229" begin="54750833333t" end="54774166666t" region="region0" style="style0">Lari!</p>
+<p xml:id="subtitle1230" begin="54835000000t" end="54846250000t" region="region0" style="style0">Okey?</p>
+<p xml:id="subtitle1231" begin="54852916666t" end="54864166666t" region="region0" style="style0">Okey.</p>
+<p xml:id="subtitle1232" begin="54909166666t" end="54978750000t" region="region0" style="style0">Satu, dua.</p>
+<p xml:id="subtitle1233" begin="55173750000t" end="55202500000t" region="region0" style="style0"><span style="style1">Inilah kehidupan kami.</span></p>
+<p xml:id="subtitle1234" begin="55203333333t" end="55246666666t" region="region0" style="style0"><span style="style1">Berdedikasi untuk bertugas</span><br/><span style="style1">di mana-mana pun.</span></p>
+<p xml:id="subtitle1235" begin="55293333333t" end="55314166666t" region="region0" style="style0"><span style="style1">Walau apa pun yang terjadi</span></p>
+<p xml:id="subtitle1236" begin="55323333333t" end="55352500000t" region="region0" style="style0"><span style="style1">kami akan sentiasa berada</span><br/><span style="style1">di barisan hadapan</span></p>
+<p xml:id="subtitle1237" begin="55353333333t" end="55370000000t" region="region0" style="style0"><span style="style1">dan sedia berkhidmat.</span></p>
+<p xml:id="subtitle1238" begin="55385000000t" end="55395000000t" region="region1" style="style0"><span style="style1">Inilah</span>…</p>
+<p xml:id="subtitle1239" begin="55395833333t" end="55408333333t" region="region1" style="style0">PERTAMA MASUK</p>
+<p xml:id="subtitle1240" begin="55409166666t" end="55439583333t" region="region1" style="style0"><span style="style1">…legasi kita.</span></p>
+<p xml:id="subtitle1241" begin="56212083333t" end="56237916666t" region="region0" style="style0">Bomba!</p>
+<p xml:id="subtitle1242" begin="56238750000t" end="56264583333t" region="region0" style="style0">Di mana suaranya?</p>
+<p xml:id="subtitle1243" begin="56302083333t" end="56340833333t" region="region0" style="style0">Semakin panas, semakin membara!</p>
+<p xml:id="subtitle1244" begin="56355833333t" end="56391666666t" region="region0" style="style0">Terus berjuang selagi berdaya!</p>
+<p xml:id="subtitle1245" begin="56403750000t" end="56418333333t" region="region0" style="style0">Ayuh, Wira Merah!</p>
+<p xml:id="subtitle1246" begin="56419166666t" end="56450000000t" region="region0" style="style0">Alah bisa tegal biasa!</p>
+<p xml:id="subtitle1247" begin="56450833333t" end="56490833333t" region="region0" style="style0">- Ya! Alah bisa tegal biasa!<br/>- Ya! Alah bisa tegal biasa!</p>
+<p xml:id="subtitle1248" begin="56491666666t" end="56510000000t" region="region0" style="style0">Pertama masuk, terakhir keluar!</p>
+<p xml:id="subtitle1249" begin="56510833333t" end="56519166666t" region="region0" style="style0">Angkat!</p>
+<p xml:id="subtitle1250" begin="56520000000t" end="56549166666t" region="region0" style="style0">Pertama masuk, terakhir keluar!</p>
+<p xml:id="subtitle1251" begin="56552083333t" end="56601250000t" region="region0" style="style0">- Angkat! Aura!<br/>- Angkat! Aura!</p>
+<p xml:id="subtitle1252" begin="56602083333t" end="56614166666t" region="region0" style="style0">Bomba!</p>
+<p xml:id="subtitle1253" begin="56711250000t" end="56738333333t" region="region0" style="style0"><span style="style1">- Hei, Wira Merah</span><br/><span style="style1">- Hei, Wira Merah</span></p>
+<p xml:id="subtitle1254" begin="56739166666t" end="56769166666t" region="region0" style="style0"><span style="style1">- Satukan hati, hei</span><br/><span style="style1">- Satukan hati, hei</span></p>
+<p xml:id="subtitle1255" begin="56770000000t" end="56799583333t" region="region0" style="style0"><span style="style1">- Hei, Wira Merah</span><br/><span style="style1">- Hei, Wira Merah</span></p>
+<p xml:id="subtitle1256" begin="56800416666t" end="56828333333t" region="region0" style="style0"><span style="style1">- Satukan jiwa, hei</span><br/><span style="style1">- Satukan jiwa, hei</span></p>
+<p xml:id="subtitle1257" begin="56829166666t" end="56854166666t" region="region0" style="style0"><span style="style1">- Siap sedia</span><br/><span style="style1">- Siap sedia</span></p>
+<p xml:id="subtitle1258" begin="56855000000t" end="56883333333t" region="region0" style="style0"><span style="style1">- Setiap masa</span><br/><span style="style1">- Setiap masa</span></p>
+<p xml:id="subtitle1259" begin="56884166666t" end="56912500000t" region="region0" style="style0"><span style="style1">- Alah bisa</span><br/><span style="style1">- Alah bisa</span></p>
+<p xml:id="subtitle1260" begin="56913333333t" end="56947083333t" region="region0" style="style0"><span style="style1">- Tegal biasa</span><br/><span style="style1">- Tegal biasa</span></p>
+<p xml:id="subtitle1261" begin="56970833333t" end="56987083333t" region="region0" style="style0">Siapa kita?</p>
+<p xml:id="subtitle1262" begin="56997916666t" end="57022083333t" region="region0" style="style0"><span style="style1">Wira Merah!</span></p>
+<p xml:id="subtitle1263" begin="57026250000t" end="57059166666t" region="region0" style="style0"><span style="style1">Kami menahan rasa sakit</span></p>
+<p xml:id="subtitle1264" begin="57060000000t" end="57092083333t" region="region0" style="style0"><span style="style1">Kami menahan rasa perit</span></p>
+<p xml:id="subtitle1265" begin="57092916666t" end="57129583333t" region="region0" style="style0"><span style="style1">Demi menjadi anggota bomba</span></p>
+<p xml:id="subtitle1266" begin="57130416666t" end="57159583333t" region="region0" style="style0"><span style="style1">Yang selalu siap sedia</span></p>
+<p xml:id="subtitle1267" begin="57160416666t" end="57192916666t" region="region0" style="style0"><span style="style1">Di bawah langit yang biru</span></p>
+<p xml:id="subtitle1268" begin="57193750000t" end="57226666666t" region="region0" style="style0"><span style="style1">Diiringi restu ibu</span></p>
+<p xml:id="subtitle1269" begin="57227500000t" end="57265833333t" region="region0" style="style0"><span style="style1">Beret merahku serta jiwaku</span></p>
+<p xml:id="subtitle1270" begin="57266666666t" end="57296250000t" region="region0" style="style0"><span style="style1">Menjadi bukti amalanku</span></p>
+<p xml:id="subtitle1271" begin="57297083333t" end="57332916666t" region="region0" style="style0"><span style="style1">Kerja ini kubawa mati</span></p>
+<p xml:id="subtitle1272" begin="57333750000t" end="57366666666t" region="region0" style="style0"><span style="style1">Menjadi insan yang sejati</span></p>
+<p xml:id="subtitle1273" begin="57367500000t" end="57400833333t" region="region0" style="style0"><span style="style1">Bukan senang nak jadi bomba</span></p>
+<p xml:id="subtitle1274" begin="57401666666t" end="57432916666t" region="region0" style="style0"><span style="style1">Bukan mudah, tapi harus kucuba</span></p>
+<p xml:id="subtitle1275" begin="57433750000t" end="57448333333t" region="region0" style="style0"><span style="style1">Demi beret yang kusarung</span></p>
+<p xml:id="subtitle1276" begin="57449166666t" end="57465416666t" region="region0" style="style0"><span style="style1">Demi loreng yang kusanjung</span></p>
+<p xml:id="subtitle1277" begin="57466250000t" end="57505833333t" region="region0" style="style0"><span style="style1">Semuanya untuk ibu pertiwi</span></p>
+<p xml:id="subtitle1278" begin="57557916666t" end="57570000000t" region="region0" style="style0">Okey, Alpha.</p>
+<p xml:id="subtitle1279" begin="57580416666t" end="57607500000t" region="region0" style="style0">Ada orang baru<br/>yang mahu sertai pasukan kita.</p>
+<p xml:id="subtitle1280" begin="57613750000t" end="57629583333t" region="region0" style="style0">Sila kenalkan diri awak.</p>
+<p xml:id="subtitle1281" begin="57632083333t" end="57645416666t" region="region0" style="style0">Nama saya Muhamad Amir.</p>
+<p xml:id="subtitle1282" begin="57646250000t" end="57666666666t" region="region0" style="style0">Nombor badan 14943.</p>
+<p xml:id="subtitle1283" begin="57667500000t" end="57682916666t" region="region0" style="style0">Berasal dari Ipoh, Perak</p>
+<p xml:id="subtitle1284" begin="57686250000t" end="57703750000t" region="region0" style="style0">dan berkhidmat selama lima tahun.</p>
+<p xml:id="subtitle1285" begin="57722916666t" end="57736250000t" region="region0" style="style0">Untuk sertai Alpha</p>
+<p xml:id="subtitle1286" begin="57748333333t" end="57762083333t" region="region0" style="style0">awak perlu diuji.</p>
+<p xml:id="subtitle1287" begin="57778333333t" end="57806250000t" region="region0" style="style0">Awak akan berlumba dengan saya.</p>
+<p xml:id="subtitle1288" begin="57810416666t" end="57820416666t" region="region0" style="style0">Baik, encik.</p>
+<p xml:id="subtitle1289" begin="58385833333t" end="58413750000t" region="region0" style="style0">Nanti bawa turun kedua-dua hos ini.</p>
+<p xml:id="subtitle1290" begin="58425833333t" end="58447500000t" region="region0" style="style0">Yang kalah, perlu bawa turun hos.</p>
+<p xml:id="subtitle1291" begin="58453333333t" end="58463333333t" region="region0" style="style0">Okey.</p>
+<p xml:id="subtitle1292" begin="58471666666t" end="58488333333t" region="region0" style="style0">Selamat datang ke Alpha.</p>
+<p xml:id="subtitle1293" begin="58505000000t" end="58515833333t" region="region0" style="style0">Terima kasih, encik.</p>
+</div>
+</body>
+</tt>
